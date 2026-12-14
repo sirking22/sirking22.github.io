@@ -91,6 +91,7 @@ window.METRIKA_ID = 111837200; /* счётчик создан 21.08.2026 */
 .m1 .lead-fig img{display:block;width:auto;max-width:100%;height:auto;max-height:min(600px,calc(100vh - var(--bar) - 96px))}
 @media (min-width:1024px){.ap-values.ap-src{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .ap-src{margin-top:32px}
+.ap-src3{list-style:none;margin:32px 0 0;padding:20px 0 0;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px 40px;font:400 13px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.02em}.ap-src3 li::before{content:"→ ";opacity:.5}
 </style>
 <style id="ap-style2">
 /* 17.11: подзаголовок как подпись под заголовком главной (.home p.hero-sub) */.ap-intro .ap-sub{margin:clamp(20px,2vw,36px) 0 0;max-width:36em;font:400 clamp(15px,1.05vw,19px)/1.4 var(--mono);letter-spacing:0;text-wrap:pretty}
@@ -149,52 +150,29 @@ window.METRIKA_ID = 111837200; /* счётчик создан 21.08.2026 */
   </header>
 
   <section class="v3-chapter ap-intro">
-    <p class="ap-claim">The team’s experience stays with the&nbsp;company</p>
-    <p class="ap-sub">And it works better with every task.</p>
-    <ul class="ap-values"><li><b>Experience stays</b><span>Steps, rules and good examples live inside the typical task. Whoever takes it gets them.</span></li><li><b>Fewer revisions</b><span>Norms and checklists live inside the typical task. Revision rounds are measured in the <a href="notion-system.html">Standards</a> case.</span></li><li><b>The cost of work is visible</b><span>Each task type has an hours norm based on closed tasks. Plan vs actual is in the <a href="notion-system.html">Standards</a> case.</span></li><li><b>New people ramp up faster</b><span>They start from the task log and examples, not from asking around.</span></li></ul>
-    <p class="ap-infra">I run this in Notion, collected by automation. It carries over to any database where the team already tracks work.</p>
+    <p class="ap-claim">We make production graphics with neural networks</p>
+    <p class="ap-sub">and every task levels up the team’s shared skills.</p>
+    <ul class="ap-values"><li><b>Precise masking</b><span>The object is cut out by a mask, so it can be moved and rescaled.</span></li><li><b>Inpainting and cleanup</b><span>Background, hands, shadows, blown highlights.</span></li><li><b>Resizes</b><span>One story, seven formats, one set of rules.</span></li><li><b>Team skills</b><span>Each correction becomes a rule for the next task.</span></li></ul>
+    <p class="ap-infra">Next: video, with the same approach.</p>
   </section>
   <section class="v3-chapter" data-chapter>
     <p class="v3-label"><span>AI_PIPELINE_/_01</span><span></span></p>
     <div class="m1">
-      <h2>A pipeline built for a team</h2>
-      <div class="copy"><p>I lay the groundwork: techniques, product knowledge, company style, skills and typical tasks. Knowledge builds up around typical tasks and moves between people and teams.</p><p>The team fills it in themselves: with Claude or with me they add techniques, knowledge of the product and the audience, and the company’s tone of voice.</p><p>Images are generated with ChatGPT Images 2.6, retouching is done by Claude. It learns as it works: its editing tools and experience keep growing.</p></div>
+      <h2>Dyson: masking, inpainting, light</h2>
+      <div class="copy"><p>Generation in ChatGPT Images, retouching by Claude with its own tools: SAM&nbsp;2 object mask, laser light, dust, body rotation and scale. Every note was turned into a number on the reference frame. <a href="dyson-v15.html">Dyson case&nbsp;↗</a></p></div>
     </div>
-    <figure class="kmap" aria-label="Typical tasks"><div class="box l" style="grid-row:1"><b>Techniques</b>light, framing, retouching</div><div class="box l" style="grid-row:2"><b>Product & audience</b>how it works, who buys it</div><div class="box l" style="grid-row:3"><b>Company style</b>tone, brand kit, characters</div><svg class="ln ln1" viewBox="0 0 100 300" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="50" x2="50" y2="50"/><line x1="0" y1="150" x2="50" y2="150"/><line x1="0" y1="250" x2="50" y2="250"/><line x1="50" y1="50" x2="50" y2="250"/><line x1="50" y1="150" x2="93" y2="150"/></svg><span class="dn" aria-hidden="true">↓</span><div class="box s"><b>Skills</b>rules and an experience log</div><svg class="ln ln2" viewBox="0 0 100 300" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="150" x2="93" y2="150"/></svg><span class="dn" aria-hidden="true">↓</span><div class="box h"><b>Typical tasks</b>banner · mockup · resize</div><svg class="ln ln3" viewBox="0 0 100 300" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="150" x2="50" y2="150"/><line x1="50" y1="50" x2="50" y2="250"/><line x1="50" y1="50" x2="93" y2="50"/><line x1="50" y1="150" x2="93" y2="150"/><line x1="50" y1="250" x2="93" y2="250"/></svg><span class="dn" aria-hidden="true">↓</span><div class="box r" style="grid-row:1"><b>Team member 1</b>takes the task with the knowledge ready</div><div class="box r" style="grid-row:2"><b>Team member 2</b>another story, same product</div><div class="box r" style="grid-row:3"><b>Another team</b>another format, same rules</div><span class="back" aria-hidden="true"></span><p class="back-t">The team adds to the knowledge themselves — with Claude or with me</p></figure>
+    <div class="m3" data-n="2" style="--cell: 3.000">
+      <figure><div class="cell"><img src="../../assets/ai-pipeline/dy-before.webp" width="1920" height="640" alt="Early version of the wide Dyson frame" loading="lazy" decoding="async"></div><figcaption><b>AI_PIPELINE_/_01.1</b>Before: early version.</figcaption></figure>
+      <figure><div class="cell"><img src="../../assets/ai-pipeline/dy-after.webp" width="1920" height="640" alt="Accepted wide Dyson frame" loading="lazy" decoding="async"></div><figcaption><b>AI_PIPELINE_/_01.2</b>After: approved frame.</figcaption></figure>
+    </div>
+  <div class="ap-duo"><figure class="dy-ba"><img src="../../assets/ai-pipeline/dy-ba-laser.webp" width="1400" height="896" alt="Laser: early version and final" loading="lazy" decoding="async"><figcaption><b>AI_PIPELINE_/_01.3</b>Laser: light fans out from the beam, dust thins with distance.</figcaption></figure><figure><img src="../../assets/ai-pipeline/dy-laser-top.webp" width="1536" height="1024" alt="Laser from a higher camera angle" loading="lazy" decoding="async"><figcaption><b>AI_PIPELINE_/_01.4</b>The same laser from another angle.</figcaption></figure></div>
+    <div class="ap-duo ap-sam"><figure><img src="../../assets/ai-pipeline/dy-sam.webp" width="1194" height="1458" alt="SAM 2 object mask: first try and refined" loading="lazy" decoding="async"><figcaption><b>AI_PIPELINE_/_01.5</b>Precise masking: first mask on top, the whole object below.</figcaption></figure><div class="ap-pairs"><figure><img src="../../assets/ai-pipeline/dy-fix-hand.webp" width="1540" height="660" alt="The hand before and after the fix" loading="lazy" decoding="async"><figcaption><b>AI_PIPELINE_/_01.6</b>The arm straightened after the body was moved.</figcaption></figure><figure><img src="../../assets/ai-pipeline/dy-fix-wall.webp" width="1180" height="540" alt="Wall under the bin and handle corner, before and after" loading="lazy" decoding="async"><figcaption><b>AI_PIPELINE_/_01.7</b>Inpainting: the wall under the bin and the handle corner.</figcaption></figure></div></div>
   </section>
   <section class="v3-chapter" data-chapter>
     <p class="v3-label"><span>AI_PIPELINE_/_02</span><span></span></p>
     <div class="m1">
-      <h2>Data first, then the picture</h2>
-      <div class="copy"><p>A concept starts with data. The neural network collects it from three sources: what buyers write, what the brand already runs in its ads, and what the company tells shareholders. I draw the conclusions and set the hypothesis with a test threshold.</p></div>
-    </div>
-    <ul class="ap-values ap-src" aria-label="Research sources"><li><b>Reddit reviews</b><span>For Dyson, four buyers described the shock of dirt on a “clean” floor; the concept grew from that.</span></li><li><b>Meta Ad Library</b><span>On 5 November Dyson had 63 active US ads, 12 of them selling on discount, and none showing the V15 laser. The concept uses the laser to show invisible dust, which their ads never do.</span></li><li><b>Shareholder letters</b><span>18% of Airbnb nights are stays of 28+ days, Q3 2023. The concept’s test threshold starts from that base: +20% to the share of such bookings.</span></li></ul>
-  </section>
-  <section class="v3-chapter" data-chapter>
-    <p class="v3-label"><span>AI_PIPELINE_/_03</span><span></span></p>
-    <div class="m1">
-      <h2>Dyson: hard retouching</h2>
-      <div class="copy"><p>The most demanding work in the pipeline is an ad concept for the Dyson V15: the green laser on the floor, the hand and the proportions of the vacuum, cleaning up the frame. The accepted wide frame took about sixty rounds.</p><p>Generation is ChatGPT Images 2.6, retouching is Claude. Over this concept Claude built its own editing tools: laser light, dust specks, rotating and scaling the body, a SAM 2 object mask.</p><p>A frame from the second angle became the reference. We turned every note into a number on the reference first, then fixed and measured again.</p></div>
-    </div>
-    <div class="m3" data-n="2" style="--cell: 3.000">
-      <figure><div class="cell"><img src="../../assets/ai-pipeline/dy-before.webp" width="1920" height="640" alt="Early version of the wide Dyson frame" loading="lazy" decoding="async"></div><figcaption><b>AI_PIPELINE_/_03.1</b>Early version, v10.</figcaption></figure>
-      <figure><div class="cell"><img src="../../assets/ai-pipeline/dy-after.webp" width="1920" height="640" alt="Accepted wide Dyson frame" loading="lazy" decoding="async"></div><figcaption><b>AI_PIPELINE_/_03.2</b>Accepted wide frame, Nov 8.</figcaption></figure>
-    </div>
-  </section>
-  <section class="v3-chapter" data-chapter>
-    <p class="v3-label"><span>AI_PIPELINE_/_04</span><span></span></p>
-    <div class="m1">
-      <h2>Laser, masking and the hand</h2>
-      <div class="copy"><p>The laser went through twenty versions in two days: one fix kept breaking what had already been accepted. Since then, everything accepted is a check every new version has to pass. Light fans out from the beam and fades towards the other edge; dust fades with distance: the reference has 700–800 small and 35–70 large specks per 10,000 beam pixels.</p><p>To fix the body, it has to be isolated precisely. For that Claude installed SAM 2, a local neural network. The first mask came out patchy; after refinement the whole object is selected: it can be scaled down and moved, and the wall behind it is repainted.</p><p>After the move the arm bent at the elbow; it was straightened. The dark band on the wall under the bin and the clipped corner of the handle went away once the object was cut out along the mask.</p></div>
-    </div>
-    <div class="ap-duo"><figure class="dy-ba"><img src="../../assets/ai-pipeline/dy-ba-laser.webp" width="1400" height="896" alt="Laser: early version and final" loading="lazy" decoding="async"><figcaption><b>AI_PIPELINE_/_04.1</b>Laser. Top: an early version — the wood grain is painted green, large specks are spread evenly. Bottom: the light fans out from the beam and fades towards the edge, dust thins with distance.</figcaption></figure><figure><img src="../../assets/ai-pipeline/dy-laser-top.webp" width="1536" height="1024" alt="Laser from a higher camera angle" loading="lazy" decoding="async"><figcaption><b>AI_PIPELINE_/_04.2</b>Another angle, camera higher. The light fan and the dust follow the same measures from the roller.</figcaption></figure></div>
-    <div class="ap-duo ap-sam"><figure><img src="../../assets/ai-pipeline/dy-sam.webp" width="1194" height="1458" alt="SAM 2 object mask: first try and refined" loading="lazy" decoding="async"><figcaption><b>AI_PIPELINE_/_04.3</b>SAM 2 masking. Top: the first mask — patches along the tube, holes in the handle. Bottom: refined — the whole object, ready to be scaled down and moved.</figcaption></figure><div class="ap-pairs"><figure><img src="../../assets/ai-pipeline/dy-fix-hand.webp" width="1540" height="660" alt="The hand before and after the fix" loading="lazy" decoding="async"><figcaption><b>AI_PIPELINE_/_04.4</b>Hand. Left: after the body was moved — bent at the elbow, the sleeve in steps. Right: straight.</figcaption></figure><figure><img src="../../assets/ai-pipeline/dy-fix-wall.webp" width="1180" height="540" alt="Wall under the bin and handle corner, before and after" loading="lazy" decoding="async"><figcaption><b>AI_PIPELINE_/_04.5</b>Background and handle. Left: a dark band on the wall under the bin and a clipped handle corner. Right: the wall repainted, the corner back in place.</figcaption></figure></div></div></div>
-  </section>
-  <section class="v3-chapter" data-chapter>
-    <p class="v3-label"><span>AI_PIPELINE_/_05</span><span></span></p>
-    <div class="m1">
       <h2>Airbnb: seven formats per story</h2>
-      <div class="copy"><p>The second example is the <a href="airbnb-month.html">Airbnb “A month as a base”</a> concept. Three stories: an office, a room and a spare key. Each is laid out in seven formats, from a 3:1 billboard to a 9:16 story.</p><p>Each format gets its own recomposed frame: objects stay whole and the text never runs over them. One script places the headline, caption and logo with one set of spacing rules. My layout fixes become rules for every format: the inner gap is smaller than the outer one, and a long headline in a tall format breaks into two lines when there is room.</p></div>
+      <div class="copy"><p>Three stories for <a href="airbnb-month.html">Airbnb “Give it a month”</a>, each in seven formats from a 3:1 billboard to a 9:16 story. Headline, caption and logo are placed by one script with shared rules.</p></div>
     </div>
     <style>.ax-rz{margin:64px 0 0}.ax-rz-h,.ax-rz-row b{display:block;font:400 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.02em}.ax-rz-row{margin-top:20px}.ax-rz-row b{margin-bottom:8px}.ax-rz-strip{display:flex;gap:6px;align-items:flex-start}.ax-rz-strip img{flex:var(--r) 1 0;min-width:0;width:0;height:auto}.ax-rz-f{margin-top:16px;font-size:14px;line-height:1.4}@media(max-width:700px){.ax-rz-strip{flex-wrap:wrap;gap:6px}.ax-rz-strip img{flex:none;width:auto;height:72px}}</style>
     <div class="ax-rz" role="group" aria-label="Resize map">
@@ -206,28 +184,28 @@ window.METRIKA_ID = 111837200; /* счётчик создан 21.08.2026 */
     </div>
   </section>
   <section class="v3-chapter" data-chapter>
-    <p class="v3-label"><span>AI_PIPELINE_/_06</span><span></span></p>
+    <p class="v3-label"><span>AI_PIPELINE_/_03</span><span></span></p>
     <style>.ax-plan{list-style:none;margin:40px 0 0;padding:20px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 32px;border-top:1px solid var(--line)}.ax-plan.ax-q{grid-template-columns:repeat(3,minmax(0,1fr))}.ax-plan b{display:block;margin-bottom:8px;font:400 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.02em}.ax-plan span{display:block;font-size:16px;line-height:1.4;text-wrap:pretty}@media(max-width:700px){.ax-plan,.ax-plan.ax-q{grid-template-columns:minmax(0,1fr)}}</style>
     <div class="m1">
-      <h2>Airbnb: how the frame is built</h2>
-      <div class="copy"><p>I check all 21 resizes and 12 mockups against one grid: the rule of thirds. The main object takes up a third to a half of the frame area and sits on a thirds line. Empty space either holds the copy or leads the eye to the hero. A script measures the hero's share on the finished image. A frame below the norm gets rebuilt, or stays when I know what it costs.</p></div>
+      <h2>Airbnb: reframing and cleanup</h2>
+      <div class="copy"><p>21 resizes and 12 mockups are checked against one rule-of-thirds grid; a script measures the hero’s share of the frame on the final image.</p></div>
     </div>
     <style>@media(max-width:600px){.ax-pair{--r:var(--rm)}}</style>
     <figure class="m4 ax-pair" style="--r:3864/1080;--rm:1922/2181">
       <picture><source media="(max-width:600px)" srcset="../../assets/airbnb/airbnb-proc-room-16x9-en-m.webp" width="1922" height="2181"><img src="../../assets/airbnb/airbnb-proc-room-16x9-en.webp" width="3864" height="1080" loading="lazy" alt="Airbnb: room 16:9 before and after the crop, rule-of-thirds grid, hero at 0.21 and 0.28 of the frame" decoding="async"></picture>
-      <figcaption><b>AI_PIPELINE_/_06.1</b>Room, 16:9. The postcard wall took up 0.21 of the frame; after the crop, 0.28. That is below the norm, but a tighter crop loses the window with the city at dusk, and the window is what tells you you are not at home. The headline moved up to the ceiling.</figcaption>
+      <figcaption><b>AI_PIPELINE_/_03.1</b>Reframing 16:9: the headline moved to the ceiling, the city window stayed.</figcaption>
     </figure>
     <figure class="m4" style="--r:1920/1304">
       <img src="../../assets/airbnb/airbnb-proc-keys-layout-en.webp" width="1920" height="1304" loading="lazy" alt="Airbnb: keys 3:1, early layout and final, rule-of-thirds grid" decoding="async">
-      <figcaption><b>AI_PIPELINE_/_06.2</b>Keys, 3:1, early layout and final. The bunches hung at the top edge and the bottom of the frame sat empty. Now they are lowered towards the middle, and the tops of the rings line up with the headline.</figcaption>
+      <figcaption><b>AI_PIPELINE_/_03.2</b>Layout 3:1: the key rings lowered to the headline line.</figcaption>
     </figure>
     <figure class="m4" style="--r:1920/1304">
       <img src="../../assets/airbnb/airbnb-proc-keys-3x1-en.webp" width="1920" height="1304" loading="lazy" alt="Airbnb: keys 3:1 before and after cleaning up light, shadows and blotches" decoding="async">
-      <figcaption><b>AI_PIPELINE_/_06.3</b>Keys, 3:1, clean-up. This is not about composition: the early frame is overexposed, the keys cast no shadows, and blotches run across the wood. In the final the light is even, every bunch has its own shadow, the week labels are gone, and the map in the corner is cut out along its outline.</figcaption>
+      <figcaption><b>AI_PIPELINE_/_03.3</b>Cleanup: highlights, shadows, stains on the wood.</figcaption>
     </figure>
     <figure class="m4 ax-pair" style="--r:3096/1024;--rm:1537/2070">
       <picture><source media="(max-width:600px)" srcset="../../assets/airbnb/airbnb-proc-mockup-n12-en-m.webp" width="1537" height="2070"><img src="../../assets/airbnb/airbnb-proc-mockup-n12-en.webp" width="3096" height="1024" loading="lazy" alt="Airbnb: arrivals hall mockup before and after fixes" decoding="async"></picture>
-      <figcaption><b>AI_PIPELINE_/_06.4</b>Arrivals hall. The banner is fitted into the scene by the four corners of its frame. Underneath sits a poster the generator drew, and moving a single point exposed its edge. Now I check every mockup at full size, with strips along all four edges.</figcaption>
+      <figcaption><b>AI_PIPELINE_/_03.4</b>Mockup: the banner fitted to the frame by four points.</figcaption>
     </figure>
     <ul class="ax-plan" aria-label="Rules from the edits">
       <li><b>Hero</b><span>A third to a half of the frame, on a thirds line. I never crop the hero, and the frame edges never cut at a joint.</span></li>
@@ -237,10 +215,26 @@ window.METRIKA_ID = 111837200; /* счётчик создан 21.08.2026 */
     </ul>
   </section>
   <section class="v3-chapter" data-chapter>
-    <p class="v3-label"><span>AI_PIPELINE_/_07</span><span></span></p>
+    <p class="v3-label"><span>AI_PIPELINE_/_04</span><span></span></p>
+    <div class="m1">
+      <h2>A pipeline built for a team</h2>
+      <div class="copy"><p>Techniques, product knowledge and company style live in skills and typical tasks. The team adds to them, with Claude or with me.</p></div>
+    </div>
+    <figure class="kmap" aria-label="Typical tasks"><div class="box l" style="grid-row:1"><b>Techniques</b>light, framing, retouching</div><div class="box l" style="grid-row:2"><b>Product & audience</b>how it works, who buys it</div><div class="box l" style="grid-row:3"><b>Company style</b>tone, brand kit, characters</div><svg class="ln ln1" viewBox="0 0 100 300" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="50" x2="50" y2="50"/><line x1="0" y1="150" x2="50" y2="150"/><line x1="0" y1="250" x2="50" y2="250"/><line x1="50" y1="50" x2="50" y2="250"/><line x1="50" y1="150" x2="93" y2="150"/></svg><span class="dn" aria-hidden="true">↓</span><div class="box s"><b>Skills</b>rules and an experience log</div><svg class="ln ln2" viewBox="0 0 100 300" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="150" x2="93" y2="150"/></svg><span class="dn" aria-hidden="true">↓</span><div class="box h"><b>Typical tasks</b>banner · mockup · resize</div><svg class="ln ln3" viewBox="0 0 100 300" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="150" x2="50" y2="150"/><line x1="50" y1="50" x2="50" y2="250"/><line x1="50" y1="50" x2="93" y2="50"/><line x1="50" y1="150" x2="93" y2="150"/><line x1="50" y1="250" x2="93" y2="250"/></svg><span class="dn" aria-hidden="true">↓</span><div class="box r" style="grid-row:1"><b>Team member 1</b>takes the task with the knowledge ready</div><div class="box r" style="grid-row:2"><b>Team member 2</b>another story, same product</div><div class="box r" style="grid-row:3"><b>Another team</b>another format, same rules</div><span class="back" aria-hidden="true"></span><p class="back-t">The team adds to the knowledge themselves — with Claude or with me</p></figure>
+  </section>
+  <section class="v3-chapter" data-chapter>
+    <p class="v3-label"><span>AI_PIPELINE_/_05</span><span></span></p>
+    <div class="m1">
+      <h2>Data first</h2>
+      <div class="copy"><p>The model gathers data from any source. Hypotheses, goals, concept and format rest on it.</p></div>
+    </div>
+    <ul class="ap-src3" aria-label="Sources"><li>Reddit reviews</li><li>Meta Ad Library</li><li>Shareholder letters</li></ul>
+  </section>
+  <section class="v3-chapter" data-chapter>
+    <p class="v3-label"><span>AI_PIPELINE_/_06</span><span></span></p>
     <div class="m1">
       <h2>Typical tasks and their metrics</h2>
-      <div class="copy"><p>The RAWMID design department's task base holds 1,171 tasks. They are grouped into 33 typical tasks, each with its own hours norm.</p><p>A norm is the median of closed tasks and is recalculated with every new one. You can see where revisions repeat and what each type of work costs.</p></div>
+      <div class="copy"><p>1,171 tasks of the RAWMID design team are reduced to 33 typical ones. Each has an hours norm, the median of closed tasks.</p></div>
     </div>
     <figure>
     <div class="tmap" aria-label="RAWMID design department typical tasks and their norms"><div class="big"><b>1,171</b><span>tasks</span><i>↓</i><b>33</b><span>typical</span></div><ul><li><span>Print</span><small>176 tasks</small><em></em></li><li><span>Video covers</span><small>140 tasks</small><em>4.5 h</em></li><li><span>Video lower thirds</span><small>133 tasks</small><em>2.5 h</em></li><li><span>Post copy</span><small>30 tasks</small><em>3.5 h</em></li></ul><div class="card"><div><h3>YouTube cover</h3><span class="norm">2.6–8.5 h</span></div><dl><dt>5</dt><dd>steps</dd><dt>2</dt><dd>rules</dd><dt>15</dt><dd>good examples</dd></dl><p>The AI pulls them into every new cover and answers the designer by this guide.</p></div></div>
@@ -248,10 +242,10 @@ window.METRIKA_ID = 111837200; /* счётчик создан 21.08.2026 */
     </figure>
   </section>
   <section class="v3-chapter" data-chapter>
-    <p class="v3-label"><span>AI_PIPELINE_/_08</span><span></span></p>
+    <p class="v3-label"><span>AI_PIPELINE_/_07</span><span></span></p>
     <div class="m1">
       <h2>How the knowledge moves on</h2>
-      <div class="copy"><p>Every fix goes into an experience log with a status: said once, confirmed, dropped. What is confirmed becomes a skill rule, and the next frame starts from it.</p><p>Product knowledge built on the laser and proportions works in other stories and formats: wide banner, vertical, post, story, email.</p><p>The log sits next to the work. Whoever takes a typical task starts from it.</p><p>A new person takes a typical task and gets the log and examples right away. Experience does not leave with people.</p></div>
+      <div class="copy"><p>A correction becomes a skill rule, and the next task starts from it.</p></div>
     </div>
     <ol class="kflow" aria-label="From a correction to a rule"><li>Said once</li><li>Confirmed</li><li>Skill rule</li><li>The next task starts from it</li></ol>
   </section>
