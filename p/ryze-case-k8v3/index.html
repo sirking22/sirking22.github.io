@@ -644,5 +644,31 @@ main h2{line-height:.82!important}
       <a class="player-direct" target="_blank" rel="noopener">Открыть MP4 ↗</a>
     </div>
   </dialog>
+<!-- v16: заглушка для телефона -->
+<style>
+#mobile-gate{display:none}
+@media (max-width:767px),(max-height:480px) and (pointer:coarse){
+  #mobile-gate{display:grid;place-items:center;position:fixed;inset:0;z-index:9999;padding:32px;
+    background:rgba(24,20,17,.88);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);text-align:center}
+  html.gate-on,html.gate-on body{overflow:hidden}
+}
+#mobile-gate .mg-box{max-width:320px;color:#fbf9f5}
+#mobile-gate .mg-ico{width:56px;height:40px;margin:0 auto 22px;border:2px solid var(--accent,#ff6a42);border-radius:5px;position:relative}
+#mobile-gate .mg-ico::after{content:"";position:absolute;left:50%;bottom:-9px;width:26px;height:2px;margin-left:-13px;background:var(--accent,#ff6a42)}
+#mobile-gate h2{max-width:none;width:auto;text-align:center;margin:0 0 12px;font:600 30px/1.05 var(--display,system-ui);color:#fbf9f5}
+#mobile-gate p{margin:0;font:15px/1.45 var(--sans,system-ui);color:rgba(251,249,245,.72)}
+#mobile-gate button{margin-top:26px;padding:0 0 2px;background:none;border:0;border-bottom:1px solid currentColor;
+  font:13px/1 var(--sans,system-ui);color:rgba(251,249,245,.5);cursor:pointer}
+html.gate-off #mobile-gate{display:none}
+</style>
+<div id="mobile-gate" role="dialog" aria-label="Откройте с компьютера">
+  <div class="mg-box">
+    <div class="mg-ico" aria-hidden="true"></div>
+    <h2>Презентация собрана<br>под большой экран</h2>
+    <p>Откройте ссылку с компьютера или планшета — так слайды видны целиком.</p>
+    <button type="button" onclick="document.documentElement.classList.replace('gate-on','gate-off')">Всё равно смотреть с телефона</button>
+  </div>
+</div>
+<script>document.documentElement.classList.add('gate-on')</script>
 </body>
 </html>
