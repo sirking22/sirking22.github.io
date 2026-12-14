@@ -92,6 +92,7 @@ window.METRIKA_ID = 111837200; /* счётчик создан 21.08.2026 */
 .m1 .lead-fig img{display:block;width:auto;max-width:100%;height:auto;max-height:min(600px,calc(100vh - var(--bar) - 96px))}
 @media (min-width:1024px){.ap-values.ap-src{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .ap-src{margin-top:32px}
+.ap-src3{list-style:none;margin:32px 0 0;padding:20px 0 0;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px 40px;font:400 13px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.02em}.ap-src3 li::before{content:"→ ";opacity:.5}
 </style>
 <style id="ap-style2">
 /* 17.11: подзаголовок как подпись под заголовком главной (.home p.hero-sub) */.ap-intro .ap-sub{margin:clamp(20px,2vw,36px) 0 0;max-width:36em;font:400 clamp(15px,1.05vw,19px)/1.4 var(--mono);letter-spacing:0;text-wrap:pretty}
@@ -150,52 +151,29 @@ window.METRIKA_ID = 111837200; /* счётчик создан 21.08.2026 */
   </header>
 
   <section class="v3-chapter ap-intro">
-    <p class="ap-claim">Опыт команды остаётся в&nbsp;компании</p>
-    <p class="ap-sub">С каждой задачей он работает лучше.</p>
-    <ul class="ap-values"><li><b>Опыт остаётся</b><span>Шаги, правила и удачные примеры лежат в типовой задаче. Их получает каждый, кто её берёт.</span></li><li><b>Меньше правок</b><span>Нормы и чек-листы лежат в типовой задаче. Замер правок — в кейсе <a href="notion-system.html">«Стандарты»</a>.</span></li><li><b>Видна цена работы</b><span>Норма часов на каждый тип задачи считается по закрытым задачам. План и факт — в кейсе <a href="notion-system.html">«Стандарты»</a>.</span></li><li><b>Новичок входит быстрее</b><span>Он начинает с журнала задачи и примеров, а не с расспросов.</span></li></ul>
-    <p class="ap-infra">У меня это работает в Notion и собирается автоматизацией. Переносится на любую базу, где команда ведёт задачи.</p>
+    <p class="ap-claim">Графику для production делаем нейросетями</p>
+    <p class="ap-sub">и с каждой задачей качаем общие скиллы команды.</p>
+    <ul class="ap-values"><li><b>Точное выделение</b><span>Предмет вырезается по маске, его можно сдвинуть и масштабировать.</span></li><li><b>Дорисовка и чистка</b><span>Фон, руки, тени, пересвет.</span></li><li><b>Ресайзы</b><span>Один сюжет — семь форматов по общим правилам.</span></li><li><b>Скиллы команды</b><span>Правка становится правилом для следующей задачи.</span></li></ul>
+    <p class="ap-infra">Дальше — видеоряд: тот же подход к роликам.</p>
   </section>
   <section class="v3-chapter" data-chapter>
     <p class="v3-label"><span>AI_PIPELINE_/_01</span><span></span></p>
     <div class="m1">
-      <h2>Пайплайн собран под команду</h2>
-      <div class="copy"><p>Я заготавливаю приёмы, знание продукта и стиль компании, скиллы и типовые задачи. Знание копится у типовых задач и переходит между сотрудниками и командами.</p><p>Наполняют его сами сотрудники: с Claude или со мной они дописывают приёмы, знание продукта и аудитории, стиль коммуникации компании.</p><p>Картинку генерирует ChatGPT Images 2.6, ретушь ведёт Claude. Он учится по ходу работы: у него прибавляются инструменты правки и опыт.</p></div>
+      <h2>Dyson: выделение, дорисовка, свет</h2>
+      <div class="copy"><p>Генерация — ChatGPT Images, ретушь — Claude со своими инструментами: маска предмета SAM&nbsp;2, свет лазера, пылинки, поворот и масштаб корпуса. Каждое замечание переводили в число на образце. <a href="dyson-v15.html">Кейс Dyson&nbsp;↗</a></p></div>
     </div>
-    <figure class="kmap" aria-label="Типовые задачи"><div class="box l" style="grid-row:1"><b>Приёмы</b>свет, кадр, ретушь</div><div class="box l" style="grid-row:2"><b>Продукт и аудитория</b>как устроен, кто покупает</div><div class="box l" style="grid-row:3"><b>Стиль компании</b>тон, бренд-кит, персонажи</div><svg class="ln ln1" viewBox="0 0 100 300" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="50" x2="50" y2="50"/><line x1="0" y1="150" x2="50" y2="150"/><line x1="0" y1="250" x2="50" y2="250"/><line x1="50" y1="50" x2="50" y2="250"/><line x1="50" y1="150" x2="93" y2="150"/></svg><span class="dn" aria-hidden="true">↓</span><div class="box s"><b>Скиллы</b>правила и журнал опыта</div><svg class="ln ln2" viewBox="0 0 100 300" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="150" x2="93" y2="150"/></svg><span class="dn" aria-hidden="true">↓</span><div class="box h"><b>Типовые задачи</b>баннер · мокап · ресайз</div><svg class="ln ln3" viewBox="0 0 100 300" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="150" x2="50" y2="150"/><line x1="50" y1="50" x2="50" y2="250"/><line x1="50" y1="50" x2="93" y2="50"/><line x1="50" y1="150" x2="93" y2="150"/><line x1="50" y1="250" x2="93" y2="250"/></svg><span class="dn" aria-hidden="true">↓</span><div class="box r" style="grid-row:1"><b>Сотрудник 1</b>берёт задачу с готовым знанием</div><div class="box r" style="grid-row:2"><b>Сотрудник 2</b>другой сюжет, тот же продукт</div><div class="box r" style="grid-row:3"><b>Другая команда</b>другой формат, те же правила</div><span class="back" aria-hidden="true"></span><p class="back-t">Сотрудники пополняют знание сами — с Claude или со мной</p></figure>
+    <div class="m3" data-n="2" style="--cell: 3.000">
+      <figure><div class="cell"><img src="../assets/ai-pipeline/dy-before.webp" width="1920" height="640" alt="Ранняя версия широкого кадра Dyson" loading="lazy" decoding="async"></div><figcaption><b>AI_PIPELINE_/_01.1</b>До: ранняя версия.</figcaption></figure>
+      <figure><div class="cell"><img src="../assets/ai-pipeline/dy-after.webp" width="1920" height="640" alt="Принятый широкий кадр Dyson" loading="lazy" decoding="async"></div><figcaption><b>AI_PIPELINE_/_01.2</b>После: принятый кадр.</figcaption></figure>
+    </div>
+  <div class="ap-duo"><figure class="dy-ba"><img src="../assets/ai-pipeline/dy-ba-laser.webp" width="1400" height="896" alt="Лазер: ранняя версия и итог" loading="lazy" decoding="async"><figcaption><b>AI_PIPELINE_/_01.3</b>Лазер: свет веером от луча, пыль редеет вдаль.</figcaption></figure><figure><img src="../assets/ai-pipeline/dy-laser-top.webp" width="1536" height="1024" alt="Лазер на ракурсе с камерой выше" loading="lazy" decoding="async"><figcaption><b>AI_PIPELINE_/_01.4</b>Тот же лазер на другом ракурсе.</figcaption></figure></div>
+    <div class="ap-duo ap-sam"><figure><img src="../assets/ai-pipeline/dy-sam.webp" width="1194" height="1458" alt="Маска предмета SAM 2: первая проба и уточнённая" loading="lazy" decoding="async"><figcaption><b>AI_PIPELINE_/_01.5</b>Точное выделение: сверху первая маска, снизу предмет целиком.</figcaption></figure><div class="ap-pairs"><figure><img src="../assets/ai-pipeline/dy-fix-hand.webp" width="1540" height="660" alt="Рука до и после правки" loading="lazy" decoding="async"><figcaption><b>AI_PIPELINE_/_01.6</b>Рука после сдвига корпуса выпрямлена.</figcaption></figure><figure><img src="../assets/ai-pipeline/dy-fix-wall.webp" width="1180" height="540" alt="Стена под колбой и угол рукоятки до и после" loading="lazy" decoding="async"><figcaption><b>AI_PIPELINE_/_01.7</b>Дорисовка: стена под колбой и угол рукоятки.</figcaption></figure></div></div>
   </section>
   <section class="v3-chapter" data-chapter>
     <p class="v3-label"><span>AI_PIPELINE_/_02</span><span></span></p>
     <div class="m1">
-      <h2>Сначала данные, потом картинка</h2>
-      <div class="copy"><p>Концепт начинается с данных. Нейросеть собирает их из трёх источников: что пишут покупатели, что бренд уже крутит в рекламе и что компания говорит акционерам. Выводы и гипотезу с порогом теста делаю я.</p></div>
-    </div>
-    <ul class="ap-values ap-src" aria-label="Источники исследования"><li><b>Отзывы на Reddit</b><span>У Dyson четыре покупателя описали шок от грязи на «чистом» полу, из этого выросла идея концепта.</span></li><li><b>Библиотека рекламы Meta</b><span>У Dyson на 5 ноября 63 активных объявления по США, 12 из них продают скидкой, лазер V15 не показывает ни одно. Концепт показывает лазером невидимую пыль — этого в их рекламе нет.</span></li><li><b>Письма акционерам</b><span>18% ночей на Airbnb — проживания от 28 дней, III квартал 2023. От этой базы считается порог теста концепта: +20% к доле таких броней.</span></li></ul>
-  </section>
-  <section class="v3-chapter" data-chapter>
-    <p class="v3-label"><span>AI_PIPELINE_/_03</span><span></span></p>
-    <div class="m1">
-      <h2>Dyson: сложная ретушь</h2>
-      <div class="copy"><p>Самая трудоёмкая работа в пайплайне — рекламный концепт Dyson V15: зелёный лазер на полу, рука и пропорции пылесоса, чистка кадра. До принятого широкого кадра — около шестидесяти кругов.</p><p>Генерация — ChatGPT Images 2.6, ретушь — Claude. За этот концепт у Claude появились свои инструменты правки: свет лазера, пылинки, поворот и масштаб корпуса, маска предмета SAM 2.</p><p>Образцом стал кадр второго ракурса. Каждое замечание мы сначала переводили в число на образце, потом правили и мерили снова.</p></div>
-    </div>
-    <div class="m3" data-n="2" style="--cell: 3.000">
-      <figure><div class="cell"><img src="../assets/ai-pipeline/dy-before.webp" width="1920" height="640" alt="Ранняя версия широкого кадра Dyson" loading="lazy" decoding="async"></div><figcaption><b>AI_PIPELINE_/_03.1</b>Ранняя версия, v10.</figcaption></figure>
-      <figure><div class="cell"><img src="../assets/ai-pipeline/dy-after.webp" width="1920" height="640" alt="Принятый широкий кадр Dyson" loading="lazy" decoding="async"></div><figcaption><b>AI_PIPELINE_/_03.2</b>Принятый широкий кадр, 08.11.</figcaption></figure>
-    </div>
-  </section>
-  <section class="v3-chapter" data-chapter>
-    <p class="v3-label"><span>AI_PIPELINE_/_04</span><span></span></p>
-    <div class="m1">
-      <h2>Лазер, выделение и рука</h2>
-      <div class="copy"><p>Лазер прошёл двадцать версий за два дня: одна правка ломала уже принятое. С тех пор принятое — проверка, которую проходит каждая новая версия. Свет идёт веером от луча и гаснет к другому краю, пылинки бледнеют вдаль: на образце 700–800 мелких и 35–70 крупных на 10 тысяч пикселей луча.</p><p>Чтобы поправить корпус, его надо точно выделить. Для этого Claude поставил локальную нейросеть SAM 2. Первая маска легла пятнами, после уточнения предмет выделяется целиком: его можно уменьшить и сдвинуть, а стена за ним заливается заново.</p><p>После сдвига рука согнулась в локте — выпрямлена. Тёмная полоса стены под колбой и срезанный угол рукоятки ушли, когда предмет стал вырезаться по маске.</p></div>
-    </div>
-    <div class="ap-duo"><figure class="dy-ba"><img src="../assets/ai-pipeline/dy-ba-laser.webp" width="1400" height="896" alt="Лазер: ранняя версия и итог" loading="lazy" decoding="async"><figcaption><b>AI_PIPELINE_/_04.1</b>Лазер. Сверху ранняя версия: прожилки пола перекрашены в зелёный, крупные искры рассыпаны ровно. Снизу свет расходится веером от луча и гаснет к краю, пыль редеет с расстоянием.</figcaption></figure><figure><img src="../assets/ai-pipeline/dy-laser-top.webp" width="1536" height="1024" alt="Лазер на ракурсе с камерой выше" loading="lazy" decoding="async"><figcaption><b>AI_PIPELINE_/_04.2</b>Другой ракурс, камера выше. Веер и пыль построены по тем же мерам от валика.</figcaption></figure></div>
-    <div class="ap-duo ap-sam"><figure><img src="../assets/ai-pipeline/dy-sam.webp" width="1194" height="1458" alt="Маска предмета SAM 2: первая проба и уточнённая" loading="lazy" decoding="async"><figcaption><b>AI_PIPELINE_/_04.3</b>Выделение SAM 2. Сверху первая маска: пятна по трубе, дыры в рукоятке. Снизу уточнённая: предмет целиком, его можно уменьшить и сдвинуть.</figcaption></figure><div class="ap-pairs"><figure><img src="../assets/ai-pipeline/dy-fix-hand.webp" width="1540" height="660" alt="Рука до и после правки" loading="lazy" decoding="async"><figcaption><b>AI_PIPELINE_/_04.4</b>Рука. Слева после сдвига корпуса: согнута в локте, рукав ступеньками. Справа прямая.</figcaption></figure><figure><img src="../assets/ai-pipeline/dy-fix-wall.webp" width="1180" height="540" alt="Стена под колбой и угол рукоятки до и после" loading="lazy" decoding="async"><figcaption><b>AI_PIPELINE_/_04.5</b>Фон и рукоятка. Слева тёмная полоса стены под колбой и срезанный угол рукоятки. Справа стена залита заново, угол на месте.</figcaption></figure></div></div></div>
-  </section>
-  <section class="v3-chapter" data-chapter>
-    <p class="v3-label"><span>AI_PIPELINE_/_05</span><span></span></p>
-    <div class="m1">
       <h2>Airbnb: семь форматов на сюжет</h2>
-      <div class="copy"><p>Второй пример — концепт <a href="airbnb-month.html">Airbnb «Месяц как база»</a>. Три сюжета: офис, комната и запасной ключ. Каждый разложен на семь форматов, от билборда 3:1 до сторис 9:16.</p><p>Под каждый формат кадр перекомпонован: предметы остаются целыми, текст на них не наезжает. Заголовок, подпись и знак ставит один скрипт по одним правилам отступов. Мои правки по раскладке становятся правилами для всех форматов: внутренний зазор меньше внешнего, длинный заголовок в высоком формате переносится в две строки, когда хватает места.</p></div>
+      <div class="copy"><p>Три сюжета <a href="airbnb-month.html">Airbnb «Месяц как база»</a>, каждый в семи форматах от билборда 3:1 до сторис 9:16. Заголовок, подпись и знак ставит один скрипт по общим правилам.</p></div>
     </div>
     <style>.ax-rz{margin:64px 0 0}.ax-rz-h,.ax-rz-row b{display:block;font:400 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.02em}.ax-rz-row{margin-top:20px}.ax-rz-row b{margin-bottom:8px}.ax-rz-strip{display:flex;gap:6px;align-items:flex-start}.ax-rz-strip img{flex:var(--r) 1 0;min-width:0;width:0;height:auto}.ax-rz-f{margin-top:16px;font-size:14px;line-height:1.4}@media(max-width:700px){.ax-rz-strip{flex-wrap:wrap;gap:6px}.ax-rz-strip img{flex:none;width:auto;height:72px}}</style>
     <div class="ax-rz" role="group" aria-label="Карта ресайзов">
@@ -207,28 +185,28 @@ window.METRIKA_ID = 111837200; /* счётчик создан 21.08.2026 */
     </div>
   </section>
   <section class="v3-chapter" data-chapter>
-    <p class="v3-label"><span>AI_PIPELINE_/_06</span><span></span></p>
+    <p class="v3-label"><span>AI_PIPELINE_/_03</span><span></span></p>
     <style>.ax-plan{list-style:none;margin:40px 0 0;padding:20px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 32px;border-top:1px solid var(--line)}.ax-plan.ax-q{grid-template-columns:repeat(3,minmax(0,1fr))}.ax-plan b{display:block;margin-bottom:8px;font:400 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.02em}.ax-plan span{display:block;font-size:16px;line-height:1.4;text-wrap:pretty}@media(max-width:700px){.ax-plan,.ax-plan.ax-q{grid-template-columns:minmax(0,1fr)}}</style>
     <div class="m1">
-      <h2>Airbnb: как собран кадр</h2>
-      <div class="copy"><p>Все 21 ресайз и 12 мокапов я проверяю одной сеткой — третями. Главный объект занимает от трети до половины площади кадра и стоит на линии третей. Пустое место держит текст или ведёт взгляд к герою. Долю героя скрипт меряет по готовой картинке. Кадр ниже нормы я пересобираю или оставляю, когда знаю, чем за это плачу.</p></div>
+      <h2>Airbnb: перекадровка и чистка</h2>
+      <div class="copy"><p>21 ресайз и 12 мокапов проверяются одной сеткой третей, долю героя в кадре скрипт меряет по готовой картинке.</p></div>
     </div>
     <style>@media(max-width:600px){.ax-pair{--r:var(--rm)}}</style>
     <figure class="m4 ax-pair" style="--r:3864/1080;--rm:1922/2181">
       <picture><source media="(max-width:600px)" srcset="../assets/airbnb/airbnb-proc-room-16x9-m.webp" width="1922" height="2181"><img src="../assets/airbnb/airbnb-proc-room-16x9.webp" width="3864" height="1080" loading="lazy" alt="Airbnb: комната 16:9 до и после обрезки, сетка третей, герой 0,21 и 0,28 кадра" decoding="async"></picture>
-      <figcaption><b>AI_PIPELINE_/_06.1</b>Комната 16:9. Стена с открытками занимала 0,21 кадра, после обрезки — 0,28. Это ниже нормы, но дальше уходит окно с вечерним городом, а оно говорит, что ты живёшь не дома. Заголовок переехал на потолок.</figcaption>
+      <figcaption><b>AI_PIPELINE_/_03.1</b>Перекадровка 16:9: заголовок ушёл на потолок, окно с городом осталось.</figcaption>
     </figure>
     <figure class="m4" style="--r:1920/1304">
       <img src="../assets/airbnb/airbnb-proc-keys-layout.webp" width="1920" height="1304" loading="lazy" alt="Airbnb: ключи 3:1, ранняя раскладка и финал, сетка третей" decoding="async">
-      <figcaption><b>AI_PIPELINE_/_06.2</b>Ключи 3:1, ранняя раскладка и финал. Связки висели у верхнего края, и низ кадра пустовал. Теперь они опущены к середине, и верх колец стоит на одной линии с заголовком.</figcaption>
+      <figcaption><b>AI_PIPELINE_/_03.2</b>Раскладка 3:1: связки опущены к линии заголовка.</figcaption>
     </figure>
     <figure class="m4" style="--r:1920/1304">
       <img src="../assets/airbnb/airbnb-proc-keys-3x1.webp" width="1920" height="1304" loading="lazy" alt="Airbnb: ключи 3:1 до и после чистки света, теней и пятен" decoding="async">
-      <figcaption><b>AI_PIPELINE_/_06.3</b>Ключи 3:1, чистка. Это уже не композиция: в раннем кадре пересвет, ключи лежат без тени, по дереву идут пятна. В финале свет ровный, у каждой связки своя тень, подписи недель убраны, карта в углу вырезана по контуру.</figcaption>
+      <figcaption><b>AI_PIPELINE_/_03.3</b>Чистка: пересвет, тени, пятна на дереве.</figcaption>
     </figure>
     <figure class="m4 ax-pair" style="--r:3096/1024;--rm:1537/2070">
       <picture><source media="(max-width:600px)" srcset="../assets/airbnb/airbnb-proc-mockup-n12-m.webp" width="1537" height="2070"><img src="../assets/airbnb/airbnb-proc-mockup-n12.webp" width="3096" height="1024" loading="lazy" alt="Airbnb: мокап в зале прилёта до и после правок" decoding="async"></picture>
-      <figcaption><b>AI_PIPELINE_/_06.4</b>Зал прилёта. Баннер вписан в сцену по четырём точкам рамы. Под ним лежит плакат, который нарисовал генератор, и сдвиг одной точки открывал его край. Теперь каждый мокап проверяю полосами вдоль всех четырёх краёв в полном размере.</figcaption>
+      <figcaption><b>AI_PIPELINE_/_03.4</b>Мокап: баннер вписан в раму по четырём точкам.</figcaption>
     </figure>
     <ul class="ax-plan" aria-label="Правила из правок">
       <li><b>Герой</b><span>От трети до половины кадра, на линии третей. Героя не режу, края кадра не идут по суставам.</span></li>
@@ -238,10 +216,26 @@ window.METRIKA_ID = 111837200; /* счётчик создан 21.08.2026 */
     </ul>
   </section>
   <section class="v3-chapter" data-chapter>
-    <p class="v3-label"><span>AI_PIPELINE_/_07</span><span></span></p>
+    <p class="v3-label"><span>AI_PIPELINE_/_04</span><span></span></p>
+    <div class="m1">
+      <h2>Пайплайн собран под команду</h2>
+      <div class="copy"><p>Приёмы, знание продукта и стиль компании собраны в скиллы и типовые задачи. Сотрудники дописывают их сами — с Claude или со мной.</p></div>
+    </div>
+    <figure class="kmap" aria-label="Типовые задачи"><div class="box l" style="grid-row:1"><b>Приёмы</b>свет, кадр, ретушь</div><div class="box l" style="grid-row:2"><b>Продукт и аудитория</b>как устроен, кто покупает</div><div class="box l" style="grid-row:3"><b>Стиль компании</b>тон, бренд-кит, персонажи</div><svg class="ln ln1" viewBox="0 0 100 300" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="50" x2="50" y2="50"/><line x1="0" y1="150" x2="50" y2="150"/><line x1="0" y1="250" x2="50" y2="250"/><line x1="50" y1="50" x2="50" y2="250"/><line x1="50" y1="150" x2="93" y2="150"/></svg><span class="dn" aria-hidden="true">↓</span><div class="box s"><b>Скиллы</b>правила и журнал опыта</div><svg class="ln ln2" viewBox="0 0 100 300" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="150" x2="93" y2="150"/></svg><span class="dn" aria-hidden="true">↓</span><div class="box h"><b>Типовые задачи</b>баннер · мокап · ресайз</div><svg class="ln ln3" viewBox="0 0 100 300" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="150" x2="50" y2="150"/><line x1="50" y1="50" x2="50" y2="250"/><line x1="50" y1="50" x2="93" y2="50"/><line x1="50" y1="150" x2="93" y2="150"/><line x1="50" y1="250" x2="93" y2="250"/></svg><span class="dn" aria-hidden="true">↓</span><div class="box r" style="grid-row:1"><b>Сотрудник 1</b>берёт задачу с готовым знанием</div><div class="box r" style="grid-row:2"><b>Сотрудник 2</b>другой сюжет, тот же продукт</div><div class="box r" style="grid-row:3"><b>Другая команда</b>другой формат, те же правила</div><span class="back" aria-hidden="true"></span><p class="back-t">Сотрудники пополняют знание сами — с Claude или со мной</p></figure>
+  </section>
+  <section class="v3-chapter" data-chapter>
+    <p class="v3-label"><span>AI_PIPELINE_/_05</span><span></span></p>
+    <div class="m1">
+      <h2>Сначала данные</h2>
+      <div class="copy"><p>Нейросеть собирает данные из любых источников. На них стоят гипотезы, цели, концепт и формат.</p></div>
+    </div>
+    <ul class="ap-src3" aria-label="Источники"><li>Отзывы на Reddit</li><li>Библиотека рекламы Meta</li><li>Письма акционерам</li></ul>
+  </section>
+  <section class="v3-chapter" data-chapter>
+    <p class="v3-label"><span>AI_PIPELINE_/_06</span><span></span></p>
     <div class="m1">
       <h2>Типовые задачи и их метрики</h2>
-      <div class="copy"><p>В базе задач дизайн-отдела RAWMID 1 171 задача. Они сведены к 33 типовым, у каждой своя норма часов.</p><p>Норма — медиана по закрытым задачам, она пересчитывается с каждой новой. Видно, где повторяются правки и сколько стоит каждый тип работы.</p></div>
+      <div class="copy"><p>1&nbsp;171 задача дизайн-отдела RAWMID сведена к 33 типовым. У каждой норма часов — медиана по закрытым задачам.</p></div>
     </div>
     <figure>
     <div class="tmap" aria-label="Типовые задачи дизайн-отдела RAWMID и их нормы"><div class="big"><b>1 171</b><span>задача</span><i>↓</i><b>33</b><span>типовые</span></div><ul><li><span>Полиграфия</span><small>176 задач</small><em></em></li><li><span>Обложки для видео</span><small>140 задач</small><em>4,5 ч</em></li><li><span>Плашки для видео</span><small>133 задачи</small><em>2,5 ч</em></li><li><span>Тексты для постов</span><small>30 задач</small><em>3,5 ч</em></li></ul><div class="card"><div><h3>Обложка YouTube</h3><span class="norm">2,6–8,5 ч</span></div><dl><dt>5</dt><dd>шагов</dd><dt>2</dt><dd>правила</dd><dt>15</dt><dd>удачных примеров</dd></dl><p>Нейросеть подтягивает их в каждую новую обложку и отвечает дизайнеру по этому гайду.</p></div></div>
@@ -249,10 +243,10 @@ window.METRIKA_ID = 111837200; /* счётчик создан 21.08.2026 */
     </figure>
   </section>
   <section class="v3-chapter" data-chapter>
-    <p class="v3-label"><span>AI_PIPELINE_/_08</span><span></span></p>
+    <p class="v3-label"><span>AI_PIPELINE_/_07</span><span></span></p>
     <div class="m1">
       <h2>Как знание переходит дальше</h2>
-      <div class="copy"><p>Каждая правка записывается в журнал опыта со статусом: сказано один раз, подтвердилось, снято. Подтверждённое становится правилом скилла, и следующий кадр начинается с него.</p><p>Знание продукта, собранное на лазере и пропорциях, работает в других сюжетах и форматах: широкий баннер, вертикаль, пост, сторис, письмо.</p><p>Журнал лежит рядом с работой. Кто берёт типовую задачу, начинает с него.</p><p>Новичок берёт типовую задачу и сразу получает журнал и примеры. Опыт не уходит вместе с людьми.</p></div>
+      <div class="copy"><p>Правка проходит путь до правила скилла, и следующая задача начинается с него.</p></div>
     </div>
     <ol class="kflow" aria-label="Путь правки до правила"><li>Сказано один раз</li><li>Подтвердилось</li><li>Правило скилла</li><li>Следующая задача начинается с него</li></ol>
   </section>
