@@ -332,6 +332,46 @@ main h2{line-height:.82!important}
 #week .week-art img{border-radius:0!important;box-shadow:none!important;border:0!important}
 /* v15aj — 05 «Исправил» одним столбцом */
 #example .rm-side .bd-list.good ul{grid-auto-flow:row!important;grid-template-rows:none!important;columns:auto!important}
+/* v15ak — 01 бледные метки; 02 абзац под заголовком */
+#thesis .fact-pill{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;font-weight:400!important;opacity:.5;gap:6px}
+#thesis .fact-pill b{font-weight:400!important}
+#thesis .fact-pill svg{filter:grayscale(1)}
+#rule95 .err-grid .card-95 p{margin:6px 0 12px!important;min-height:3.9em}
+/* v15al — 06 «Пример базы»; 02 подписи бледнее */
+#scale .wrap{position:relative}
+#scale .db-btn{position:absolute;right:0;top:0;height:18.4px;display:flex;align-items:center;margin:0!important;background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+#pop-db{width:min(980px,92vw)!important;max-width:none!important}
+#pop-db .db-table{width:100%;border-collapse:collapse;margin-top:10px;font-size:13px;line-height:1.35}
+#pop-db th{text-align:left;font-weight:600;color:#6b6f78;font-size:11px;text-transform:uppercase;letter-spacing:.04em;padding:6px 10px;border-bottom:1.5px solid #1b2030}
+#pop-db td{padding:9px 10px;border-bottom:1px solid #e6e1d8;vertical-align:top;color:#2b303c}
+#pop-db td:last-child{white-space:nowrap;color:var(--accent)}
+#rule95 .err-thumbs .thumb-cap{opacity:.42!important}
+#rule95 .err-thumbs .thumb-cap span{opacity:1!important}
+/* v15am — 02 колонки на подсетке, h3 к абзацу */
+#rule95 .err-grid .card-95{display:grid!important;grid-row:span 4;grid-template-rows:subgrid!important;row-gap:0!important}
+#rule95 .err-grid .big-num{margin:0 0 10px!important}
+#rule95 .err-grid .card-95 h3{min-height:0!important;margin:0!important;align-self:end}
+#rule95 .err-grid .card-95 p{min-height:0!important;margin:6px 0 16px!important}
+#thesis .facts-bar{column-gap:15px!important}
+/* v15an — 01 метки бледнее; 07 «Что успею» выезжает при наведении */
+#thesis .fact-pill{opacity:.36!important}
+#week .wk-more{display:grid;grid-template-rows:auto 0fr;transition:grid-template-rows .35s ease;margin-top:clamp(18px,2.6vh,26px);outline:0}
+#week .wk-trigger{margin:0!important;cursor:pointer;text-decoration:underline;text-underline-offset:3px;width:max-content}
+#week .wk-more .week-kpis{min-height:0;overflow:hidden;margin:0!important;padding:12px 2px 18px}
+#week .wk-more:hover,#week .wk-more:focus-within,#week .wk-more.open{grid-template-rows:auto 1fr}
+#week .wk-more .kpi-box{opacity:0;transform:translateY(-10px);transition:opacity .25s ease,transform .3s ease;box-shadow:0 6px 18px rgba(0,0,0,.06)}
+#week .wk-more:hover .kpi-box,#week .wk-more:focus-within .kpi-box,#week .wk-more.open .kpi-box{opacity:1;transform:none}
+#week .wk-more .kpi-box:nth-child(2){transition-delay:.05s}#week .wk-more .kpi-box:nth-child(3){transition-delay:.1s}#week .wk-more .kpi-box:nth-child(4){transition-delay:.15s}
+#week .next-step{margin-top:clamp(22px,3.2vh,32px)!important}
+/* v15ao — 02 текст единым блоком; 05 список плотнее */
+#rule95 .err-grid .card-95{grid-row:span 3!important}
+#rule95 .err-grid .big-num{margin:0 0 8px!important}
+#rule95 .err-grid .card-95 h3{align-self:auto!important;margin:0!important}
+#rule95 .err-grid .card-95 p{margin:5px 0 0!important;line-height:1.32!important}
+#rule95 .err-grid .c95-txt{padding-bottom:16px}
+#example .rm-side .bd-list.good{margin-top:24px!important}
+#example .rm-side .bd-list.good ul{margin-top:7px!important;row-gap:3px!important}
+#example .rm-side .bd-list.good li{line-height:1.28!important;margin:0!important}
 </style>
 </head>
 <body>
@@ -371,7 +411,6 @@ main h2{line-height:.82!important}
               <svg viewBox="0 0 20 20" fill="none" stroke="#232a36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="#fff0eb"/><path d="M7.5 10.2l1.8 1.8 3.5-3.8" stroke="#ff6a42" stroke-width="2"/></svg>
               <b>1 пример</b> на реальном отказе
             </span>
-            <button class="info-chip" type="button" popovertarget="pop-scope">границы разбора <span class="i-dot">i</span></button>
           </div>
         </div>
 
@@ -387,10 +426,10 @@ main h2{line-height:.82!important}
         <p class="kicker"><span class="pill-num">02</span>Ролики Ryze · 7–14 дек</p>
         <h2 id="t2">Ошибки вовлечения</h2>
         <div class="cards-95 err-grid">
-<article class="card-95 hot"><span class="big-num">1</span><h3>Заход в лоб</h3><div class="err-thumbs"><a class="thumb-btn" href="assets/media/1513536500718612.mp4#t=0.3" data-video="Ryze · спа" data-start="0.3" data-meta="https://www.facebook.com/ads/library/?id=1513536500718612" data-poster="assets/media/spa-0030.webp"><img src="assets/media/spa-0030.webp" alt="$486 и 0 записей"><div class="thumb-cap"><span>0:00</span>$486 и 0 записей</div></a><a class="thumb-btn" href="assets/media/1178932767928537.mp4#t=1" data-video="Ryze · пекарня" data-start="1" data-meta="https://www.facebook.com/ads/library/?id=1178932767928537" data-poster="assets/media/e-bakery.jpg"><img src="assets/media/e-bakery.jpg" alt="$280 и 0 заказов"><div class="thumb-cap"><span>0:01</span>$280 и 0 заказов</div></a></div><p>Деньги и ноль заказов в первой секунде. Так начинается баннер, и его пролистывают.</p></article>
-<article class="card-95"><span class="big-num">2</span><h3>Заметная генерация</h3><div class="err-thumbs"><a class="thumb-btn" href="assets/media/1594756129072391.mp4#t=16" data-video="Ryze · новости" data-start="16" data-meta="Ryze · «Платные показы, пустые стулья» · ведущая крупно, 18 с" data-poster="assets/media/e-news.jpg"><img src="assets/media/e-news.jpg" alt="Ведущая «новостей»"><div class="thumb-cap"><span>0:18</span>Ведущая «новостей»</div></a><a class="thumb-btn" href="assets/media/1132234926291154.mp4#t=3" data-video="Ryze · ортодонт" data-start="3" data-meta="Ryze · «Пустые записи у ортодонта» · лицо крупно, 5 с" data-poster="assets/media/e-ortho.jpg"><img src="assets/media/e-ortho.jpg" alt="Ортодонт в камеру"><div class="thumb-cap"><span>0:05</span>Ортодонт в камеру</div></a></div><p>Лица и мимика выдают нейросеть, и история перестаёт быть правдоподобной.</p></article>
-<article class="card-95"><span class="big-num">3</span><h3>Отзыв закадровым голосом</h3><div class="err-thumbs"><a class="thumb-btn" href="assets/media/1178722801314341.mp4#t=8.4" data-video="Ryze · Mike" data-start="8.4" data-meta="https://www.facebook.com/ads/library/?id=1178722801314341" data-poster="assets/media/mike-0840.webp"><img src="assets/media/mike-0840.webp" alt="Вступает диктор"><div class="thumb-cap"><span>0:08</span>Вступает диктор</div></a><a class="thumb-btn" href="assets/media/1177688578131711.mp4#t=6" data-video="Ryze · клининг" data-start="6" data-meta="https://www.facebook.com/ads/library/?id=1177688578131711" data-poster="assets/media/e-cleaning.jpg"><img src="assets/media/e-cleaning.jpg" alt="«Интервью» на улице"><div class="thumb-cap"><span>0:06</span>Тоже</div></a></div><p>Герой замолкает, вступает диктор. Повествование обрывается, остаётся реклама.</p></article>
-<article class="card-95"><span class="big-num">4</span><h3>Сбой доходит до эфира</h3><div class="err-thumbs"><a class="thumb-btn" href="assets/media/2186458535287428.mp4#t=24.5" data-video="Ryze · хамелеон" data-start="24.5" data-meta="https://www.facebook.com/ads/library/?id=2186458535287428" data-poster="assets/media/e-chameleon.jpg"><img src="assets/media/e-chameleon.jpg" alt="Цвет скачет"><div class="thumb-cap"><span>0:24</span>Цвет скачет</div></a><a class="thumb-btn" href="assets/media/1901408584607710.mp4#t=27" data-video="Ryze · тортильи" data-start="27" data-meta="Ryze · «Тортильи на углу» · герой застыл в прыжке, 28–32 с" data-poster="assets/media/e-tortillas.jpg"><img src="assets/media/e-tortillas.jpg" alt="Кадр завис в конце"><div class="thumb-cap"><span>0:30</span>Кадр завис в конце</div></a></div><p>Зависший финал, цвет хамелеона в конце скачет. Такое ловится проверкой нейронками до выпуска.</p></article>
+<article class="card-95 hot"><span class="big-num">1</span><div class="c95-txt"><h3>Заход в лоб</h3><p>Деньги и ноль заказов в первой секунде. Так начинается баннер, и его пролистывают.</p></div><div class="err-thumbs"><a class="thumb-btn" href="assets/media/1513536500718612.mp4#t=0.3" data-video="Ryze · спа" data-start="0.3" data-meta="https://www.facebook.com/ads/library/?id=1513536500718612" data-poster="assets/media/spa-0030.webp"><img src="assets/media/spa-0030.webp" alt="$486 и 0 записей"><div class="thumb-cap"><span>0:00</span>$486 и 0 записей</div></a><a class="thumb-btn" href="assets/media/1178932767928537.mp4#t=1" data-video="Ryze · пекарня" data-start="1" data-meta="https://www.facebook.com/ads/library/?id=1178932767928537" data-poster="assets/media/e-bakery.jpg"><img src="assets/media/e-bakery.jpg" alt="$280 и 0 заказов"><div class="thumb-cap"><span>0:01</span>$280 и 0 заказов</div></a></div></article>
+<article class="card-95"><span class="big-num">2</span><div class="c95-txt"><h3>Заметная генерация</h3><p>Лица и мимика выдают нейросеть, и история перестаёт быть правдоподобной.</p></div><div class="err-thumbs"><a class="thumb-btn" href="assets/media/1594756129072391.mp4#t=16" data-video="Ryze · новости" data-start="16" data-meta="Ryze · «Платные показы, пустые стулья» · ведущая крупно, 18 с" data-poster="assets/media/e-news.jpg"><img src="assets/media/e-news.jpg" alt="Ведущая «новостей»"><div class="thumb-cap"><span>0:18</span>Ведущая «новостей»</div></a><a class="thumb-btn" href="assets/media/1132234926291154.mp4#t=3" data-video="Ryze · ортодонт" data-start="3" data-meta="Ryze · «Пустые записи у ортодонта» · лицо крупно, 5 с" data-poster="assets/media/e-ortho.jpg"><img src="assets/media/e-ortho.jpg" alt="Ортодонт в камеру"><div class="thumb-cap"><span>0:05</span>Ортодонт в камеру</div></a></div></article>
+<article class="card-95"><span class="big-num">3</span><div class="c95-txt"><h3>Отзыв закадровым голосом</h3><p>Герой замолкает, вступает диктор. Повествование обрывается, остаётся реклама.</p></div><div class="err-thumbs"><a class="thumb-btn" href="assets/media/1178722801314341.mp4#t=8.4" data-video="Ryze · Mike" data-start="8.4" data-meta="https://www.facebook.com/ads/library/?id=1178722801314341" data-poster="assets/media/mike-0840.webp"><img src="assets/media/mike-0840.webp" alt="Вступает диктор"><div class="thumb-cap"><span>0:08</span>Вступает диктор</div></a><a class="thumb-btn" href="assets/media/1177688578131711.mp4#t=6" data-video="Ryze · клининг" data-start="6" data-meta="https://www.facebook.com/ads/library/?id=1177688578131711" data-poster="assets/media/e-cleaning.jpg"><img src="assets/media/e-cleaning.jpg" alt="«Интервью» на улице"><div class="thumb-cap"><span>0:06</span>Тоже</div></a></div></article>
+<article class="card-95"><span class="big-num">4</span><div class="c95-txt"><h3>Сбой доходит до эфира</h3><p>Зависший финал, цвет хамелеона в конце скачет. Такое ловится нейронками до выпуска.</p></div><div class="err-thumbs"><a class="thumb-btn" href="assets/media/2186458535287428.mp4#t=24.5" data-video="Ryze · хамелеон" data-start="24.5" data-meta="https://www.facebook.com/ads/library/?id=2186458535287428" data-poster="assets/media/e-chameleon.jpg"><img src="assets/media/e-chameleon.jpg" alt="Цвет скачет"><div class="thumb-cap"><span>0:24</span>Цвет скачет</div></a><a class="thumb-btn" href="assets/media/1901408584607710.mp4#t=27" data-video="Ryze · тортильи" data-start="27" data-meta="Ryze · «Тортильи на углу» · герой застыл в прыжке, 28–32 с" data-poster="assets/media/e-tortillas.jpg"><img src="assets/media/e-tortillas.jpg" alt="Кадр завис в конце"><div class="thumb-cap"><span>0:30</span>Кадр завис в конце</div></a></div></article>
 </div>
       </div>
     </section>
@@ -535,9 +574,10 @@ main h2{line-height:.82!important}
     </style>
     <section class="slide" id="scale" aria-labelledby="t6">
       <div class="wrap">
-        <p class="kicker"><span class="pill-num">06</span>Learning loop · команда + ИИ</p>
+        <p class="kicker"><span class="pill-num">06</span>База знаний · команда + ИИ</p>
+        <button class="kicker db-btn" type="button" popovertarget="pop-db">Пример базы ↗</button>
         <h2 id="t6">Стартап растёт со скоростью своего <span class="hand">learning</span> loop</h2>
-        <p class="subline">Команда растит навыки и пайплайн, а опыт остаётся в базе компании.</p>
+        <p class="subline">Команда качает базу знаний (скиллы, pipeline), а опыт остаётся в компании.</p>
         <ol class="loop">
           <li><span class="lp-step">1<span class="lp-dot">·</span>Смотрю</span><b>193</b><span class="lp-txt">ролика Ryze и Holo разобраны по кадрам<span class="lp-sub"><b class="sm">78</b> цитат аудитории с Reddit и Shopify</span></span></li>
           <li><span class="lp-step">2<span class="lp-dot">·</span>Нахожу</span><b>10+</b><span class="lp-txt">ошибок вовлечения<br><b class="sm">10+</b> паттернов · <b class="sm">10+</b> гипотез</span></li>
@@ -554,15 +594,15 @@ main h2{line-height:.82!important}
         <div>
           <p class="kicker"><span class="pill-num">07</span>Тестовая неделя</p>
           <h2 id="t7">Одна неделя на ваших задачах</h2>
-          <p class="subline">Беру на неделю ролики, статику, соцсети или сайт и в конце показываю результат по вашему критерию. Все материалы остаются у Ryze.</p>
+          <p class="subline">Беру на неделю ролик, статику, соцсети или другую коммуникацию и в конце показываю результат по вашим критериям. Все материалы остаются в Ryze.</p>
 
-          <p class="week-cap">Что успею за неделю, например</p>
+          <div class="wk-more" tabindex="0"><p class="kicker wk-trigger">Что успею за неделю ↗</p>
           <div class="week-kpis">
             <div class="kpi-box"><strong>3</strong><span>раскадровки</span><small>на живых возражениях аудитории</small></div>
             <div class="kpi-box"><strong>1</strong><span>ролик</span><small>доведённый до кинокадра</small></div>
             <div class="kpi-box"><strong>10+</strong><span>ошибок</span><small>в чек-листе проверки до выпуска</small></div>
             <div class="kpi-box"><strong>1</strong><span>база</span><small>паттернов и гипотез, остаётся у вас</small></div>
-          </div>
+          </div></div>
 
           <p class="next-step"><b>Предлагаю следующий шаг</b> — созвон на 15–20 минут для выбора задач и критериев на неделю.</p>
         </div>
@@ -574,10 +614,9 @@ main h2{line-height:.82!important}
     </section>
 
     <!-- POPOVERS (HIDDEN DETAILS) -->
-    <aside class="popover-card" id="pop-scope" popover>
-      <strong>Границы разбора</strong>
-      <p>Данные о досмотре и окупаемости в библиотеке Meta закрыты, а сильные стороны Ryze изнутри мне неизвестны. Поэтому все наблюдения про Holo и Ryze — это разбор публичных объявлений и гипотезы, которые проверяются на ваших данных.</p>
-      <p>В примерах заложены только публично заявленные функции Ryze (аудит, карточка <code>Approve</code>, <code>Revert</code>). AI-«отзывы живых клиентов» исключены (граница FTC и доверия).</p>
+    <aside class="popover-card db-pop" id="pop-db" popover>
+      <strong>Пример базы · гипотезы</strong>
+      <table class="db-table"><thead><tr><th>Источник</th><th>Гипотеза</th><th>Ролик</th><th>Критерий</th><th>Статус</th></tr></thead><tbody><tr><td>Ошибка «Заход в лоб», слайд 02</td><td>Ролик открывается бытовой сценой, цена появляется позже. Досмотр первых 3 секунд вырастет.</td><td>Ремейк «Слежки», слайд 05</td><td>Досмотр 3 с выше, чем у оригинала</td><td>Аниматик готов</td></tr><tr><td>Ошибка «Заметная генерация», слайд 02</td><td>Лица и мимика без примет нейросети. Зритель досмотрит до продукта.</td><td>Те же кадры с проработкой текстур</td><td>Досмотр до 50%</td><td>К тесту</td></tr><tr><td>Отказ «Хватит Google-профиля — зачем платить?», слайд 04</td><td>Ответ на возражение показан сравнением до и после в одном кадре.</td><td>Новый сюжет на этом отказе</td><td>CTR на сайт</td><td>К тесту</td></tr><tr><td>Ошибка «Сбой доходит до эфира», слайд 02</td><td>Каждый ролик перед запуском проходит чек-лист из 10+ ошибок.</td><td>Все ролики недели</td><td>0 роликов с ошибкой из чек-листа</td><td>Чек-лист собран</td></tr></tbody></table>
     </aside>
 
     <aside class="popover-card" id="pop-cep" popover>
