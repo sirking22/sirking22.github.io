@@ -1,0 +1,695 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Кейс Ryze AI · От спроса к ролику, который не пролистывают</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../ryze-case-k8v3/assets/v10.css">
+  <script src="../ryze-case-k8v3/assets/deck-v10.js" defer></script>
+<style>
+  #rule95 .pot-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: clamp(10px, 1.6vh, 18px); }
+  #rule95 .pot-grid .big-num { font-size: clamp(28px, 4.5vh, 44px); }
+  #rule95 .pot-grid h3 { margin: 4px 0 6px; }
+  #rule95 .pot-grid p { margin: 0; }
+  @media (max-width: 700px) { #rule95 .pot-grid { grid-template-columns: 1fr; } }
+</style>
+<style>/* v14: строка Holo на 04 */ #objections .subline{font-size:clamp(12px,1.6vh,15px);line-height:1.3;margin:2px 0 0;max-width:none}</style>
+<style>/* v15 */
+#thesis .sub2{margin-top:6px;font-weight:600}
+#rule95 .err-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,1.4vw,18px)}
+#rule95 .err-grid .card-95 p{font-size:clamp(12px,1.6vh,15px);margin:4px 0 8px}
+#rule95 .err-thumbs{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#rule95 .err-thumbs .thumb-btn img,#rule95 .thumb-slot{width:100%;height:clamp(105px,21vh,200px);object-fit:cover;border-radius:8px;display:block}
+#rule95 .thumb-slot{border:1px dashed rgba(255,255,255,.35);display:flex;align-items:center;justify-content:center;font-size:12px;opacity:.6}
+#rule95 .err-thumbs .thumb-cap{font-size:11px}
+#compare .bd-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.6vw,24px);margin-top:clamp(6px,1.2vh,14px)}
+#compare .bd-col{background:#fff;border-radius:14px;padding:clamp(8px,1.2vh,14px);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+#compare .bd-col h3{margin:4px 0 6px;font-size:clamp(15px,2.1vh,20px)}
+#compare .bd-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}
+#compare .bd-strip img{width:100%;height:clamp(110px,22vh,210px);object-fit:cover;border-radius:6px;display:block}
+#compare .bd-strip .thumb-cap{font-size:10.5px}
+#compare .bd-lists{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px;font-size:clamp(12px,1.65vh,15px)}
+#compare .bd-col.holo .bd-lists{grid-template-columns:1fr}
+#compare .bd-list ul{margin:4px 0 0;padding-left:16px}#compare .bd-list li{margin:2px 0}
+#compare .bd-list.good b{color:#1a7f4b}#compare .bd-list.bad b{color:#d9480f}
+#objections .wrap{position:relative}#objections .holo-corner{position:absolute;top:0;right:clamp(16px,3vw,48px);width:clamp(220px,20vw,290px);font-size:12px;z-index:2}
+#objections .hc-thumbs{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:4px}
+#objections .hc-thumbs img{width:100%;height:clamp(70px,12vh,120px);object-fit:cover;border-radius:6px;display:block}
+#objections .hc-thumbs .thumb-cap{font-size:10px}
+#scale .flow-strip{display:none}
+
+/* v15b композиция 02 и 04 */
+#rule95 h2{margin-bottom:clamp(16px,2.8vh,30px)}
+#rule95 .err-grid .card-95{grid-template-rows:auto auto auto 1fr;gap:6px;align-content:stretch}
+#rule95 .err-grid .card-95 h3{line-height:1.08;margin-top:-2px}
+#rule95 .err-thumbs{align-self:end}
+#rule95 .err-thumbs .thumb-cap{display:block;height:38px;line-height:14px;box-sizing:border-box;overflow:hidden}
+#rule95 .err-thumbs .thumb-cap span{margin-right:5px}
+#objections .holo-corner{width:clamp(250px,22vw,320px)}
+#objections .hc-thumbs{gap:10px}
+#objections .hc-thumbs .thumb-btn{display:grid;grid-template-columns:clamp(54px,4.6vw,68px) 1fr;align-items:center;background:transparent;border:0}
+#objections .hc-thumbs img{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:6px}
+#objections .hc-thumbs .thumb-cap{background:transparent;color:inherit;font-size:11px;line-height:1.25;flex-direction:column;gap:2px;padding:0 0 0 7px}
+
+/* v15c сноски кадров 03 */
+#compare .bd-strip .thumb-btn{position:relative}
+#compare .hv-note{position:absolute;left:0;right:0;top:0;padding:7px 7px 9px;background:linear-gradient(180deg,rgba(12,14,20,.92),rgba(12,14,20,.75));color:#fff;font-size:12px;line-height:1.25;opacity:0;transition:opacity .15s;pointer-events:none}
+#compare .bd-strip .thumb-btn:hover .hv-note,#compare .bd-strip .thumb-btn:focus-visible .hv-note,#compare .bd-strip .thumb-btn.force .hv-note{opacity:1}
+#compare .bd-strip .thumb-btn::after{content:"i";position:absolute;top:5px;right:5px;width:15px;height:15px;border-radius:50%;background:rgba(255,255,255,.85);color:#232a36;font:700 10px/15px var(--mono);text-align:center}
+#compare .bd-strip .thumb-btn:hover::after{opacity:0}
+
+/* v15d */
+#compare .hv-note{font-size:11px;padding:24px 6px 9px;hyphens:auto;-webkit-hyphens:auto;overflow-wrap:break-word}
+#compare .bd-strip .thumb-btn.force::after{opacity:0}
+#compare .bd-strip .thumb-cap{display:block;height:34px;line-height:13px;overflow:hidden;box-sizing:border-box}
+#compare .bd-strip .thumb-cap span{margin-right:4px}
+
+/* v15e */
+#compare .bd-col.holo .bd-lists{grid-template-columns:1fr 1fr}
+#compare .bd-strip .thumb-btn::after{display:none}
+#compare .bd-strip .thumb-btn:has(.hv-note)::after{display:block}
+
+/* v15f */
+#scale h2{max-width:none;white-space:nowrap}
+
+/* v15g */
+#compare .meta-a{font-size:10px;font-weight:700;color:#232a36;background:#e9edf3;padding:3px 8px;border-radius:999px;letter-spacing:.02em}
+#objections .obj-header{display:flex;justify-content:space-between;align-items:flex-end;gap:32px}
+#objections h2{max-width:none}#objections h2 .nw{white-space:nowrap}
+#objections .obj-header .obj-hint{display:block;margin-top:10px;white-space:nowrap}
+#objections .holo-corner{position:static;width:auto;flex:0 0 auto;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:12px}
+#objections .holo-corner>span{display:block;margin-bottom:8px;font-weight:600}
+#objections .hc-thumbs{display:flex;gap:16px;margin:0}
+#objections .hc-thumbs .thumb-btn{grid-template-columns:54px 128px;gap:8px}
+#objections .hc-thumbs .thumb-cap{padding:0}
+#scale h2{font-size:clamp(36px,4.4vw,60px);line-height:.96}
+
+/* v15h */
+#objections .obj-header .obj-hint{display:inline-block}
+#scale h2{font-size:clamp(36px,4.4vw,60px)!important;line-height:.96!important}
+
+/* v15i 06 база */
+#scale .kb-stats{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+#scale .kb-stats span{padding:6px 12px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:13px;color:var(--ink-muted)}
+#scale .kb-stats b{color:var(--ink);font-size:16px;margin-right:4px}
+#scale .builder-ui>input{position:absolute;opacity:0;pointer-events:none}
+#scale .kb-tabs{display:flex;gap:2px;flex-wrap:wrap;margin-top:12px}
+#scale .kb-tabs label{padding:7px 12px;border:1px solid var(--line);border-bottom:0;border-radius:10px 10px 0 0;background:#f1f3f6;font-size:12.5px;cursor:pointer;color:var(--ink-muted)}
+#scale .kb-p{display:none}
+#scale .kb-panels .ui-table-wrap{border-top-left-radius:0}
+#scale .kb-ph{font-size:11px;color:var(--ink-muted);margin-top:6px}
+#kb-con:checked~.kb-panels .p-con{display:block}
+#kb-con:checked~.kb-tabs label[for=kb-con]{background:#fff;color:var(--ink);font-weight:650}
+#kb-hyp:checked~.kb-panels .p-hyp{display:block}
+#kb-hyp:checked~.kb-tabs label[for=kb-hyp]{background:#fff;color:var(--ink);font-weight:650}
+#kb-aud:checked~.kb-panels .p-aud{display:block}
+#kb-aud:checked~.kb-tabs label[for=kb-aud]{background:#fff;color:var(--ink);font-weight:650}
+#kb-fmt:checked~.kb-panels .p-fmt{display:block}
+#kb-fmt:checked~.kb-tabs label[for=kb-fmt]{background:#fff;color:var(--ink);font-weight:650}
+#kb-epi:checked~.kb-panels .p-epi{display:block}
+#kb-epi:checked~.kb-tabs label[for=kb-epi]{background:#fff;color:var(--ink);font-weight:650}
+#kb-med:checked~.kb-panels .p-med{display:block}
+#kb-med:checked~.kb-tabs label[for=kb-med]{background:#fff;color:var(--ink);font-weight:650}
+#kb-cmp:checked~.kb-panels .p-cmp{display:block}
+#kb-cmp:checked~.kb-tabs label[for=kb-cmp]{background:#fff;color:var(--ink);font-weight:650}
+
+/* v15j 06 композиция */
+#scale .kb-head{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:end}
+#scale .kb-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+#scale .kb-title{font:700 11px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+#scale .kb-nums{display:flex;gap:20px}
+#scale .kb-nums div{display:flex;flex-direction:column;gap:3px}
+#scale .kb-nums b{font-family:var(--display);font-size:34px;line-height:.9;color:var(--ink)}
+#scale .kb-nums span{font-size:11.5px;color:var(--ink-muted);white-space:nowrap}
+#scale .kb-out{margin-top:10px;padding-top:8px;border-top:1px solid var(--line);font-size:12.5px;color:var(--ink)}
+#scale .builder-ui{border:0!important;background:transparent!important;padding:0!important;box-shadow:none!important;margin-top:18px}
+#scale .kb-tabs{margin-top:0;align-items:flex-end}
+#scale .kb-notes{order:2;margin-left:auto;display:flex;gap:6px;padding-bottom:4px}
+#scale .kb-tabs label{order:1}
+#scale .kb-panels .ui-table-wrap{margin-top:0}
+#scale .kb-p{position:relative}
+#scale .kb-ph{position:absolute;top:9px;right:14px;margin:0;font-size:10.5px}
+
+/* v15k */
+#scale .builder-ui{margin-top:28px!important}
+#scale .kb-panels{border:1px solid var(--line);border-radius:0 14px 14px 14px;background:var(--surface);overflow:hidden;box-shadow:var(--shadow-sm)}
+#scale .kb-ph{position:static;text-align:right;padding:7px 14px 0;font-size:10.5px}
+#scale .kb-p{display:none;flex-direction:column}
+
+/* v15l 06 цикл */
+#scale h2{white-space:normal!important;max-width:22ch!important}
+#scale .loop{list-style:none;padding:0;margin:clamp(20px,3.6vh,36px) 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;counter-reset:none}
+#scale .loop li{position:relative;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px}
+#scale .loop li:not(:last-child)::after{content:"→";position:absolute;right:-22px;top:50%;transform:translateY(-50%);font-size:20px;color:var(--ink-muted)}
+#scale .loop .lp-hot{border-color:rgb(255 106 66 / .6);background:linear-gradient(180deg,rgb(255 106 66 / .08),#fff)}
+#scale .lp-step{font:700 11px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+#scale .loop li>b{font-family:var(--display);font-size:clamp(44px,6vh,64px);line-height:.9;color:var(--ink)}
+#scale .lp-txt{font-size:13.5px;line-height:1.4;color:var(--ink-muted)}
+#scale .lp-txt .sm{color:var(--ink);font-weight:700}
+#scale .loop-foot{margin-top:18px;font-size:14px;color:var(--ink-muted)}
+
+#scale .loop{margin-top:clamp(24px,4vh,40px)!important}
+
+/* v15m */
+@font-face{font-family:"Caveat";font-weight:500;font-display:swap;src:url(../ryze-case-k8v3/assets/caveat-500-cyrillic.woff2) format("woff2");unicode-range:U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:"Caveat";font-weight:500;font-display:swap;src:url(../ryze-case-k8v3/assets/caveat-500-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+.hand{font-family:"Caveat",cursive;font-weight:500;color:var(--accent);font-size:1.12em;letter-spacing:0;line-height:.8}
+.fn-mark{vertical-align:baseline!important;position:relative;top:-.5em}
+#compare .meta-a{background:none!important;padding:0!important;color:var(--ink-muted)!important;opacity:.75;font-weight:500!important;font-size:10.5px!important}
+#compare .bd-col{padding:clamp(14px,2vh,22px) clamp(16px,1.6vw,24px)!important}
+#compare .bd-strip{gap:6px}
+#compare .bd-lists{margin-top:14px!important}
+.q-tip{display:inline-grid;place-items:center;width:17px;height:17px;margin-left:6px;border-radius:50%;border:1px solid currentColor;font:700 10.5px/1 var(--sans);cursor:help;position:relative;vertical-align:1px}
+.q-tip:hover::after,.q-tip:focus::after{content:attr(data-tip);position:absolute;left:24px;top:50%;transform:translateY(-50%);white-space:nowrap;background:#232a36;color:#fff;padding:5px 9px;border-radius:6px;font:500 12px/1.2 var(--sans);letter-spacing:0;text-transform:none;z-index:5}
+#objections .holo-corner{border:0!important;padding:0!important;background:none!important}
+#objections .holo-corner>span{margin-bottom:6px!important;font-size:12px}
+#objections .hc-thumbs{border:1px solid var(--line);border-radius:12px;background:#fff;padding:10px 12px;gap:14px!important}
+#objections .hc-thumbs .thumb-btn{grid-template-columns:54px 104px!important;gap:10px}
+#scale .loop{gap:32px!important}
+#scale .loop li{padding:22px 22px 24px!important;gap:10px!important}
+#scale .loop li:not(:last-child)::after{right:-25px!important}
+
+.hand{margin-right:.18em;padding-right:.04em}
+
+/* v15n */
+.hand{font-size:1.29em!important;letter-spacing:-.03em!important}
+#scale .lp-dot{margin:0 .12em}
+
+/* v15o */
+.hand{letter-spacing:-.06em!important;margin:0 -.04em 0 -.1em!important;padding-right:.06em!important}
+#scale .loop li{gap:0!important}
+#scale .lp-step{margin-bottom:16px}
+#scale .loop li>b{margin-bottom:6px}
+
+/* v15p */
+.hand{margin:0 .08em 0 -.06em!important}
+#week .week-cap{margin-top:clamp(18px,3vh,28px);font:700 11px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-muted)}
+#week .week-kpis{margin-top:10px!important}
+
+/* v15q */
+#week .week-kpis{grid-template-columns:repeat(4,1fr)!important;gap:8px!important}
+#week .kpi-box{padding:10px 12px!important}
+#week .kpi-box small{font-size:11px;line-height:1.3}
+/* v15r — deai + i-dot */
+.i-dot{display:inline-grid;place-items:center;width:1.15em;height:1.15em;border:1px solid currentColor;border-radius:50%;font:600 .72em/1 Georgia,serif;font-style:italic;margin-left:.3em;vertical-align:.08em}
+/* v15s — 02 светлый редакционный */
+#rule95 .err-grid{gap:clamp(18px,2.4vw,36px)!important}
+#rule95 .err-grid .card-95{background:none!important;border:0!important;border-top:1.5px solid currentColor!important;border-radius:0!important;box-shadow:none!important;padding:12px 0 0!important;color:inherit}
+#rule95 .err-grid .card-95.hot{border-top:3px solid var(--accent)!important}
+#rule95 .err-grid .card-95::before,#rule95 .err-grid .card-95::after{display:none!important}
+#rule95 .err-grid .big-num{font-family:'Caveat',cursive!important;font-weight:500!important;font-size:clamp(44px,6.2vh,60px)!important;line-height:.75!important;color:var(--accent)!important;background:none!important;letter-spacing:0;-webkit-text-fill-color:var(--accent)}
+#rule95 .err-grid .card-95 p{color:#3a3d45!important;opacity:1}
+#rule95 .err-thumbs{gap:8px!important}
+#rule95 .err-thumbs .thumb-btn{background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
+#rule95 .err-thumbs .thumb-btn img{height:clamp(120px,25vh,236px)!important;border-radius:3px!important}
+#rule95 .err-thumbs .thumb-cap{position:static!important;background:none!important;color:inherit!important;opacity:.7;padding:6px 0 0!important;backdrop-filter:none!important}
+#rule95 .err-thumbs .thumb-cap span{opacity:.6;font-variant-numeric:tabular-nums}
+/* v15t — межстрочное заголовков, отступы, прилипание */
+html{scroll-snap-type:y mandatory}
+main>section{scroll-snap-align:start}
+#thesis h1{line-height:.8!important}
+main h2{line-height:.82!important}
+#objections h2,#example h2{line-height:.864!important}
+#thesis .subline:not(.sub2){max-width:none!important}
+#thesis .sub2{margin-top:clamp(16px,2.4vh,24px)!important}
+#rule95 h2{margin-bottom:clamp(28px,4.2vh,40px)!important}
+#compare h2{margin-bottom:clamp(18px,2.6vh,24px)!important}
+#scale h2{margin-bottom:16px!important}
+#objections .obj-grid{gap:20px!important}
+#objections .obj-card{padding:16px!important}
+#example .beats-col{gap:16px!important}
+#week .week-kpis{gap:14px!important}
+#week .kpi-box{padding:12px!important;display:flex!important;flex-direction:column!important;justify-content:flex-start!important;min-height:0!important;gap:0!important}
+#week .kpi-box strong{line-height:.82!important;margin:0 0 4px!important}
+#week .kpi-box span{margin:0 0 2px!important}
+#scale h2,#scale .wrap h2{line-height:.82!important}
+/* v15v — 05 ремейк */
+#example .rm-grid{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,3vw,48px);align-items:start;margin-top:clamp(18px,2.6vh,28px)}
+#example .rm-video{position:relative;display:block;border-radius:10px;overflow:hidden;line-height:0}
+#example .rm-video video{height:clamp(300px,56vh,520px);aspect-ratio:9/16;object-fit:cover;display:block;background:#111}
+#example .rm-btn{position:absolute;right:12px;bottom:12px;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.92);color:var(--accent);display:grid;place-items:center;font-size:16px;padding-left:3px;line-height:1}
+#example .rm-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+#example .rm-strip img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:4px;display:block}
+#example .rm-side .bd-list{margin-top:clamp(18px,2.6vh,28px);font-size:clamp(14px,1.9vh,17px)}
+#example .rm-side .bd-list b{color:#1a7f4b}
+#example .rm-side ul{margin:6px 0 0;padding-left:18px;columns:2;column-gap:28px}
+#example .rm-side li{margin:0 0 6px;break-inside:avoid}
+#example .rm-note{margin-top:14px;font-size:13px;color:var(--ink-muted)}
+#example .rm-test{display:inline-block;margin-top:clamp(14px,2vh,22px);font-weight:700;color:var(--accent);text-decoration:none;border-bottom:1.5px solid currentColor;padding-bottom:2px}
+#example h2{max-width:none!important}
+#example .rm-video video{height:clamp(280px,52vh,500px)!important}
+/* v15w — финальная плашка на небе */
+#example .rm-last{position:relative}
+#example .rm-end{position:absolute;left:0;right:0;top:8%;text-align:center;color:#fff;text-shadow:0 1px 6px rgba(20,50,110,.45);line-height:1.15}
+#example .rm-end b{display:block;font:800 clamp(15px,2.1vh,20px)/1 var(--sans,system-ui);letter-spacing:-.01em;margin-bottom:5px}
+#example .rm-end span{display:block;font-size:clamp(8.5px,1.15vh,11px);font-weight:600;opacity:.95}
+/* v15x — 03 межстрочное и ID, 05 сноска и список */
+#compare h2{line-height:.74!important}
+#compare .meta-a{font-size:8.4px!important}
+#example .rm-side ul{columns:auto!important;display:grid;grid-template-rows:auto auto;grid-auto-flow:column;grid-auto-columns:max-content;column-gap:36px}
+#example .rm-note{margin-top:10px!important;line-height:1.3}
+#example .rm-vcol{display:flex;flex-direction:column}
+#example .rm-test{margin-top:12px!important}
+#example .rm-tip{font-family:var(--sans,system-ui)!important;font-size:15px!important;vertical-align:top;margin-left:10px;position:relative;top:.4em}
+#example .rm-vcol{align-items:flex-start}
+#example .rm-vcol .rm-note{width:0;min-width:100%}
+#example .rm-tip{width:22px!important;height:22px!important;font-size:13px!important}
+#example .rm-tip:hover::after,#example .rm-tip:focus::after{white-space:normal!important;width:300px;font:500 14px/1.35 var(--sans,system-ui);letter-spacing:0;text-transform:none;top:0!important;transform:none!important;z-index:20}
+#scale ol.loop>li.lp-hot{background:#ffeee7!important;background-image:none!important;box-shadow:0 0 0 2px var(--accent),0 6px 24px rgba(0,0,0,.25)!important}
+#scale ol.loop>li.lp-hot .lp-step{color:var(--accent)!important}
+#scale .loop-foot{margin-top:clamp(24px,3.4vh,34px)!important}
+/* v15z — 05 акцентный тёмно-синий */
+#example{background:#14204a!important;color:#fff}
+#example .kicker{color:#ffb39c!important}
+#example .kicker .pill-num{background:rgba(255,255,255,.12)!important;color:#fff!important}
+#example h2{color:#fff!important}
+#example .rm-side .bd-list,#example .rm-side li{color:rgba(255,255,255,.9)!important}
+#example .rm-side .bd-list b{color:#7fe0a8!important}
+#example .rm-note{color:rgba(255,255,255,.65)!important}
+#example .rm-tip{color:#fff}
+#example .rm-head{display:flex;align-items:baseline;justify-content:space-between;gap:24px}
+#example .rm-head .rm-test{margin:0!important;color:#ff8a66;white-space:nowrap}
+#example .rm-strip img{box-shadow:0 4px 16px rgba(0,0,0,.35)}
+/* v15aa — 05 цвет kicker, фон; 07 kpi */
+#example .kicker{color:var(--accent)!important}
+#example .kicker .pill-num{color:var(--accent)!important;background:rgba(255,106,66,.16)!important}
+#example{background:radial-gradient(60% 70% at 85% 15%,rgba(72,110,230,.35),transparent 70%),radial-gradient(50% 60% at 10% 95%,rgba(255,106,66,.18),transparent 70%),radial-gradient(80% 80% at 40% 40%,#1b2a62,transparent 80%),linear-gradient(160deg,#101a3f,#14204a 55%,#0d1534)!important}
+#week .kpi-box{display:grid!important;grid-template-columns:auto 1fr;column-gap:8px;row-gap:6px;align-items:baseline;padding:14px!important}
+#week .kpi-box strong{grid-column:1;margin:0!important;line-height:1!important}
+#week .kpi-box span{grid-column:2;margin:0!important}
+#week .kpi-box small{grid-column:1/-1;margin:0!important}
+#week .week-kpis{gap:18px!important}
+#example .rm-tip{top:13px!important}
+/* v15ab — kpi: цифра со словом, развести */
+#week .kpi-box{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:0!important;padding:14px!important}
+#week .kpi-box strong{display:block;line-height:.9!important;margin:0 0 6px!important}
+#week .kpi-box span{display:block;margin:0 0 3px!important;font-weight:700}
+#week .kpi-box small{display:block;margin:0!important}
+#week .week-kpis{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:18px!important}
+#week .kpi-box strong{line-height:.74!important;margin:0 0 4px!important}
+/* v15ac — 01 картинка без рамки */
+#thesis .hero-art{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;border-radius:0!important}
+#thesis .hero-art img{border-radius:0!important;box-shadow:none!important;border:0!important}
+#thesis .hero-art img{mix-blend-mode:normal}
+/* v15ad — 06 межстрочное, обводки, чип, 02 отступ */
+#scale h2,#scale .wrap h2{line-height:.70!important}
+#scale .lp-sub{display:block;margin-top:8px}
+#scale ol.loop>li.lp-hot{box-shadow:0 0 0 1px var(--accent),0 6px 24px rgba(0,0,0,.08)!important;border-width:1px!important}
+#objections .obj-card.featured{border-width:1px!important}
+#thesis .info-chip{zoom:.85}
+#thesis .info-chip .i-dot{zoom:1.1765}
+#rule95 h2{margin-bottom:clamp(31px,4.6vh,44px)!important}
+#scale ol.loop>li.lp-hot{box-shadow:0 6px 24px rgba(0,0,0,.08)!important;border:1px solid var(--accent)!important}
+/* v15ae — межстрочное 03/06 по видимому шагу строк, сноски 01 */
+#compare h2 .hand,#scale h2 .hand{line-height:0!important}
+#compare h2{line-height:.88!important}
+#scale h2,#scale .wrap h2{line-height:.865!important}
+#thesis .fn-mark{padding:0!important;width:17px;height:17px;box-sizing:border-box;display:inline-grid!important;place-items:center;text-align:center;line-height:1!important;font-variant-numeric:tabular-nums}
+/* v15af — 02 абзац под кадрами, 03 без плашек */
+#rule95 .err-grid .card-95{display:flex!important;flex-direction:column;gap:0!important}
+#rule95 .err-grid .big-num{margin:0 0 6px!important}
+#rule95 .err-grid .card-95 h3{margin:0 0 12px!important;min-height:2.16em}
+#rule95 .err-thumbs{align-self:stretch!important}
+#rule95 .err-thumbs .thumb-cap{height:auto!important;min-height:0!important;padding:5px 0 0!important}
+#rule95 .err-grid .card-95 p{margin:10px 0 0!important}
+#compare .ad-meta{justify-content:flex-start!important}
+#rule95 .err-thumbs .thumb-btn img{height:clamp(140px,31vh,280px)!important}
+#rule95 .err-thumbs .thumb-cap{min-height:33px!important;line-height:14px!important}
+#rule95 .err-grid .card-95.hot{padding-top:10.5px!important}
+/* v15ag — 05 пастельный холодный вместо тёмно-синего */
+#example{background:#f4eee5!important;color:var(--ink,#1b2030)!important}
+#example h2{color:var(--ink,#1b2030)!important}
+#example .kicker .pill-num{background:rgba(255,106,66,.14)!important}
+#example .rm-side .bd-list,#example .rm-side li{color:#2b303c!important}
+#example .rm-side .bd-list b{color:#1a7f4b!important}
+#example .rm-note{color:#5d6575!important}
+#example .rm-tip{color:#2b303c!important}
+#example .rm-head .rm-test{color:var(--accent)!important}
+#example .rm-strip img{box-shadow:0 2px 8px rgba(20,30,60,.12)!important}
+/* v15ah — 07 картинка без рамки и фона */
+#week .week-art{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;border-radius:0!important}
+#week .week-art img{border-radius:0!important;box-shadow:none!important;border:0!important}
+/* v15aj — 05 «Исправил» одним столбцом */
+#example .rm-side .bd-list.good ul{grid-auto-flow:row!important;grid-template-rows:none!important;columns:auto!important}
+/* v15ak — 01 бледные метки; 02 абзац под заголовком */
+#thesis .fact-pill{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;font-weight:400!important;opacity:.5;gap:6px}
+#thesis .fact-pill b{font-weight:400!important}
+#thesis .fact-pill svg{filter:grayscale(1)}
+#rule95 .err-grid .card-95 p{margin:6px 0 12px!important;min-height:3.9em}
+/* v15al — 06 «Пример базы»; 02 подписи бледнее */
+#scale .wrap{position:relative}
+#scale .db-btn{position:absolute;right:0;top:0;height:18.4px;display:flex;align-items:center;margin:0!important;background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+#pop-db{width:min(980px,92vw)!important;max-width:none!important}
+#pop-db .db-table{width:100%;border-collapse:collapse;margin-top:10px;font-size:13px;line-height:1.35}
+#pop-db th{text-align:left;font-weight:600;color:#6b6f78;font-size:11px;text-transform:uppercase;letter-spacing:.04em;padding:6px 10px;border-bottom:1.5px solid #1b2030}
+#pop-db td{padding:9px 10px;border-bottom:1px solid #e6e1d8;vertical-align:top;color:#2b303c}
+#pop-db td:last-child{white-space:nowrap;color:var(--accent)}
+#rule95 .err-thumbs .thumb-cap{opacity:.42!important}
+#rule95 .err-thumbs .thumb-cap span{opacity:1!important}
+/* v15am — 02 колонки на подсетке, h3 к абзацу */
+#rule95 .err-grid .card-95{display:grid!important;grid-row:span 4;grid-template-rows:subgrid!important;row-gap:0!important}
+#rule95 .err-grid .big-num{margin:0 0 10px!important}
+#rule95 .err-grid .card-95 h3{min-height:0!important;margin:0!important;align-self:end}
+#rule95 .err-grid .card-95 p{min-height:0!important;margin:6px 0 16px!important}
+#thesis .facts-bar{column-gap:15px!important}
+/* v15an — 01 метки бледнее; 07 «Что успею» выезжает при наведении */
+#thesis .fact-pill{opacity:.36!important}
+#week .wk-more{display:grid;grid-template-rows:auto 0fr;transition:grid-template-rows .35s ease;margin-top:clamp(18px,2.6vh,26px);outline:0}
+#week .wk-trigger{margin:0!important;cursor:pointer;text-decoration:underline;text-underline-offset:3px;width:max-content}
+#week .wk-more .week-kpis{min-height:0;overflow:hidden;margin:0!important;padding:12px 2px 18px}
+#week .wk-more:hover,#week .wk-more:focus-within,#week .wk-more.open{grid-template-rows:auto 1fr}
+#week .wk-more .kpi-box{opacity:0;transform:translateY(-10px);transition:opacity .25s ease,transform .3s ease;box-shadow:0 6px 18px rgba(0,0,0,.06)}
+#week .wk-more:hover .kpi-box,#week .wk-more:focus-within .kpi-box,#week .wk-more.open .kpi-box{opacity:1;transform:none}
+#week .wk-more .kpi-box:nth-child(2){transition-delay:.05s}#week .wk-more .kpi-box:nth-child(3){transition-delay:.1s}#week .wk-more .kpi-box:nth-child(4){transition-delay:.15s}
+#week .next-step{margin-top:clamp(22px,3.2vh,32px)!important}
+/* v15ao — 02 текст единым блоком; 05 список плотнее */
+#rule95 .err-grid .card-95{grid-row:span 3!important}
+#rule95 .err-grid .big-num{margin:0 0 8px!important}
+#rule95 .err-grid .card-95 h3{align-self:auto!important;margin:0!important}
+#rule95 .err-grid .card-95 p{margin:5px 0 0!important;line-height:1.32!important}
+#rule95 .err-grid .c95-txt{padding-bottom:16px}
+#example .rm-side .bd-list.good{margin-top:24px!important}
+#example .rm-side .bd-list.good ul{margin-top:7px!important;row-gap:3px!important}
+#example .rm-side .bd-list.good li{line-height:1.28!important;margin:0!important}
+/* v15ao — 06 ссылки на AI pipeline и Стандарты */
+#scale .subline .ap-link{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#thesis"><span class="brand-dot" aria-hidden="true"></span>Арсений <span>· Creative Director</span></a>
+    <nav class="nav" aria-label="Слайды">
+      <a href="#thesis" class="active">01</a>
+      <a href="#method">02</a>
+<a href="#rule95">03</a>
+      <a href="#compare">04</a>
+      <a href="#objections">05</a>
+      <a href="#example">06</a>
+      <a href="#scale">07</a>
+      <a href="#week">08</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 01 · THESIS (AIRY) -->
+    <section class="slide" id="thesis" aria-labelledby="t1">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="kicker"><span class="pill-num">01</span>Creative Director · кейс Ryze AI</p>
+          <h1 id="t1">От <span class="hand">спроса</span> к ролику, который не пролистывают.</h1>
+          <p class="subline">Разобрал рынок и рекламу Ryze AI, сервиса рекламы для малого бизнеса. Нашёл, где ролики теряют зрителя, и на ИИ пересобрал их лучший сюжет.</p>
+          <p class="subline sub2">Рекламность видна с первых секунд, а 95%<button class="fn-mark" type="button" popovertarget="pop-95" aria-label="Источник: правило 95–5, Джон Доус">1</button> тех, кто не покупает прямо сейчас, листают дальше.</p>
+
+          <div class="facts-bar">
+            <span class="fact-pill">
+              <svg viewBox="0 0 20 20" fill="none" stroke="#232a36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="14" height="12" rx="2" fill="#eaf2fb"/><polygon points="8.5,7.5 13,10 8.5,12.5" fill="#ff6a42" stroke="none"/></svg>
+              <b>193 ролика</b> Ryze и Holo
+            </span>
+            <span class="fact-pill">
+              <svg viewBox="0 0 20 20" fill="none" stroke="#232a36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h12v8H8l-4 3V5z" fill="#eaf2fb"/><line x1="7" y1="8.5" x2="13" y2="8.5"/><line x1="7" y1="11" x2="11" y2="11"/></svg>
+              <b>78 цитат</b> рынка США
+            </span>
+            <span class="fact-pill">
+              <svg viewBox="0 0 20 20" fill="none" stroke="#232a36" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="#fff0eb"/><path d="M7.5 10.2l1.8 1.8 3.5-3.8" stroke="#ff6a42" stroke-width="2"/></svg>
+              <b>1 пример</b> на реальном отказе
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-art">
+          <img src="../ryze-case-k8v3/assets/hero-me5.webp" alt="Указываю на нативный ролик в ленте, остальные пролистаны">
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · RULE 95-5 (DARK CONTRAST) -->
+    <section class="slide" id="method" aria-labelledby="tm">
+      <div class="wrap week-grid">
+        <div>
+          <p class="kicker"><span class="pill-num">02</span>Метод</p>
+          <h2 id="tm">Как я решаю задачу коммуникации</h2>
+          <p class="subline">Сначала спрос, потом ролик. Каждая находка становится гипотезой с критерием, а удачное решение уходит в базу форматов.</p>
+          <div class="week-kpis">
+            <div class="kpi-box"><strong>1</strong><span>Спрос</span><small>Задачи продукта свожу с эпизодами спроса<button class="fn-mark" type="button" popovertarget="pop-bcg" aria-label="Эпизоды спроса, BCG">3</button> и точками входа в категорию<button class="fn-mark" type="button" popovertarget="pop-cep" aria-label="Category Entry Points">2</button></small></div>
+            <div class="kpi-box"><strong>2</strong><span>Разбор</span><small>Ролики бренда и конкурентов по кадрам: где зритель уходит, что держит</small></div>
+            <div class="kpi-box"><strong>3</strong><span>Ставка</span><small>На каждую находку — гипотеза с критерием проверки</small></div>
+            <div class="kpi-box"><strong>4</strong><span>Масштаб</span><small>Формат в базе, раскадровка на ИИ, чек-лист до выпуска. Тиражирует команда с агентами</small></div>
+          </div>
+        </div>
+        <div class="week-art">
+          <img src="../ryze-case-k8v3/assets/week-me2.webp" alt="Рабочая сессия: план на доске, команда рядом">
+        </div>
+      </div>
+    </section>
+    <section class="slide" id="rule95" aria-labelledby="t2">
+      <div class="wrap">
+        <p class="kicker"><span class="pill-num">03</span>Ролики Ryze · 7–14 дек</p>
+        <h2 id="t2">Ошибки вовлечения</h2>
+        <div class="cards-95 err-grid">
+<article class="card-95 hot"><span class="big-num">1</span><div class="c95-txt"><h3>Заход в лоб</h3><p>Деньги и ноль заказов в первой секунде. Так начинается баннер, и его пролистывают.</p></div><div class="err-thumbs"><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1513536500718612.mp4#t=0.3" data-video="Ryze · спа" data-start="0.3" data-meta="https://www.facebook.com/ads/library/?id=1513536500718612" data-poster="../ryze-case-k8v3/assets/media/spa-0030.webp"><img src="../ryze-case-k8v3/assets/media/spa-0030.webp" alt="$486 и 0 записей"><div class="thumb-cap"><span>0:00</span>$486 и 0 записей</div></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1178932767928537.mp4#t=1" data-video="Ryze · пекарня" data-start="1" data-meta="https://www.facebook.com/ads/library/?id=1178932767928537" data-poster="../ryze-case-k8v3/assets/media/e-bakery.jpg"><img src="../ryze-case-k8v3/assets/media/e-bakery.jpg" alt="$280 и 0 заказов"><div class="thumb-cap"><span>0:01</span>$280 и 0 заказов</div></a></div></article>
+<article class="card-95"><span class="big-num">2</span><div class="c95-txt"><h3>Заметная генерация</h3><p>Лица и мимика выдают нейросеть, и история перестаёт быть правдоподобной.</p></div><div class="err-thumbs"><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1594756129072391.mp4#t=16" data-video="Ryze · новости" data-start="16" data-meta="Ryze · «Платные показы, пустые стулья» · ведущая крупно, 18 с" data-poster="../ryze-case-k8v3/assets/media/e-news.jpg"><img src="../ryze-case-k8v3/assets/media/e-news.jpg" alt="Ведущая «новостей»"><div class="thumb-cap"><span>0:18</span>Ведущая «новостей»</div></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1132234926291154.mp4#t=3" data-video="Ryze · ортодонт" data-start="3" data-meta="Ryze · «Пустые записи у ортодонта» · лицо крупно, 5 с" data-poster="../ryze-case-k8v3/assets/media/e-ortho.jpg"><img src="../ryze-case-k8v3/assets/media/e-ortho.jpg" alt="Ортодонт в камеру"><div class="thumb-cap"><span>0:05</span>Ортодонт в камеру</div></a></div></article>
+<article class="card-95"><span class="big-num">3</span><div class="c95-txt"><h3>Отзыв закадровым голосом</h3><p>Герой замолкает, вступает диктор. Повествование обрывается, остаётся реклама.</p></div><div class="err-thumbs"><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1178722801314341.mp4#t=8.4" data-video="Ryze · Mike" data-start="8.4" data-meta="https://www.facebook.com/ads/library/?id=1178722801314341" data-poster="../ryze-case-k8v3/assets/media/mike-0840.webp"><img src="../ryze-case-k8v3/assets/media/mike-0840.webp" alt="Вступает диктор"><div class="thumb-cap"><span>0:08</span>Вступает диктор</div></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1177688578131711.mp4#t=6" data-video="Ryze · клининг" data-start="6" data-meta="https://www.facebook.com/ads/library/?id=1177688578131711" data-poster="../ryze-case-k8v3/assets/media/e-cleaning.jpg"><img src="../ryze-case-k8v3/assets/media/e-cleaning.jpg" alt="«Интервью» на улице"><div class="thumb-cap"><span>0:06</span>Тоже</div></a></div></article>
+<article class="card-95"><span class="big-num">4</span><div class="c95-txt"><h3>Сбой доходит до эфира</h3><p>Зависший финал, цвет хамелеона в конце скачет. Такое ловится нейронками до выпуска.</p></div><div class="err-thumbs"><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1901408584607710.mp4#t=27" data-video="Ryze · тортильи" data-start="27" data-meta="Ryze · «Тортильи на углу» · герой застыл в прыжке, 28–32 с" data-poster="../ryze-case-k8v3/assets/media/e-tortillas.jpg"><img src="../ryze-case-k8v3/assets/media/e-tortillas.jpg" alt="Кадр завис в конце"><div class="thumb-cap"><span>0:30</span>Кадр завис в конце</div></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/2186458535287428.mp4#t=24.5" data-video="Ryze · хамелеон" data-start="24.5" data-meta="https://www.facebook.com/ads/library/?id=2186458535287428" data-poster="../ryze-case-k8v3/assets/media/e-chameleon.jpg"><img src="../ryze-case-k8v3/assets/media/e-chameleon.jpg" alt="Цвет скачет"><div class="thumb-cap"><span>0:24</span>Цвет скачет</div></a></div></article>
+</div>
+      </div>
+    </section>
+
+    <!-- 03 · RYZE VS HOLO (CLEAN INTERACTIVE TABS) -->
+    <section class="slide" id="compare" aria-labelledby="t3">
+      <div class="wrap">
+        <p class="kicker"><span class="pill-num">04</span>Разбор · лучший сюжет Ryze и Holo</p>
+        <h2 id="t3">Сюжет у Ryze есть.<br>Не хватает <span class="hand">кадра</span>.</h2>
+        <div class="bd-grid"><article class="bd-col "><div class="ad-meta"><a class="meta-a" href="https://www.facebook.com/ads/library/?id=2439635256572408" target="_blank" rel="noopener">ID 2439635256572408 ↗</a></div>
+<h3>«Слежка»: сюжет держит, кадр стоит</h3><div class="bd-strip"><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/2439635256572408.mp4#t=2.2" data-video="Ryze · лучший сюжет недели" data-start="2.2" data-meta="https://www.facebook.com/ads/library/?id=2439635256572408" data-poster="../ryze-case-k8v3/assets/media/hv-01.jpg"><img src="../ryze-case-k8v3/assets/media/hv-01.jpg" alt="30 лет в HVAC"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/2439635256572408.mp4#t=5.7" data-video="Ryze · лучший сюжет недели" data-start="5.7" data-meta="https://www.facebook.com/ads/library/?id=2439635256572408" data-poster="../ryze-case-k8v3/assets/media/hv-02.jpg"><img src="../ryze-case-k8v3/assets/media/hv-02.jpg" alt="Бинокль"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/2439635256572408.mp4#t=8.3" data-video="Ryze · лучший сюжет недели" data-start="8.3" data-meta="https://www.facebook.com/ads/library/?id=2439635256572408" data-poster="../ryze-case-k8v3/assets/media/hv-03.jpg"><img src="../ryze-case-k8v3/assets/media/hv-03.jpg" alt="Его фургоны"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/2439635256572408.mp4#t=14.6" data-video="Ryze · лучший сюжет недели" data-start="14.6" data-meta="https://www.facebook.com/ads/library/?id=2439635256572408" data-poster="../ryze-case-k8v3/assets/media/hv-05.jpg"><img src="../ryze-case-k8v3/assets/media/hv-05.jpg" alt="Конкурент"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/2439635256572408.mp4#t=19.5" data-video="Ryze · лучший сюжет недели" data-start="19.5" data-meta="https://www.facebook.com/ads/library/?id=2439635256572408" data-poster="../ryze-case-k8v3/assets/media/hv-07.jpg"><img src="../ryze-case-k8v3/assets/media/hv-07.jpg" alt="Вторник"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/2439635256572408.mp4#t=23.5" data-video="Ryze · лучший сюжет недели" data-start="23.5" data-meta="https://www.facebook.com/ads/library/?id=2439635256572408" data-poster="../ryze-case-k8v3/assets/media/hv-09.jpg"><img src="../ryze-case-k8v3/assets/media/hv-09.jpg" alt="Тот же план"></a></div><div class="bd-lists"><div class="bd-list good"><b>Работает</b><ul><li>Хук и юмор</li><li>Интрига повествования</li></ul></div><div class="bd-list bad"><b>Мешает</b><ul><li>Один план за рулём — 4 раза из 15</li><li>Камера стоит, монтаж почти статичный</li><li>Цвет и тон скачут между кадрами</li></ul></div></div></article><article class="bd-col holo"><div class="ad-meta"><a class="meta-a" href="https://www.facebook.com/ads/library/?id=1166150286383671" target="_blank" rel="noopener">ID 1166150286383671 ↗</a></div>
+<h3>Кинореклама</h3><div class="bd-strip"><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1166150286383671.mp4#t=1.6" data-video="Holo · исполнение" data-start="1.6" data-meta="https://www.facebook.com/ads/library/?id=1166150286383671" data-poster="../ryze-case-k8v3/assets/media/sk-01.jpg"><img src="../ryze-case-k8v3/assets/media/sk-01.jpg" alt="Каток"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1166150286383671.mp4#t=5.6" data-video="Holo · исполнение" data-start="5.6" data-meta="https://www.facebook.com/ads/library/?id=1166150286383671" data-poster="../ryze-case-k8v3/assets/media/sk-02.jpg"><img src="../ryze-case-k8v3/assets/media/sk-02.jpg" alt="Коньки"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1166150286383671.mp4#t=9.8" data-video="Holo · исполнение" data-start="9.8" data-meta="https://www.facebook.com/ads/library/?id=1166150286383671" data-poster="../ryze-case-k8v3/assets/media/sk-03.jpg"><img src="../ryze-case-k8v3/assets/media/sk-03.jpg" alt="Через плечо"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1166150286383671.mp4#t=15.2" data-video="Holo · исполнение" data-start="15.2" data-meta="https://www.facebook.com/ads/library/?id=1166150286383671" data-poster="../ryze-case-k8v3/assets/media/sk-04.jpg"><img src="../ryze-case-k8v3/assets/media/sk-04.jpg" alt="Лицо"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1166150286383671.mp4#t=20.1" data-video="Holo · исполнение" data-start="20.1" data-meta="https://www.facebook.com/ads/library/?id=1166150286383671" data-poster="../ryze-case-k8v3/assets/media/sk-05.jpg"><img src="../ryze-case-k8v3/assets/media/sk-05.jpg" alt="Общий"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1166150286383671.mp4#t=37.9" data-video="Holo · исполнение" data-start="37.9" data-meta="https://www.facebook.com/ads/library/?id=1166150286383671" data-poster="../ryze-case-k8v3/assets/media/sk-09.jpg"><img src="../ryze-case-k8v3/assets/media/sk-09.jpg" alt="«Сколько стоит?»"><span class="hv-note">Свежее возражение звучит в живом диалоге</span></a></div><div class="bd-lists"><div class="bd-list good"><b>Работает</b><ul><li>Постоянная динамика в кадре</li><li>Многослойность диалогов и сцен</li><li>Взаимодействие с окружением оживляет сцену</li></ul></div><div class="bd-list bad"><b>Мешает</b><ul><li>Экран ноутбука в кадре заметно вставлен</li></ul></div></div></article></div>
+      </div>
+    </section>
+
+    <!-- 04 · 6 US OBJECTIONS (CLEAN GRID + HOVER QUOTES) -->
+    <section class="slide" id="objections" aria-labelledby="t4">
+      <div class="wrap">
+        <div class="obj-header">
+          <div>
+            <p class="kicker"><span class="pill-num">05</span>Голос рынка США · 78 цитат Reddit и Shopify <span class="q-tip" tabindex="0" data-tip="Нажмите на карточку — откроется цитата">?</span></p>
+            <h2 id="t4">6 реальных отказов.<br><span class="nw">Каждый — готовый сюжет.</span></h2>
+            
+          </div>
+          <div class="holo-corner"><span>Holo отвечает на такие вопросы в самих роликах</span><div class="hc-thumbs"><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1842275053691565.mp4#t=3.5" data-video="Holo · фаундер" data-start="3.5" data-meta="https://www.facebook.com/ads/library/?id=1842275053691565" data-poster="../ryze-case-k8v3/assets/media/h-founder.jpg"><img src="../ryze-case-k8v3/assets/media/h-founder.jpg" alt="«ChatGPT и Claude не ведут маркетинг»"><div class="thumb-cap"><span>0:03</span>«ChatGPT и Claude не ведут маркетинг»</div></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1166150286383671.mp4#t=43" data-video="Holo · коньки" data-start="43" data-meta="https://www.facebook.com/ads/library/?id=1166150286383671" data-poster="../ryze-case-k8v3/assets/media/sk-09.jpg"><img src="../ryze-case-k8v3/assets/media/sk-09.jpg" alt="«Кто работает за 8 евро?»"><div class="thumb-cap"><span>0:43</span>«Кто работает за 8 евро?»</div></a></div></div>
+        </div>
+
+        <div class="obj-grid">
+          <article class="obj-card" tabindex="0" role="button" aria-expanded="false">
+            <div class="obj-top">
+              <span class="obj-icon"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="#232a36" stroke-width="1.7" stroke-linecap="round"><path d="M10 3l7 13H3L10 3z"/><line x1="10" y1="8.5" x2="10" y2="12"/><circle cx="10" cy="14.3" r=".7" fill="#232a36"/></svg></span>
+              <span class="obj-tag">Reddit · автопилот</span>
+            </div>
+            <h3>Автопилот сольёт бюджет без спроса</h3>
+            <span class="obj-peek"><span>Дословная цитата</span><span>↗</span></span>
+            <div class="obj-quote-layer">
+              <blockquote>“it spent 200% of budget in preparing mode in 2 minutes after being approved. It took over 2 hours for the reporting data to eventually come in.”</blockquote>
+              <div class="q-src"><span>Reddit · id 19sq5uhfj64f6</span></div>
+            </div>
+          </article>
+
+          <article class="obj-card" tabindex="0" role="button" aria-expanded="false">
+            <div class="obj-top">
+              <span class="obj-icon"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="#232a36" stroke-width="1.7" stroke-linecap="round"><circle cx="9" cy="9" r="5.5"/><line x1="13.2" y1="13.2" x2="17" y2="17"/></svg></span>
+              <span class="obj-tag">r/GoogleAds</span>
+            </div>
+            <h3>ИИ-аудит пропускает реальные поломки</h3>
+            <span class="obj-peek"><span>Дословная цитата</span><span>↗</span></span>
+            <div class="obj-quote-layer">
+              <blockquote>“ai was useful for rough setup... but it still missed the boring stuff that actually changes resutls [sic], like conversion quality and broken landing pages”</blockquote>
+              <div class="q-src"><span>r/GoogleAds · id 19sfrq8b</span></div>
+            </div>
+          </article>
+
+          <article class="obj-card featured" tabindex="0" role="button" aria-expanded="false">
+            <div class="obj-top">
+              <span class="obj-icon"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="#ff6a42" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="14" height="12" rx="2"/><line x1="6" y1="7" x2="14" y2="13"/><line x1="14" y1="7" x2="6" y2="13"/></svg></span>
+              <span class="obj-tag">→ Пример 05</span>
+            </div>
+            <h3>Ненависть к дешёвому AI-слопу</h3>
+            <span class="obj-peek"><span>r/FacebookAds · дословная цитата</span><span>→</span></span>
+            <div class="obj-quote-layer">
+              <blockquote>“There's no world where tons of tiny accounts turning 5 creative into 100 variants with shitty AI was ever going to work out long term”</blockquote>
+              <div class="q-src"><span>r/FacebookAds · id 19rvxb…</span></div>
+            </div>
+          </article>
+
+          <article class="obj-card" tabindex="0" role="button" aria-expanded="false">
+            <div class="obj-top">
+              <span class="obj-icon"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="#232a36" stroke-width="1.7" stroke-linecap="round"><path d="M10 17s5.5-4.5 5.5-9A5.5 5.5 0 004.5 8c0 4.5 5.5 9 5.5 9z"/><circle cx="10" cy="8" r="2"/></svg></span>
+              <span class="obj-tag">r/Barber</span>
+            </div>
+            <h3>Клики издалека, а кресла пустые</h3>
+            <span class="obj-peek"><span>Дословная цитата</span><span>↗</span></span>
+            <div class="obj-quote-layer">
+              <blockquote>“I’ve tried Facebook and IG ads and they didn’t do jack except get me views from people on the other side of the world lol.”</blockquote>
+              <div class="q-src"><span>r/Barber · id kpa6oy6</span></div>
+            </div>
+          </article>
+
+          <article class="obj-card" tabindex="0" role="button" aria-expanded="false">
+            <div class="obj-top">
+              <span class="obj-icon"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="#232a36" stroke-width="1.7" stroke-linecap="round"><polygon points="10,3 12.2,7.5 17,8.2 13.5,11.6 14.3,16.5 10,14.2 5.7,16.5 6.5,11.6 3,8.2 7.8,7.5"/></svg></span>
+              <span class="obj-tag">r/Barber</span>
+            </div>
+            <h3>«Хватит Google-профиля — зачем платить?»</h3>
+            <span class="obj-peek"><span>Дословная цитата</span><span>↗</span></span>
+            <div class="obj-quote-layer">
+              <blockquote>“You don't need a gimmick, you just need an informative, well filled out google business listing and some good reviews. Don't pay for ads.”</blockquote>
+              <div class="q-src"><span>r/Barber · id o22cuyj</span></div>
+            </div>
+          </article>
+
+          <article class="obj-card" tabindex="0" role="button" aria-expanded="false">
+            <div class="obj-top">
+              <span class="obj-icon"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="#232a36" stroke-width="1.7" stroke-linecap="round"><path d="M3 10s3-5 7-5 7 5 7 5-3 5-7 5-7-5-7-5z"/><line x1="4" y1="16" x2="16" y2="4"/></svg></span>
+              <span class="obj-tag">Reddit · атрибуция</span>
+            </div>
+            <h3>«Лечу вслепую — кто жжёт деньги?»</h3>
+            <span class="obj-peek"><span>Дословная цитата</span><span>↗</span></span>
+            <div class="obj-quote-layer">
+              <blockquote>“It's just burning money right. Even when testing more creatives I am not even sure if the creatives are the problem or meta that particular day.”</blockquote>
+              <div class="q-src"><span>Reddit · id pf8a1qt</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 · EXAMPLE: BARBER 310 CLICKS (DARK CINEMA) -->
+    <section class="slide" id="example" aria-labelledby="t5">
+      <div class="wrap">
+        <p class="kicker"><span class="pill-num">06</span>Мой пример · ремейк «Слежки» Ryze</p>
+        <div class="rm-head"><h2 id="t5">Та же история, кадр <span class="hand">другой</span><span class="q-tip rm-tip" tabindex="0" data-tip="Демонстрация работы с планами, камерой, ракурсами и цветом. Нейрографичность текстур пока не прорабатывал.">?</span></h2><a class="rm-test" href="https://okhotin.site/p/ryze-7q4m.html" target="_blank" rel="noopener">↗ Тестовое 19.11</a></div>
+        <div class="rm-grid">
+          <div class="rm-vcol"><a class="thumb-btn rm-video" href="../ryze-case-k8v3/assets/media/hvac-remake-v1.mp4" data-video="Мой ремейк «Слежки» · аниматик" data-start="0" data-meta="Аниматик, 51 с, без звука · реплики временные" data-poster="../ryze-case-k8v3/assets/media/hvac-remake-poster.jpg"><video src="../ryze-case-k8v3/assets/media/hvac-remake-v1.mp4" poster="../ryze-case-k8v3/assets/media/hvac-remake-poster.jpg" muted loop autoplay playsinline preload="metadata"></video><span class="rm-btn">▶</span></a><p class="rm-note">Аниматик, 51 с, без звука. Реплики временные.</p></div>
+          <div class="rm-side">
+            <div class="rm-strip"><img src="../ryze-case-k8v3/assets/media/rm-r04.jpg" alt=""><img src="../ryze-case-k8v3/assets/media/rm-r02.jpg" alt=""><img src="../ryze-case-k8v3/assets/media/rm-r09.jpg" alt=""><img src="../ryze-case-k8v3/assets/media/rm-r11.jpg" alt=""><img src="../ryze-case-k8v3/assets/media/rm-r13.jpg" alt=""><div class="rm-last"><img src="../ryze-case-k8v3/assets/media/rm-r14.jpg" alt="Финал: Уолт у пикапа"><div class="rm-end"><b>Ryze AI</b><span>Be first on Google,<br>not just on the job.</span></div></div></div>
+            <div class="bd-list good"><b>Исправил</b><ul><li>Свой цвет у героев: Уолт тёплый, Илай холодный</li><li>Планы от общих до крупных</li><li>Камера с рук</li></ul></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 · LEARNING LOOP (v11) -->
+    <style>
+      #scale mark { background: #ffe58a; color: inherit; padding: 0 4px; border-radius: 4px; font-weight: 600; }
+      #scale .axes { display: block; font-size: .82em; opacity: .75; margin-top: 4px; }
+      #scale .note100 { margin-top: 10px; font-size: .9em; opacity: .8; }
+      /* v11.1: fit one screen */
+      #scale .wrap { display: flex; flex-direction: column; gap: clamp(6px, 1.4vh, 14px); }
+      #scale .wrap > * { margin-top: 0; margin-bottom: 0; }
+      #scale h2 { font-size: clamp(26px, 4.6vh, 44px); line-height: 1.1; }
+      #scale .subline { font-size: clamp(14px, 2vh, 19px); }
+      #scale .note100 { font-size: clamp(12px, 1.7vh, 16px); }
+      #scale .ui-table { font-size: clamp(12px, 1.75vh, 16px); }
+      #scale .ui-table th, #scale .ui-table td { padding: clamp(4px, .9vh, 10px) 10px; vertical-align: top; }
+      #scale .axes { font-size: .78em; margin-top: 2px; }
+      #scale .flow-strip { margin-top: 0; }
+      #scale .flow-step { padding: clamp(6px, 1vh, 12px) 12px; }
+      #scale .flow-step span { font-size: clamp(11px, 1.5vh, 14px); }
+    </style>
+    <section class="slide" id="scale" aria-labelledby="t6">
+      <div class="wrap">
+        <p class="kicker"><span class="pill-num">07</span>База знаний · команда + ИИ</p>
+        <a class="kicker db-btn" href="https://okhotin.site/work/notion-system.html" target="_blank" rel="noopener">Стандарты ↗</a>
+        <h2 id="t6">Стартап растёт со скоростью своего <span class="hand">learning</span> loop</h2>
+        <p class="subline">Развиваю базу знаний команды (скиллы, методы, паттерны) и <a class="ap-link" href="https://okhotin.site/work/ai-pipeline.html" target="_blank" rel="noopener">AI&nbsp;pipeline&nbsp;↗</a>, а опыт остаётся в компании.</p>
+        <ol class="loop">
+          <li><span class="lp-step">1<span class="lp-dot">·</span>Смотрю</span><b>193</b><span class="lp-txt">ролика Ryze и Holo разобраны по кадрам<span class="lp-sub"><b class="sm">78</b> цитат аудитории с Reddit и Shopify</span></span></li>
+          <li><span class="lp-step">2<span class="lp-dot">·</span>Нахожу</span><b>10+</b><span class="lp-txt">ошибок вовлечения<br><b class="sm">10+</b> паттернов · <b class="sm">10+</b> гипотез</span></li>
+          <li class="lp-hot"><span class="lp-step">3<span class="lp-dot">·</span>Ставлю гипотезы</span><b>100+ → 13</b><span class="lp-txt">роликов Ryze осталось за неделю. Большинство отвалилось предсказуемо. Свои гипотезы ставлю на сильных опорах.</span></li>
+          <li><span class="lp-step">4<span class="lp-dot">·</span>Закрепляю</span><b>23</b><span class="lp-txt">формата в базе<br><b class="sm">113</b> блоков сюжета · <b class="sm">16</b> концептов<span class="lp-sub">Следующий ролик стартует отсюда ↺</span></span></li>
+        </ol>
+        <p class="loop-foot">Так же работаю со всей коммуникацией бренда: сайт, статичная реклама, соцсети.</p>
+      </div>
+    </section>
+
+    <!-- 07 · TEST WEEK (WARM SKETCH FINALE) -->
+    <section class="slide" id="week" aria-labelledby="t7">
+      <div class="wrap week-grid">
+        <div>
+          <p class="kicker"><span class="pill-num">08</span>Тестовая неделя у вас</p>
+          <h2 id="t7">Одна неделя на вашем бренде</h2>
+          <p class="subline">Беру на неделю ролик, статику, соцсети или другую коммуникацию и в конце показываю результат по вашим критериям. Все материалы остаются у вас.</p>
+          <p class="subline sub2">Тестовое для Ryze основатель компании оценил высоко. Метрик эффекта пока нет, гипотезы из базы готовы к тесту.</p>
+
+          <div class="wk-more" tabindex="0"><p class="kicker wk-trigger">Что успею за неделю ↗</p>
+          <div class="week-kpis">
+            <div class="kpi-box"><strong>3</strong><span>раскадровки</span><small>на живых возражениях аудитории</small></div>
+            <div class="kpi-box"><strong>1</strong><span>ролик</span><small>доведённый до кинокадра</small></div>
+            <div class="kpi-box"><strong>10+</strong><span>ошибок</span><small>в чек-листе проверки до выпуска</small></div>
+            <div class="kpi-box"><strong>1</strong><span>база</span><small>паттернов и гипотез, остаётся у вас</small></div>
+          </div></div>
+
+          <p class="next-step"><b>Предлагаю следующий шаг</b> — созвон на 15–20 минут для выбора задач и критериев на неделю.</p>
+        </div>
+
+        <div class="week-art">
+          <img src="../ryze-case-k8v3/assets/week-me2.webp" alt="Рабочая сессия: план недели на доске, команда рядом">
+        </div>
+      </div>
+    </section>
+
+    <!-- POPOVERS (HIDDEN DETAILS) -->
+    <aside class="popover-card db-pop" id="pop-db" popover>
+      <strong>Пример базы · гипотезы</strong>
+      <table class="db-table"><thead><tr><th>Источник</th><th>Гипотеза</th><th>Ролик</th><th>Критерий</th><th>Статус</th></tr></thead><tbody><tr><td>Ошибка «Заход в лоб», слайд 02</td><td>Ролик открывается бытовой сценой, цена появляется позже. Досмотр первых 3 секунд вырастет.</td><td>Ремейк «Слежки», слайд 05</td><td>Досмотр 3 с выше, чем у оригинала</td><td>Аниматик готов</td></tr><tr><td>Ошибка «Заметная генерация», слайд 02</td><td>Лица и мимика без примет нейросети. Зритель досмотрит до продукта.</td><td>Те же кадры с проработкой текстур</td><td>Досмотр до 50%</td><td>К тесту</td></tr><tr><td>Отказ «Хватит Google-профиля — зачем платить?», слайд 04</td><td>Ответ на возражение показан сравнением до и после в одном кадре.</td><td>Новый сюжет на этом отказе</td><td>CTR на сайт</td><td>К тесту</td></tr><tr><td>Ошибка «Сбой доходит до эфира», слайд 02</td><td>Каждый ролик перед запуском проходит чек-лист из 10+ ошибок.</td><td>Все ролики недели</td><td>0 роликов с ошибкой из чек-листа</td><td>Чек-лист собран</td></tr></tbody></table>
+    </aside>
+
+    <aside class="popover-card" id="pop-cep" popover>
+      <strong>CEP · Category Entry Points, точки входа в категорию (Дженни Романюк, Ehrenberg-Bass)</strong>
+      <p>Ситуации и поводы, в которых покупатель вспоминает о категории. Чем к большему числу таких поводов привязан бренд, тем вероятнее его вспомнят в момент выбора. Для Ryze это, например, «реклама съела бюджет, а клиентов нет» или «конкурент по соседству забирает заказы».</p>
+    </aside>
+    <aside class="popover-card" id="pop-95" popover>
+      <strong>Правило 95–5 · Джон Доус (John Dawes, Ehrenberg-Bass / LinkedIn B2B Institute, 2021)</strong>
+      <p>Сформулировано для B2B: в отдельно взятом квартале около 95% покупателей категории не ищут продукт прямо сейчас. На малый бизнес это переношу как логику баланса: реклама должна строить память у 95% и снимать конкретный отказ у 5%.</p>
+      <p><a href="https://marketingscience.info/news-and-insights/ehrenberg-bass-95-of-b2b-buyers-are-not-in-the-market-for-your-products" target="_blank" rel="noopener">Ehrenberg-Bass ↗</a> · <a href="https://business.linkedin.com/advertise/resources/b2b-institute/b2b-research/trends/95-5-rule" target="_blank" rel="noopener">LinkedIn B2B Institute ↗</a></p>
+    </aside>
+
+  </main>
+
+  <dialog id="player" aria-labelledby="player-title">
+    <div class="player-head">
+      <strong id="player-title">Видео</strong>
+      <form method="dialog"><button type="submit" autofocus>Закрыть</button></form>
+    </div>
+<aside class="popover-card" id="pop-bcg" popover><p><b>Эпизоды спроса · BCG Demand-Centric Growth</b></p><p>Конкретная ситуация, в которой у покупателя возникает потребность: контекст, желаемый результат, текущая альтернатива. Эпизоды группирую и ищу те, где продукт закрывает задачу лучше альтернативы.</p><p><a href="https://www.bcg.com/capabilities/marketing-sales/demand-centric-growth" target="_blank" rel="noopener">BCG ↗</a></p></div>
+    <video controls playsinline preload="metadata" aria-label="Видео объявления"></video>
+    <div class="player-foot">
+      <a class="player-source" target="_blank" rel="noopener">Объявление в Meta ↗</a>
+      <a class="player-direct" target="_blank" rel="noopener">Открыть MP4 ↗</a>
+    </div>
+  </dialog>
+<!-- v16: заглушка для телефона -->
+<style>
+#mobile-gate{display:none}
+@media (max-width:767px),(max-height:480px) and (pointer:coarse){
+  #mobile-gate{display:grid;place-items:center;position:fixed;inset:0;z-index:9999;padding:32px;
+    background:rgba(24,20,17,.88);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);text-align:center}
+  html.gate-on,html.gate-on body{overflow:hidden}
+}
+#mobile-gate .mg-box{max-width:320px;color:#fbf9f5}
+#mobile-gate .mg-ico{width:56px;height:40px;margin:0 auto 22px;border:2px solid var(--accent,#ff6a42);border-radius:5px;position:relative}
+#mobile-gate .mg-ico::after{content:"";position:absolute;left:50%;bottom:-9px;width:26px;height:2px;margin-left:-13px;background:var(--accent,#ff6a42)}
+#mobile-gate h2{max-width:none;width:auto;text-align:center;margin:0 0 12px;font:600 30px/1.05 var(--display,system-ui);color:#fbf9f5}
+#mobile-gate p{margin:0;font:15px/1.45 var(--sans,system-ui);color:rgba(251,249,245,.72)}
+#mobile-gate button{margin-top:26px;padding:0 0 2px;background:none;border:0;border-bottom:1px solid currentColor;
+  font:13px/1 var(--sans,system-ui);color:rgba(251,249,245,.5);cursor:pointer}
+html.gate-off #mobile-gate{display:none}
+</style>
+<div id="mobile-gate" role="dialog" aria-label="Откройте с компьютера">
+  <div class="mg-box">
+    <div class="mg-ico" aria-hidden="true"></div>
+    <h2>Презентация собрана<br>под большой экран</h2>
+    <p>Откройте ссылку с компьютера или планшета — так слайды видны целиком.</p>
+    <button type="button" onclick="document.documentElement.classList.replace('gate-on','gate-off')">Всё равно смотреть с телефона</button>
+  </div>
+</div>
+<script>document.documentElement.classList.add('gate-on')</script>
+</body>
+</html>
