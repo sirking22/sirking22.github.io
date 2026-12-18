@@ -456,7 +456,7 @@ main h2{line-height:.82!important}
     <!-- 03 · RYZE VS HOLO (CLEAN INTERACTIVE TABS) -->
     <section class="slide ovl" id="compare" aria-labelledby="t3">
       <div class="wrap">
-<button type="button" class="ovl-close" aria-label="Закрыть">← Назад к кейсу</button>
+<button type="button" class="ovl-btn ovl-btn-top ovl-close" aria-label="Закрыть">← Назад</button>
         <p class="kicker"><span class="pill-num">04</span>Разбор · лучший сюжет Ryze и Holo</p>
         <h2 id="t3">Сюжет у Ryze есть.<br>Не хватает <span class="hand">кадра</span>.</h2>
         <div class="bd-grid"><article class="bd-col "><div class="ad-meta"><a class="meta-a" href="https://www.facebook.com/ads/library/?id=2439635256572408" target="_blank" rel="noopener">ID 2439635256572408 ↗</a></div>
@@ -468,7 +468,7 @@ main h2{line-height:.82!important}
     <!-- 04 · 6 US OBJECTIONS (CLEAN GRID + HOVER QUOTES) -->
     <section class="slide ovl" id="objections" aria-labelledby="t4">
       <div class="wrap">
-<button type="button" class="ovl-close" aria-label="Закрыть">← Назад к кейсу</button>
+<button type="button" class="ovl-btn ovl-btn-top ovl-close" aria-label="Закрыть">← Назад</button>
         <div class="obj-header">
           <div>
             <p class="kicker"><span class="pill-num">05</span>Голос рынка США · 78 цитат Reddit и Shopify <span class="q-tip" tabindex="0" data-tip="Нажмите на карточку — откроется цитата">?</span></p>
@@ -564,7 +564,7 @@ main h2{line-height:.82!important}
     <section class="slide" id="example" aria-labelledby="t5">
       <div class="wrap">
         <p class="kicker"><span class="pill-num">03</span>Мой пример · ремейк «Слежки» Ryze</p>
-        <div class="rm-head"><h2 id="t5">Та же история, кадр <span class="hand">другой</span><span class="q-tip rm-tip" tabindex="0" data-tip="Демонстрация работы с планами, камерой, ракурсами и цветом. Нейрографичность текстур пока не прорабатывал.">?</span></h2><a class="rm-test" href="https://okhotin.site/p/ryze-7q4m.html" target="_blank" rel="noopener">↗ Тестовое 19.11</a></div>
+        <div class="rm-head"><h2 id="t5">Та же история, кадр <span class="hand">другой</span><span class="q-tip rm-tip" tabindex="0" data-tip="Демонстрация работы с планами, камерой, ракурсами и цветом. Нейрографичность текстур пока не прорабатывал.">?</span></h2></div>
         <p class="subline rm-solution" style="margin:0 0 clamp(10px,1.6vh,18px)"><b>Решение:</b> история, в которой ролик нативно снимает блокеры аудитории и сохраняет сильное у Ryze: визуальный хук в начале, двойной смысл «Слежки», машущего соседа.</p>
         <div class="rm-grid">
           <div class="rm-vcol"><a class="thumb-btn rm-video" href="../ryze-case-k8v3/assets/media/hvac-remake-v1.mp4" data-video="Мой ремейк «Слежки» · аниматик" data-start="0" data-meta="Аниматик, 51 с, без звука · реплики временные" data-poster="../ryze-case-k8v3/assets/media/hvac-remake-poster.jpg"><video src="../ryze-case-k8v3/assets/media/hvac-remake-v1.mp4" poster="../ryze-case-k8v3/assets/media/hvac-remake-poster.jpg" muted loop autoplay playsinline preload="metadata"></video><span class="rm-btn">▶</span></a><p class="rm-note">Аниматик, 51 с, без звука. Реплики временные.</p></div>
@@ -699,20 +699,23 @@ html.gate-off #mobile-gate{display:none}
 /* v17: 4 экрана для HR, сравнение и цитаты под кнопкой */
 main>section.slide-off{display:none!important}
 main>section.ovl{display:none!important}
-main>section.ovl.open{display:block!important;position:fixed;inset:0;z-index:900;overflow:auto;background:var(--bg,#faf8f4);scroll-snap-align:none}
+html{scrollbar-gutter:stable}
+main>section.ovl.open{display:flex!important;align-items:flex-start!important;position:fixed;left:0;right:0;bottom:0;top:56px;z-index:30;overflow-y:auto;overflow-x:hidden;scrollbar-gutter:stable;min-height:0!important;background:var(--bg,#faf8f4);scroll-snap-align:none}
+main>section.ovl .wrap{position:relative}
 html.ovl-on,html.ovl-on body{overflow:hidden}
-.ovl-close{position:sticky;top:12px;z-index:5;margin:0 0 14px;padding:8px 14px;border:1px solid currentColor;border-radius:999px;background:var(--bg,#faf8f4);font:600 13px/1 var(--sans,system-ui);cursor:pointer}
+
 .ovl-btn{display:inline-block;margin-top:clamp(14px,2.4vh,24px);padding:10px 16px;border:1.5px solid var(--accent,#ff6a42);border-radius:999px;background:none;color:inherit;font:600 14px/1.2 var(--sans,system-ui);cursor:pointer}
 .ovl-btn:hover{background:var(--accent,#ff6a42);color:#fff}
 #rule95 .wrap{position:relative}
-#rule95 .ovl-btn-top{position:absolute;top:0;right:0;margin:0}
-.adlib-link{display:inline-block;margin:clamp(4px,1vh,10px) 0 clamp(10px,2vh,20px);font:600 14px/1.2 var(--sans,system-ui);color:var(--accent,#ff6a42);text-decoration:underline;text-underline-offset:3px}
+.ovl-btn-top{position:absolute;top:0;right:0;margin:0!important}
+#thesis h1 .hand{display:block;margin-top:-26px}
+.adlib-link{display:inline-block;margin:clamp(14px,2.2vh,20px) 0 clamp(10px,2vh,20px);font:600 14px/1.2 var(--sans,system-ui);color:var(--accent,#ff6a42);text-decoration:underline;text-underline-offset:3px}
 #scale .scale-cta{margin-top:clamp(10px,2vh,20px)}
 </style>
 <script>
 (function(){const H=document.documentElement;
 function close(){document.querySelectorAll('section.ovl.open').forEach(s=>s.classList.remove('open'));H.classList.remove('ovl-on')}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-ovl]');if(b){const s=document.getElementById(b.dataset.ovl);s.classList.add('open');s.scrollTop=0;H.classList.add('ovl-on');return}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-ovl]');if(b){const s=document.getElementById(b.dataset.ovl),src=b.closest('section'),hd=document.querySelector('header');const w=s.querySelector('.wrap');w.style.marginTop='0px';const sw=src.querySelector('.wrap').getBoundingClientRect();w.style.width=Math.round(sw.width)+'px';w.style.maxWidth='none';w.style.flexShrink='0';w.style.marginLeft='0px';w.style.marginRight='0px';s.style.top=Math.round(hd.getBoundingClientRect().bottom)+'px';s.style.right='0px';H.classList.add('ovl-on');s.classList.add('open');s.scrollTop=0;const k1=src.querySelector('.kicker').getBoundingClientRect().top,k2=s.querySelector('.kicker').getBoundingClientRect().top;w.style.marginTop=Math.round(k1-k2)+'px';w.style.marginLeft=Math.round(sw.left-w.getBoundingClientRect().left)+'px';return}
 if(e.target.closest('.ovl-close')){close();return}
 const a=e.target.closest('section.ovl a[href^="#"]');if(a)close();});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!document.querySelector('dialog[open]'))close()});})();
