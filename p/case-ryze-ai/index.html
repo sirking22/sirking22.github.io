@@ -4,6 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Кейс Ryze AI · Не реклама, а контент</title>
+  <meta name="description" content="Разбор роликов Ryze и Holo по кадрам, мой ремейк «Слежки» и метод: сначала спрос, потом ролик.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://okhotin.site/p/case-ryze-ai/">
+  <meta property="og:title" content="Кейс Ryze AI · Не реклама, а контент">
+  <meta property="og:description" content="Разбор роликов Ryze и Holo по кадрам, мой ремейк «Слежки» и метод: сначала спрос, потом ролик.">
+  <meta property="og:image" content="https://okhotin.site/p/case-ryze-ai/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../ryze-case-k8v3/assets/v10.css">
   <script src="../ryze-case-k8v3/assets/deck-v10.js" defer></script>
@@ -424,6 +433,25 @@ addEventListener('DOMContentLoaded',()=>{
   addEventListener('keydown',e=>{if(box.hidden)return;e.stopPropagation();if(e.key==='Escape')box.hidden=true;else if(e.key==='ArrowLeft')go(-1);else if(e.key==='ArrowRight')go(1)},true);
 });
 </script>
+<style>/* 04: три вида на одном слайде */
+#rule95 .mx-wrap{position:relative}
+#rule95 .mx-stack{display:grid}
+#rule95 .mx-panel{grid-area:1/1;min-width:0;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .35s ease,transform .45s cubic-bezier(.2,.7,.2,1),visibility 0s linear .35s;position:relative}
+#rule95 .mx-panel.is-on{opacity:1;visibility:visible;transform:none;transition:opacity .35s ease .05s,transform .45s cubic-bezier(.2,.7,.2,1) .05s,visibility 0s}
+#rule95 .mx-switch{position:absolute;top:0;right:0;z-index:4;display:flex;gap:8px;align-items:center}
+#rule95 .mx-switch button{background:transparent;border:1.5px solid #cfd4dc;border-radius:999px;padding:7px 16px;font:600 13px/1 var(--sans);color:#5b6170;cursor:pointer;transition:color .2s,border-color .2s,background .2s}
+#rule95 .mx-switch button:hover{border-color:var(--accent);color:var(--accent)}
+#rule95 .mx-switch button[aria-pressed=true]{border-color:var(--accent);color:var(--accent);background:rgba(255,106,66,.06)}
+#rule95 .mx-switch .mx-minor{border-color:#e1e4ea;color:#8c92a0;font-weight:500;padding:6px 13px}
+#objections .obj-header{align-items:flex-end}#objections .hc-thumbs img{height:clamp(56px,8vh,84px)!important}#objections .holo-corner{align-self:flex-end;max-width:clamp(300px,30vw,420px)}#objections .holo-corner>span{white-space:nowrap}
+#compare .bd-col{background:none!important;box-shadow:none!important;border-radius:0!important;border-top:1.5px solid currentColor;padding:12px 0 0!important}
+#compare .bd-col:first-child{border-top:3px solid var(--accent)}
+#compare .bd-grid{gap:clamp(18px,2.4vw,36px)!important}
+</style>
+<script>addEventListener('DOMContentLoaded',function(){var s=document.getElementById('rule95');var bs=s.querySelectorAll('.mx-switch button'),ps=s.querySelectorAll('.mx-panel');
+function show(v){bs.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.view===v))});ps.forEach(function(p){p.classList.toggle('is-on',p.dataset.view===v)})}
+bs.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.view)})});
+var q=(location.search.match(/[?&]v04=(\w+)/)||[])[1];if(q)show(q);});</script>
 <style>#example .rm-bottom{display:grid;grid-template-columns:minmax(0,1fr) 36%;gap:clamp(20px,3vw,48px);align-items:start}</style>
 <style>#example .rm-orig{margin-top:clamp(18px,2.6vh,28px);font-size:clamp(13px,1.7vh,15px);color:#6b7280}</style>
 <style>#example .rm-orig b{display:block;color:#d9480f;font-size:clamp(14px,1.9vh,17px);margin-bottom:8px}</style>
@@ -524,10 +552,8 @@ s.querySelectorAll('[data-kb]:not(button)').forEach(el=>el.hidden=el.dataset.kb!
       <a href="#example">02</a>
       <a href="#method">03</a>
       <a href="#rule95">04</a>
-      <a href="#compare">05</a>
-      <a href="#objections">06</a>
-      <a href="#scale">07</a>
-      <a href="#week">08</a>
+      <a href="#scale">05</a>
+      <a href="#week">06</a>
     </nav>
   </header>
 
@@ -605,7 +631,14 @@ s.querySelectorAll('[data-kb]:not(button)').forEach(el=>el.hidden=el.dataset.kb!
       </div>
     </section>
     <section class="slide" id="rule95" aria-labelledby="t2">
-      <div class="wrap">
+      <div class="wrap mx-wrap">
+        <div class="mx-switch" role="group" aria-label="Вид слайда">
+          <button type="button" data-view="errors" aria-pressed="true">Ошибки</button>
+          <button type="button" data-view="compare" aria-pressed="false">Сравнение</button>
+          <button type="button" class="mx-minor" data-view="objections" aria-pressed="false">Отказы</button>
+        </div>
+        <div class="mx-stack">
+          <div class="mx-panel is-on" data-view="errors">
         <p class="kicker"><span class="pill-num">04</span>Ролики Ryze · 7–14 дек</p>
         <h2 id="t2">Ошибки вовлечения</h2>
         <div class="cards-95 err-grid">
@@ -615,25 +648,17 @@ s.querySelectorAll('[data-kb]:not(button)').forEach(el=>el.hidden=el.dataset.kb!
 <article class="card-95"><span class="big-num">4</span><div class="c95-txt"><h3>Сбой доходит до эфира</h3><p>Зависший финал, цвет хамелеона в конце скачет. Такое ловится нейронками до выпуска.</p></div><div class="err-thumbs"><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1901408584607710.mp4#t=27" data-video="Ryze · тортильи" data-start="27" data-meta="Ryze · «Тортильи на углу» · герой застыл в прыжке, 28–32 с" data-poster="../ryze-case-k8v3/assets/media/e-tortillas.jpg"><img src="../ryze-case-k8v3/assets/media/e-tortillas.jpg" alt="Кадр завис в конце"><div class="thumb-cap"><span>0:30</span>Кадр завис в конце</div></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/2186458535287428.mp4#t=24.5" data-video="Ryze · хамелеон" data-start="24.5" data-meta="https://www.facebook.com/ads/library/?id=2186458535287428" data-poster="../ryze-case-k8v3/assets/media/e-chameleon.jpg"><img src="../ryze-case-k8v3/assets/media/e-chameleon.jpg" alt="Цвет скачет"><div class="thumb-cap"><span>0:24</span>Цвет скачет</div></a></div></article>
 </div>
       </div>
-    </section>
-
-    <!-- 03 · RYZE VS HOLO (CLEAN INTERACTIVE TABS) -->
-    <section class="slide" id="compare" aria-labelledby="t3">
-      <div class="wrap">
-        <p class="kicker"><span class="pill-num">05</span>Разбор · лучший сюжет Ryze и Holo</p>
+          <div class="mx-panel" data-view="compare" id="compare">
+        <p class="kicker"><span class="pill-num">04</span>Разбор · лучший сюжет Ryze и Holo</p>
         <h2 id="t3">Сюжет у Ryze есть.<br>Не хватает <span class="hand">кадра</span>.</h2>
         <div class="bd-grid"><article class="bd-col "><div class="ad-meta"><a class="meta-a" href="https://www.facebook.com/ads/library/?id=2439635256572408" target="_blank" rel="noopener">ID 2439635256572408 ↗</a></div>
 <h3>«Слежка»: сюжет держит, кадр стоит</h3><div class="bd-strip"><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/2439635256572408.mp4#t=2.2" data-video="Ryze · лучший сюжет недели" data-start="2.2" data-meta="https://www.facebook.com/ads/library/?id=2439635256572408" data-poster="../ryze-case-k8v3/assets/media/hv-01.jpg"><img src="../ryze-case-k8v3/assets/media/hv-01.jpg" alt="30 лет в HVAC"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/2439635256572408.mp4#t=5.7" data-video="Ryze · лучший сюжет недели" data-start="5.7" data-meta="https://www.facebook.com/ads/library/?id=2439635256572408" data-poster="../ryze-case-k8v3/assets/media/hv-02.jpg"><img src="../ryze-case-k8v3/assets/media/hv-02.jpg" alt="Бинокль"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/2439635256572408.mp4#t=8.3" data-video="Ryze · лучший сюжет недели" data-start="8.3" data-meta="https://www.facebook.com/ads/library/?id=2439635256572408" data-poster="../ryze-case-k8v3/assets/media/hv-03.jpg"><img src="../ryze-case-k8v3/assets/media/hv-03.jpg" alt="Его фургоны"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/2439635256572408.mp4#t=14.6" data-video="Ryze · лучший сюжет недели" data-start="14.6" data-meta="https://www.facebook.com/ads/library/?id=2439635256572408" data-poster="../ryze-case-k8v3/assets/media/hv-05.jpg"><img src="../ryze-case-k8v3/assets/media/hv-05.jpg" alt="Конкурент"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/2439635256572408.mp4#t=19.5" data-video="Ryze · лучший сюжет недели" data-start="19.5" data-meta="https://www.facebook.com/ads/library/?id=2439635256572408" data-poster="../ryze-case-k8v3/assets/media/hv-07.jpg"><img src="../ryze-case-k8v3/assets/media/hv-07.jpg" alt="Вторник"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/2439635256572408.mp4#t=23.5" data-video="Ryze · лучший сюжет недели" data-start="23.5" data-meta="https://www.facebook.com/ads/library/?id=2439635256572408" data-poster="../ryze-case-k8v3/assets/media/hv-09.jpg"><img src="../ryze-case-k8v3/assets/media/hv-09.jpg" alt="Тот же план"></a></div><div class="bd-lists"><div class="bd-list good"><b>Работает</b><ul><li>Хук и юмор</li><li>Интрига повествования</li></ul></div><div class="bd-list bad"><b>Мешает</b><ul><li>Один план за рулём — 4 раза из 15</li><li>Камера стоит, монтаж почти статичный</li><li>Цвет и тон скачут между кадрами</li></ul></div></div></article><article class="bd-col holo"><div class="ad-meta"><a class="meta-a" href="https://www.facebook.com/ads/library/?id=1166150286383671" target="_blank" rel="noopener">ID 1166150286383671 ↗</a></div>
 <h3>Кинореклама</h3><div class="bd-strip"><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1166150286383671.mp4#t=1.6" data-video="Holo · исполнение" data-start="1.6" data-meta="https://www.facebook.com/ads/library/?id=1166150286383671" data-poster="../ryze-case-k8v3/assets/media/sk-01.jpg"><img src="../ryze-case-k8v3/assets/media/sk-01.jpg" alt="Каток"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1166150286383671.mp4#t=5.6" data-video="Holo · исполнение" data-start="5.6" data-meta="https://www.facebook.com/ads/library/?id=1166150286383671" data-poster="../ryze-case-k8v3/assets/media/sk-02.jpg"><img src="../ryze-case-k8v3/assets/media/sk-02.jpg" alt="Коньки"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1166150286383671.mp4#t=9.8" data-video="Holo · исполнение" data-start="9.8" data-meta="https://www.facebook.com/ads/library/?id=1166150286383671" data-poster="../ryze-case-k8v3/assets/media/sk-03.jpg"><img src="../ryze-case-k8v3/assets/media/sk-03.jpg" alt="Через плечо"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1166150286383671.mp4#t=15.2" data-video="Holo · исполнение" data-start="15.2" data-meta="https://www.facebook.com/ads/library/?id=1166150286383671" data-poster="../ryze-case-k8v3/assets/media/sk-04.jpg"><img src="../ryze-case-k8v3/assets/media/sk-04.jpg" alt="Лицо"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1166150286383671.mp4#t=20.1" data-video="Holo · исполнение" data-start="20.1" data-meta="https://www.facebook.com/ads/library/?id=1166150286383671" data-poster="../ryze-case-k8v3/assets/media/sk-05.jpg"><img src="../ryze-case-k8v3/assets/media/sk-05.jpg" alt="Общий"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1166150286383671.mp4#t=37.9" data-video="Holo · исполнение" data-start="37.9" data-meta="https://www.facebook.com/ads/library/?id=1166150286383671" data-poster="../ryze-case-k8v3/assets/media/sk-09.jpg"><img src="../ryze-case-k8v3/assets/media/sk-09.jpg" alt="«Сколько стоит?»"><span class="hv-note">Свежее возражение звучит в живом диалоге</span></a></div><div class="bd-lists"><div class="bd-list good"><b>Работает</b><ul><li>Постоянная динамика в кадре</li><li>Многослойность диалогов и сцен</li><li>Взаимодействие с окружением оживляет сцену</li></ul></div><div class="bd-list bad"><b>Мешает</b><ul><li>Экран ноутбука в кадре заметно вставлен</li></ul></div></div></article></div>
       </div>
-    </section>
-
-    <!-- 04 · 6 US OBJECTIONS (CLEAN GRID + HOVER QUOTES) -->
-    <section class="slide" id="objections" aria-labelledby="t4">
-      <div class="wrap">
+          <div class="mx-panel" data-view="objections" id="objections">
         <div class="obj-header">
           <div>
-            <p class="kicker"><span class="pill-num">06</span>Голос рынка США · 78 цитат Reddit и Shopify <span class="q-tip" tabindex="0" data-tip="Нажмите на карточку — откроется цитата">?</span></p>
+            <p class="kicker"><span class="pill-num">04</span>Голос рынка США · 78 цитат Reddit и Shopify <span class="q-tip" tabindex="0" data-tip="Нажмите на карточку — откроется цитата">?</span></p>
             <h2 id="t4">6 реальных отказов.<br><span class="nw">Каждый — готовый сюжет.</span></h2>
             
           </div>
@@ -670,7 +695,7 @@ s.querySelectorAll('[data-kb]:not(button)').forEach(el=>el.hidden=el.dataset.kb!
           <article class="obj-card featured" tabindex="0" role="button" aria-expanded="false">
             <div class="obj-top">
               <span class="obj-icon"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="#ff6a42" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="14" height="12" rx="2"/><line x1="6" y1="7" x2="14" y2="13"/><line x1="14" y1="7" x2="6" y2="13"/></svg></span>
-              <span class="obj-tag">→ Пример 05</span>
+              <span class="obj-tag">→ Пример 02</span>
             </div>
             <h3>Ненависть к дешёвому AI-слопу</h3>
             <span class="obj-peek"><span>r/FacebookAds · дословная цитата</span><span>→</span></span>
@@ -720,6 +745,8 @@ s.querySelectorAll('[data-kb]:not(button)').forEach(el=>el.hidden=el.dataset.kb!
           </article>
         </div>
       </div>
+        </div>
+      </div>
     </section>
 
     <!-- 05 · EXAMPLE: BARBER 310 CLICKS (DARK CINEMA) -->
@@ -745,7 +772,7 @@ s.querySelectorAll('[data-kb]:not(button)').forEach(el=>el.hidden=el.dataset.kb!
     </style>
     <section class="slide" id="scale" aria-labelledby="t6">
       <div class="wrap">
-        <p class="kicker"><span class="pill-num">07</span>База знаний · команда + ИИ</p>
+        <p class="kicker"><span class="pill-num">05</span>База знаний · команда + ИИ</p>
         <div class="kb-tools"><a class="kicker db-btn" href="https://okhotin.site/work/notion-system.html" target="_blank" rel="noopener">↗ Стандарты</a><div class="kb-switch" role="group" aria-label="База знаний"><button type="button" data-kb="ep" aria-pressed="true">Джобы</button><button type="button" data-kb="hy" aria-pressed="false">Гипотезы</button><button type="button" data-kb="bl" aria-pressed="false">Блоки</button><button type="button" data-kb="kn" aria-pressed="false">Знания</button></div></div>
         <h2 id="t6"><span class="hand">Коммуникация</span><br>строится от спроса</h2>
         <p class="subline">Развиваю базу знаний команды (скиллы, методы, паттерны) и <a class="ap-link" href="https://okhotin.site/work/ai-pipeline.html" target="_blank" rel="noopener">AI&nbsp;pipeline&nbsp;↗</a>, а опыт остаётся в компании.</p>
@@ -763,10 +790,10 @@ s.querySelectorAll('[data-kb]:not(button)').forEach(el=>el.hidden=el.dataset.kb!
     <section class="slide" id="week" aria-labelledby="t7">
       <div class="wrap week-grid">
         <div>
-          <p class="kicker"><span class="pill-num">08</span>Тестовая неделя у вас</p>
+          <p class="kicker"><span class="pill-num">06</span>Тестовая неделя у вас</p>
           <h2 id="t7">Одна неделя на вашем бренде</h2>
           <p class="subline">Беру на неделю ролик, статику, соцсети или другую коммуникацию и в конце показываю результат по вашим критериям. Все материалы остаются у вас.</p>
-          <p class="subline sub2">Тестовое для Ryze основатель компании оценил высоко. Метрик эффекта пока нет, гипотезы из базы готовы к тесту.</p>
+          <p class="subline sub2">Метрик эффекта пока нет, гипотезы из базы готовы к тесту.</p>
 
           <div class="wk-more" tabindex="0"><p class="kicker wk-trigger">Что успею за неделю ↗</p>
           <div class="week-kpis">
@@ -788,7 +815,7 @@ s.querySelectorAll('[data-kb]:not(button)').forEach(el=>el.hidden=el.dataset.kb!
     <!-- POPOVERS (HIDDEN DETAILS) -->
     <aside class="popover-card db-pop" id="pop-db" popover>
       <strong>Пример базы · гипотезы</strong>
-      <table class="db-table"><thead><tr><th>Источник</th><th>Гипотеза</th><th>Ролик</th><th>Критерий</th><th>Статус</th></tr></thead><tbody><tr><td>Ошибка «Заход в лоб», слайд 02</td><td>Ролик открывается бытовой сценой, цена появляется позже. Досмотр первых 3 секунд вырастет.</td><td>Ремейк «Слежки», слайд 05</td><td>Досмотр 3 с выше, чем у оригинала</td><td>Аниматик готов</td></tr><tr><td>Ошибка «Заметная генерация», слайд 02</td><td>Лица и мимика без примет нейросети. Зритель досмотрит до продукта.</td><td>Те же кадры с проработкой текстур</td><td>Досмотр до 50%</td><td>К тесту</td></tr><tr><td>Отказ «Хватит Google-профиля — зачем платить?», слайд 04</td><td>Ответ на возражение показан сравнением до и после в одном кадре.</td><td>Новый сюжет на этом отказе</td><td>CTR на сайт</td><td>К тесту</td></tr><tr><td>Ошибка «Сбой доходит до эфира», слайд 02</td><td>Каждый ролик перед запуском проходит чек-лист из 10+ ошибок.</td><td>Все ролики недели</td><td>0 роликов с ошибкой из чек-листа</td><td>Чек-лист собран</td></tr></tbody></table>
+      <table class="db-table"><thead><tr><th>Источник</th><th>Гипотеза</th><th>Ролик</th><th>Критерий</th><th>Статус</th></tr></thead><tbody><tr><td>Ошибка «Заход в лоб», слайд 04</td><td>Ролик открывается бытовой сценой, цена появляется позже. Досмотр первых 3 секунд вырастет.</td><td>Ремейк «Слежки», слайд 02</td><td>Досмотр 3 с выше, чем у оригинала</td><td>Аниматик готов</td></tr><tr><td>Ошибка «Заметная генерация», слайд 04</td><td>Лица и мимика без примет нейросети. Зритель досмотрит до продукта.</td><td>Те же кадры с проработкой текстур</td><td>Досмотр до 50%</td><td>К тесту</td></tr><tr><td>Отказ «Хватит Google-профиля — зачем платить?», слайд 04</td><td>Ответ на возражение показан сравнением до и после в одном кадре.</td><td>Новый сюжет на этом отказе</td><td>CTR на сайт</td><td>К тесту</td></tr><tr><td>Ошибка «Сбой доходит до эфира», слайд 04</td><td>Каждый ролик перед запуском проходит чек-лист из 10+ ошибок.</td><td>Все ролики недели</td><td>0 роликов с ошибкой из чек-листа</td><td>Чек-лист собран</td></tr></tbody></table>
     </aside>
 
     <aside class="popover-card" id="pop-cep" popover>
@@ -815,32 +842,33 @@ s.querySelectorAll('[data-kb]:not(button)').forEach(el=>el.hidden=el.dataset.kb!
       <a class="player-direct" target="_blank" rel="noopener">Открыть MP4 ↗</a>
     </div>
   </dialog>
-<!-- v16: заглушка для телефона -->
-<style>
-#mobile-gate{display:none}
-@media (max-width:767px),(max-height:480px) and (pointer:coarse){
-  #mobile-gate{display:grid;place-items:center;position:fixed;inset:0;z-index:9999;padding:32px;
-    background:rgba(24,20,17,.88);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);text-align:center}
-  html.gate-on,html.gate-on body{overflow:hidden}
+<style id="phone">/* телефон: заглушка снята 22.12.2026, слайды читаются прокруткой */
+@media (max-width:767px){
+#rule95 .mx-switch{position:static;flex-wrap:wrap;margin:0 0 18px}
+#rule95 .mx-stack{display:block}
+#rule95 .mx-panel{display:none}
+#rule95 .mx-panel.is-on{display:block}
+#rule95 .cards-95{grid-template-columns:minmax(0,1fr)!important}
+#rule95 .cards-95>*{min-width:0!important;width:auto!important}
+#compare .bd-grid{grid-template-columns:minmax(0,1fr)!important}
+#compare .bd-col{min-width:0}
+#objections .holo-corner{align-self:stretch;max-width:100%}
+#objections .holo-corner>span{white-space:normal}
+#objections .hc-thumbs{flex-wrap:wrap}
+#example .rm-tools,#scale .kb-tools{position:static!important;flex-wrap:wrap;justify-content:flex-start;margin:0 0 16px!important}
+#scale .kb-switch{flex-wrap:wrap}
+#example .rm-grid:not([hidden]){grid-template-columns:minmax(0,1fr)!important}
+#example .rm-side{min-width:0}
+#scale .kb-view{overflow-x:auto!important;-webkit-overflow-scrolling:touch}
+#scale .kb-view table{min-width:760px}
+.brand span:not(.brand-dot){display:none}
+section.slide{padding-top:76px!important}
+#example .rm-strip{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+#example .rm-bottom{grid-template-columns:minmax(0,1fr)!important}
+#example .rm-side ul{display:block!important}
 }
-#mobile-gate .mg-box{max-width:320px;color:#fbf9f5}
-#mobile-gate .mg-ico{width:56px;height:40px;margin:0 auto 22px;border:2px solid var(--accent,#ff6a42);border-radius:5px;position:relative}
-#mobile-gate .mg-ico::after{content:"";position:absolute;left:50%;bottom:-9px;width:26px;height:2px;margin-left:-13px;background:var(--accent,#ff6a42)}
-#mobile-gate h2{max-width:none;width:auto;text-align:center;margin:0 0 12px;font:600 30px/1.05 var(--display,system-ui);color:#fbf9f5}
-#mobile-gate p{margin:0;font:15px/1.45 var(--sans,system-ui);color:rgba(251,249,245,.72)}
-#mobile-gate button{margin-top:26px;padding:0 0 2px;background:none;border:0;border-bottom:1px solid currentColor;
-  font:13px/1 var(--sans,system-ui);color:rgba(251,249,245,.5);cursor:pointer}
-html.gate-off #mobile-gate{display:none}
+@media (max-width:980px){#example .rm-side ul{display:block!important}}
 </style>
-<div id="mobile-gate" role="dialog" aria-label="Откройте с компьютера">
-  <div class="mg-box">
-    <div class="mg-ico" aria-hidden="true"></div>
-    <h2>Презентация собрана<br>под большой экран</h2>
-    <p>Откройте ссылку с компьютера или планшета — так слайды видны целиком.</p>
-    <button type="button" onclick="document.documentElement.classList.replace('gate-on','gate-off')">Всё равно смотреть с телефона</button>
-  </div>
-</div>
-<script>document.documentElement.classList.add('gate-on')</script>
 <aside class="popover-card" id="pop-bcg" popover><p><b>Пространства спроса · BCG Demand-Centric Growth</b></p><p>BCG сегментирует спрос по ситуациям выбора вместо демографии: где, когда и с кем человек выбирает и какие функциональные и эмоциональные потребности у него в этот момент. Я собираю такие ситуации как эпизоды спроса, группирую их и ищу те, где продукт закрывает задачу лучше альтернативы.</p><p><a href="https://www.bcg.com/publications/2015/marketing-sales-demand-centric-growth-finding-out-drives-consumer-choice" target="_blank" rel="noopener">BCG, 2015 ↗</a></p></aside>
 </body>
 </html>
