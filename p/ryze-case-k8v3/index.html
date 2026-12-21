@@ -375,6 +375,25 @@ main h2{line-height:.82!important}
 /* v15ao — 06 ссылки на AI pipeline и Стандарты */
 #scale .subline .ap-link{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 </style>
+<style>/* 02: три вида на одном слайде */
+#rule95 .mx-wrap{position:relative}
+#rule95 .mx-stack{display:grid}
+#rule95 .mx-panel{grid-area:1/1;min-width:0;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .35s ease,transform .45s cubic-bezier(.2,.7,.2,1),visibility 0s linear .35s;position:relative}
+#rule95 .mx-panel.is-on{opacity:1;visibility:visible;transform:none;transition:opacity .35s ease .05s,transform .45s cubic-bezier(.2,.7,.2,1) .05s,visibility 0s}
+#rule95 .mx-switch{position:absolute;top:0;right:clamp(16px,3vw,48px);z-index:4;display:flex;gap:8px;align-items:center}
+#rule95 .mx-switch button{background:transparent;border:1.5px solid #cfd4dc;border-radius:999px;padding:7px 16px;font:600 13px/1 var(--sans);color:#5b6170;cursor:pointer;transition:color .2s,border-color .2s,background .2s}
+#rule95 .mx-switch button:hover{border-color:var(--accent);color:var(--accent)}
+#rule95 .mx-switch button[aria-pressed=true]{border-color:var(--accent);color:var(--accent);background:rgba(255,106,66,.06)}
+#rule95 .mx-switch .mx-minor{border-color:#e1e4ea;color:#8c92a0;font-weight:500;padding:6px 13px}
+#objections .holo-corner{top:clamp(44px,6vh,60px)!important}
+#compare .bd-col{background:none!important;box-shadow:none!important;border-radius:0!important;border-top:1.5px solid currentColor;padding:12px 0 0!important}
+#compare .bd-col:first-child{border-top:3px solid var(--accent)}
+#compare .bd-grid{gap:clamp(18px,2.4vw,36px)!important}
+</style>
+<script>addEventListener('DOMContentLoaded',function(){var s=document.getElementById('rule95');var bs=s.querySelectorAll('.mx-switch button'),ps=s.querySelectorAll('.mx-panel');
+function show(v){bs.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.view===v))});ps.forEach(function(p){p.classList.toggle('is-on',p.dataset.view===v)})}
+bs.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.view)})});
+var q=(location.search.match(/[?&]v02=(\w+)/)||[])[1];if(q)show(q);});</script>
 </head>
 <body>
   <header class="topbar">
@@ -382,11 +401,9 @@ main h2{line-height:.82!important}
     <nav class="nav" aria-label="Слайды">
       <a href="#thesis" class="active">01</a>
       <a href="#rule95">02</a>
-      <a href="#compare">03</a>
-      <a href="#objections">04</a>
-      <a href="#example">05</a>
-      <a href="#scale">06</a>
-      <a href="#week">07</a>
+      <a href="#example">03</a>
+      <a href="#scale">04</a>
+      <a href="#week">05</a>
     </nav>
   </header>
 
@@ -422,11 +439,18 @@ main h2{line-height:.82!important}
       </div>
     </section>
 
-    <!-- 02 · RULE 95-5 (DARK CONTRAST) -->
+    <!-- 02 · ОШИБКИ / СРАВНЕНИЕ / ОТКАЗЫ — один слайд, переключатель справа сверху -->
     <section class="slide" id="rule95" aria-labelledby="t2">
-      <div class="wrap">
+      <div class="wrap mx-wrap">
+        <div class="mx-switch" role="group" aria-label="Вид слайда">
+          <button type="button" data-view="errors" aria-pressed="true">Ошибки</button>
+          <button type="button" data-view="compare" aria-pressed="false">Сравнение</button>
+          <button type="button" class="mx-minor" data-view="objections" aria-pressed="false">Отказы</button>
+        </div>
+        <div class="mx-stack">
+          <div class="mx-panel is-on" data-view="errors">
         <p class="kicker"><span class="pill-num">02</span>Ролики Ryze · 7–14 дек</p>
-        <h2 id="t2">Ошибки вовлечения</h2>
+        <h2 id="t2">Где теряется досмотр</h2>
         <div class="cards-95 err-grid">
 <article class="card-95 hot"><span class="big-num">1</span><div class="c95-txt"><h3>Заход в лоб</h3><p>Деньги и ноль заказов в первой секунде. Так начинается баннер, и его пролистывают.</p></div><div class="err-thumbs"><a class="thumb-btn" href="assets/media/1513536500718612.mp4#t=0.3" data-video="Ryze · спа" data-start="0.3" data-meta="https://www.facebook.com/ads/library/?id=1513536500718612" data-poster="assets/media/spa-0030.webp"><img src="assets/media/spa-0030.webp" alt="$486 и 0 записей"><div class="thumb-cap"><span>0:00</span>$486 и 0 записей</div></a><a class="thumb-btn" href="assets/media/1178932767928537.mp4#t=1" data-video="Ryze · пекарня" data-start="1" data-meta="https://www.facebook.com/ads/library/?id=1178932767928537" data-poster="assets/media/e-bakery.jpg"><img src="assets/media/e-bakery.jpg" alt="$280 и 0 заказов"><div class="thumb-cap"><span>0:01</span>$280 и 0 заказов</div></a></div></article>
 <article class="card-95"><span class="big-num">2</span><div class="c95-txt"><h3>Заметная генерация</h3><p>Лица и мимика выдают нейросеть, и история перестаёт быть правдоподобной.</p></div><div class="err-thumbs"><a class="thumb-btn" href="assets/media/1594756129072391.mp4#t=16" data-video="Ryze · новости" data-start="16" data-meta="Ryze · «Платные показы, пустые стулья» · ведущая крупно, 18 с" data-poster="assets/media/e-news.jpg"><img src="assets/media/e-news.jpg" alt="Ведущая «новостей»"><div class="thumb-cap"><span>0:18</span>Ведущая «новостей»</div></a><a class="thumb-btn" href="assets/media/1132234926291154.mp4#t=3" data-video="Ryze · ортодонт" data-start="3" data-meta="Ryze · «Пустые записи у ортодонта» · лицо крупно, 5 с" data-poster="assets/media/e-ortho.jpg"><img src="assets/media/e-ortho.jpg" alt="Ортодонт в камеру"><div class="thumb-cap"><span>0:05</span>Ортодонт в камеру</div></a></div></article>
@@ -434,25 +458,17 @@ main h2{line-height:.82!important}
 <article class="card-95"><span class="big-num">4</span><div class="c95-txt"><h3>Сбой доходит до эфира</h3><p>Зависший финал, цвет хамелеона в конце скачет. Такое ловится нейронками до выпуска.</p></div><div class="err-thumbs"><a class="thumb-btn" href="assets/media/1901408584607710.mp4#t=27" data-video="Ryze · тортильи" data-start="27" data-meta="Ryze · «Тортильи на углу» · герой застыл в прыжке, 28–32 с" data-poster="assets/media/e-tortillas.jpg"><img src="assets/media/e-tortillas.jpg" alt="Кадр завис в конце"><div class="thumb-cap"><span>0:30</span>Кадр завис в конце</div></a><a class="thumb-btn" href="assets/media/2186458535287428.mp4#t=24.5" data-video="Ryze · хамелеон" data-start="24.5" data-meta="https://www.facebook.com/ads/library/?id=2186458535287428" data-poster="assets/media/e-chameleon.jpg"><img src="assets/media/e-chameleon.jpg" alt="Цвет скачет"><div class="thumb-cap"><span>0:24</span>Цвет скачет</div></a></div></article>
 </div>
       </div>
-    </section>
-
-    <!-- 03 · RYZE VS HOLO (CLEAN INTERACTIVE TABS) -->
-    <section class="slide" id="compare" aria-labelledby="t3">
-      <div class="wrap">
-        <p class="kicker"><span class="pill-num">03</span>Разбор · лучший сюжет Ryze и Holo</p>
+          <div class="mx-panel" data-view="compare" id="compare">
+        <p class="kicker"><span class="pill-num">02</span>Разбор · лучший сюжет Ryze и Holo</p>
         <h2 id="t3">Сюжет у Ryze есть.<br>Не хватает <span class="hand">кадра</span>.</h2>
         <div class="bd-grid"><article class="bd-col "><div class="ad-meta"><a class="meta-a" href="https://www.facebook.com/ads/library/?id=2439635256572408" target="_blank" rel="noopener">ID 2439635256572408 ↗</a></div>
 <h3>«Слежка»: сюжет держит, кадр стоит</h3><div class="bd-strip"><a class="thumb-btn" href="assets/media/2439635256572408.mp4#t=2.2" data-video="Ryze · лучший сюжет недели" data-start="2.2" data-meta="https://www.facebook.com/ads/library/?id=2439635256572408" data-poster="assets/media/hv-01.jpg"><img src="assets/media/hv-01.jpg" alt="30 лет в HVAC"></a><a class="thumb-btn" href="assets/media/2439635256572408.mp4#t=5.7" data-video="Ryze · лучший сюжет недели" data-start="5.7" data-meta="https://www.facebook.com/ads/library/?id=2439635256572408" data-poster="assets/media/hv-02.jpg"><img src="assets/media/hv-02.jpg" alt="Бинокль"></a><a class="thumb-btn" href="assets/media/2439635256572408.mp4#t=8.3" data-video="Ryze · лучший сюжет недели" data-start="8.3" data-meta="https://www.facebook.com/ads/library/?id=2439635256572408" data-poster="assets/media/hv-03.jpg"><img src="assets/media/hv-03.jpg" alt="Его фургоны"></a><a class="thumb-btn" href="assets/media/2439635256572408.mp4#t=14.6" data-video="Ryze · лучший сюжет недели" data-start="14.6" data-meta="https://www.facebook.com/ads/library/?id=2439635256572408" data-poster="assets/media/hv-05.jpg"><img src="assets/media/hv-05.jpg" alt="Конкурент"></a><a class="thumb-btn" href="assets/media/2439635256572408.mp4#t=19.5" data-video="Ryze · лучший сюжет недели" data-start="19.5" data-meta="https://www.facebook.com/ads/library/?id=2439635256572408" data-poster="assets/media/hv-07.jpg"><img src="assets/media/hv-07.jpg" alt="Вторник"></a><a class="thumb-btn" href="assets/media/2439635256572408.mp4#t=23.5" data-video="Ryze · лучший сюжет недели" data-start="23.5" data-meta="https://www.facebook.com/ads/library/?id=2439635256572408" data-poster="assets/media/hv-09.jpg"><img src="assets/media/hv-09.jpg" alt="Тот же план"></a></div><div class="bd-lists"><div class="bd-list good"><b>Работает</b><ul><li>Хук и юмор</li><li>Интрига повествования</li></ul></div><div class="bd-list bad"><b>Мешает</b><ul><li>Один план за рулём — 4 раза из 15</li><li>Камера стоит, монтаж почти статичный</li><li>Цвет и тон скачут между кадрами</li></ul></div></div></article><article class="bd-col holo"><div class="ad-meta"><a class="meta-a" href="https://www.facebook.com/ads/library/?id=1166150286383671" target="_blank" rel="noopener">ID 1166150286383671 ↗</a></div>
 <h3>Кинореклама</h3><div class="bd-strip"><a class="thumb-btn" href="assets/media/1166150286383671.mp4#t=1.6" data-video="Holo · исполнение" data-start="1.6" data-meta="https://www.facebook.com/ads/library/?id=1166150286383671" data-poster="assets/media/sk-01.jpg"><img src="assets/media/sk-01.jpg" alt="Каток"></a><a class="thumb-btn" href="assets/media/1166150286383671.mp4#t=5.6" data-video="Holo · исполнение" data-start="5.6" data-meta="https://www.facebook.com/ads/library/?id=1166150286383671" data-poster="assets/media/sk-02.jpg"><img src="assets/media/sk-02.jpg" alt="Коньки"></a><a class="thumb-btn" href="assets/media/1166150286383671.mp4#t=9.8" data-video="Holo · исполнение" data-start="9.8" data-meta="https://www.facebook.com/ads/library/?id=1166150286383671" data-poster="assets/media/sk-03.jpg"><img src="assets/media/sk-03.jpg" alt="Через плечо"></a><a class="thumb-btn" href="assets/media/1166150286383671.mp4#t=15.2" data-video="Holo · исполнение" data-start="15.2" data-meta="https://www.facebook.com/ads/library/?id=1166150286383671" data-poster="assets/media/sk-04.jpg"><img src="assets/media/sk-04.jpg" alt="Лицо"></a><a class="thumb-btn" href="assets/media/1166150286383671.mp4#t=20.1" data-video="Holo · исполнение" data-start="20.1" data-meta="https://www.facebook.com/ads/library/?id=1166150286383671" data-poster="assets/media/sk-05.jpg"><img src="assets/media/sk-05.jpg" alt="Общий"></a><a class="thumb-btn" href="assets/media/1166150286383671.mp4#t=37.9" data-video="Holo · исполнение" data-start="37.9" data-meta="https://www.facebook.com/ads/library/?id=1166150286383671" data-poster="assets/media/sk-09.jpg"><img src="assets/media/sk-09.jpg" alt="«Сколько стоит?»"><span class="hv-note">Свежее возражение звучит в живом диалоге</span></a></div><div class="bd-lists"><div class="bd-list good"><b>Работает</b><ul><li>Постоянная динамика в кадре</li><li>Многослойность диалогов и сцен</li><li>Взаимодействие с окружением оживляет сцену</li></ul></div><div class="bd-list bad"><b>Мешает</b><ul><li>Экран ноутбука в кадре заметно вставлен</li></ul></div></div></article></div>
       </div>
-    </section>
-
-    <!-- 04 · 6 US OBJECTIONS (CLEAN GRID + HOVER QUOTES) -->
-    <section class="slide" id="objections" aria-labelledby="t4">
-      <div class="wrap">
+          <div class="mx-panel" data-view="objections" id="objections">
         <div class="obj-header">
           <div>
-            <p class="kicker"><span class="pill-num">04</span>Голос рынка США · 78 цитат Reddit и Shopify <span class="q-tip" tabindex="0" data-tip="Нажмите на карточку — откроется цитата">?</span></p>
+            <p class="kicker"><span class="pill-num">02</span>Голос рынка США · 78 цитат Reddit и Shopify <span class="q-tip" tabindex="0" data-tip="Нажмите на карточку — откроется цитата">?</span></p>
             <h2 id="t4">6 реальных отказов.<br><span class="nw">Каждый — готовый сюжет.</span></h2>
             
           </div>
@@ -489,7 +505,7 @@ main h2{line-height:.82!important}
           <article class="obj-card featured" tabindex="0" role="button" aria-expanded="false">
             <div class="obj-top">
               <span class="obj-icon"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="#ff6a42" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="14" height="12" rx="2"/><line x1="6" y1="7" x2="14" y2="13"/><line x1="14" y1="7" x2="6" y2="13"/></svg></span>
-              <span class="obj-tag">→ Пример 05</span>
+              <span class="obj-tag">→ Пример 03</span>
             </div>
             <h3>Ненависть к дешёвому AI-слопу</h3>
             <span class="obj-peek"><span>r/FacebookAds · дословная цитата</span><span>→</span></span>
@@ -539,17 +555,20 @@ main h2{line-height:.82!important}
           </article>
         </div>
       </div>
+        </div>
+      </div>
     </section>
+
 
     <!-- 05 · EXAMPLE: BARBER 310 CLICKS (DARK CINEMA) -->
     <section class="slide" id="example" aria-labelledby="t5">
       <div class="wrap">
-        <p class="kicker"><span class="pill-num">05</span>Мой пример · ремейк «Слежки» Ryze</p>
+        <p class="kicker"><span class="pill-num">03</span>Мой пример · ремейк «Слежки» Ryze</p>
         <div class="rm-head"><h2 id="t5">Та же история, кадр <span class="hand">другой</span></h2><a class="rm-test" href="https://okhotin.site/p/ryze-7q4m.html" target="_blank" rel="noopener">↗ Тестовое 19.11</a></div>
         <div class="rm-grid">
-          <div class="rm-vcol"><a class="thumb-btn rm-video" href="assets/media/hvac-remake-v7.mp4" data-video="Мой ремейк «Слежки» · аниматик" data-start="0" data-meta="Аниматик, 36 с, без звука" data-poster="assets/media/hvac-remake-v7-poster.jpg"><video src="assets/media/hvac-remake-v7.mp4" poster="assets/media/hvac-remake-v7-poster.jpg" muted loop autoplay playsinline preload="metadata"></video><span class="rm-btn">▶</span></a><p class="rm-note">Аниматик, 36 с, без звука.</p></div>
+          <div class="rm-vcol"><a class="thumb-btn rm-video" href="assets/media/hvac-remake-v8.mp4" data-video="Мой ремейк «Слежки» · аниматик" data-start="0" data-meta="Аниматик, 36 с, без звука" data-poster="assets/media/hvac-remake-v8-poster.jpg"><video src="assets/media/hvac-remake-v8.mp4" poster="assets/media/hvac-remake-v8-poster.jpg" muted loop autoplay playsinline preload="metadata"></video><span class="rm-btn">▶</span></a><p class="rm-note">Аниматик, 36 с, без звука.</p></div>
           <div class="rm-side">
-            <div class="rm-strip"><img src="assets/media/rm7-01-n01.jpg" alt="Уолт следит из кабины с биноклем, на коленях карта"><img src="assets/media/rm7-02-n07.jpg" alt="Бинокль на карту, кофе разливается"><img src="assets/media/rm7-03-n02.jpg" alt="Вид сверху: фургон Эли у дома"><img src="assets/media/rm7-04-n10.jpg" alt="Дома у окна смотрит на фургон соседа"><img src="assets/media/rm7-05-n08.jpg" alt="Шаг в лужу по дороге к фургону"><div class="rm-last"><img src="assets/media/rm7-06-final.jpg" alt="Финал: Уолт у пикапа, логотип Ryze"></div></div>
+            <div class="rm-strip"><img src="assets/media/rm8-01-n01.jpg" alt="Уолт следит из кабины с биноклем, на коленях карта"><img src="assets/media/rm8-02-n07.jpg" alt="Бинокль на карту, кофе разливается"><img src="assets/media/rm8-03-n02.jpg" alt="Вид сверху: фургон Эли у дома"><img src="assets/media/rm8-04-n10.jpg" alt="Дома у окна смотрит на фургон соседа"><img src="assets/media/rm8-05-n08.jpg" alt="Шаг в лужу по дороге к фургону"><div class="rm-last"><img src="assets/media/rm7-06-final.jpg" alt="Финал: Уолт у пикапа, логотип Ryze"></div></div>
             <div class="bd-list good"><b>Исправил</b><ul><li>Свой цвет у героев: Уолт тёплый, Илай холодный</li><li>Планы от общих до крупных</li><li>Камера с рук</li><li>Свет как в кино: один источник, глубокие тени, размытый передний план</li><li>Общий тон в кадрах одной сцены</li></ul></div>
           </div>
         </div>
@@ -576,7 +595,7 @@ main h2{line-height:.82!important}
     </style>
     <section class="slide" id="scale" aria-labelledby="t6">
       <div class="wrap">
-        <p class="kicker"><span class="pill-num">06</span>База знаний · команда + ИИ</p>
+        <p class="kicker"><span class="pill-num">04</span>База знаний · команда + ИИ</p>
         <a class="kicker db-btn" href="https://okhotin.site/work/notion-system.html" target="_blank" rel="noopener">Стандарты ↗</a>
         <h2 id="t6">Стартап растёт со скоростью своего <span class="hand">learning</span> loop</h2>
         <p class="subline">Развиваю базу знаний команды (скиллы, методы, паттерны) и <a class="ap-link" href="https://okhotin.site/work/ai-pipeline.html" target="_blank" rel="noopener">AI&nbsp;pipeline&nbsp;↗</a>, а опыт остаётся в компании.</p>
@@ -594,7 +613,7 @@ main h2{line-height:.82!important}
     <section class="slide" id="week" aria-labelledby="t7">
       <div class="wrap week-grid">
         <div>
-          <p class="kicker"><span class="pill-num">07</span>Тестовая неделя</p>
+          <p class="kicker"><span class="pill-num">05</span>Тестовая неделя</p>
           <h2 id="t7">Одна неделя на ваших задачах</h2>
           <p class="subline">Беру на неделю ролик, статику, соцсети или другую коммуникацию и в конце показываю результат по вашим критериям. Все материалы остаются в Ryze.</p>
 
@@ -618,7 +637,7 @@ main h2{line-height:.82!important}
     <!-- POPOVERS (HIDDEN DETAILS) -->
     <aside class="popover-card db-pop" id="pop-db" popover>
       <strong>Пример базы · гипотезы</strong>
-      <table class="db-table"><thead><tr><th>Источник</th><th>Гипотеза</th><th>Ролик</th><th>Критерий</th><th>Статус</th></tr></thead><tbody><tr><td>Ошибка «Заход в лоб», слайд 02</td><td>Ролик открывается бытовой сценой, цена появляется позже. Досмотр первых 3 секунд вырастет.</td><td>Ремейк «Слежки», слайд 05</td><td>Досмотр 3 с выше, чем у оригинала</td><td>Аниматик готов</td></tr><tr><td>Ошибка «Заметная генерация», слайд 02</td><td>Лица и мимика без примет нейросети. Зритель досмотрит до продукта.</td><td>Те же кадры с проработкой текстур</td><td>Досмотр до 50%</td><td>К тесту</td></tr><tr><td>Отказ «Хватит Google-профиля — зачем платить?», слайд 04</td><td>Ответ на возражение показан сравнением до и после в одном кадре.</td><td>Новый сюжет на этом отказе</td><td>CTR на сайт</td><td>К тесту</td></tr><tr><td>Ошибка «Сбой доходит до эфира», слайд 02</td><td>Каждый ролик перед запуском проходит чек-лист из 10+ ошибок.</td><td>Все ролики недели</td><td>0 роликов с ошибкой из чек-листа</td><td>Чек-лист собран</td></tr></tbody></table>
+      <table class="db-table"><thead><tr><th>Источник</th><th>Гипотеза</th><th>Ролик</th><th>Критерий</th><th>Статус</th></tr></thead><tbody><tr><td>Ошибка «Заход в лоб», слайд 02</td><td>Ролик открывается бытовой сценой, цена появляется позже. Досмотр первых 3 секунд вырастет.</td><td>Ремейк «Слежки», слайд 03</td><td>Досмотр 3 с выше, чем у оригинала</td><td>Аниматик готов</td></tr><tr><td>Ошибка «Заметная генерация», слайд 02</td><td>Лица и мимика без примет нейросети. Зритель досмотрит до продукта.</td><td>Те же кадры с проработкой текстур</td><td>Досмотр до 50%</td><td>К тесту</td></tr><tr><td>Отказ «Хватит Google-профиля — зачем платить?», слайд 02</td><td>Ответ на возражение показан сравнением до и после в одном кадре.</td><td>Новый сюжет на этом отказе</td><td>CTR на сайт</td><td>К тесту</td></tr><tr><td>Ошибка «Сбой доходит до эфира», слайд 02</td><td>Каждый ролик перед запуском проходит чек-лист из 10+ ошибок.</td><td>Все ролики недели</td><td>0 роликов с ошибкой из чек-листа</td><td>Чек-лист собран</td></tr></tbody></table>
     </aside>
 
     <aside class="popover-card" id="pop-cep" popover>
