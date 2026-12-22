@@ -132,7 +132,7 @@ window.METRIKA_ID = 111837200; /* счётчик создан 21.08.2026 */
 <!-- Шаблон v3, раскатка 04.11.2026 скриптом из страницы v2: тексты и кадры перенесены как были. -->
 <header class="v3-bar">
   <a href="../index.html">←_ALL_WORK</a>
-  <span class="crumbs"><span class="path">OKHOTIN_/_WORK_/_</span><b>AI PIPELINE</b><span class="count" data-count>01_/_05</span></span>
+  <span class="crumbs"><span class="path">OKHOTIN_/_WORK_/_</span><b>AI PIPELINE</b><span class="count" data-count>01_/_08</span></span>
   <nav class="steps" aria-label="Соседние работы">
     <a href="rawmid-app.html">←_PREVIOUS</a>
     <a href="early-identities.html">NEXT_→</a>
@@ -154,7 +154,7 @@ window.METRIKA_ID = 111837200; /* счётчик создан 21.08.2026 */
     <p class="ap-claim">Графику для production делаем нейросетями</p>
     <p class="ap-sub">и с каждой задачей качаем общие скиллы команды.</p>
     <ul class="ap-values"><li><b>Точное выделение</b><span>Предмет вырезается по маске, его можно сдвинуть и масштабировать.</span></li><li><b>Дорисовка и чистка</b><span>Фон, руки, тени, пересвет.</span></li><li><b>Ресайзы</b><span>Один сюжет — семь форматов по общим правилам.</span></li><li><b>Скиллы команды</b><span>Правка становится правилом для следующей задачи.</span></li></ul>
-    <p class="ap-infra">Дальше — видеоряд: тот же подход к роликам.</p>
+    <p class="ap-infra"><a href="#video">Теперь и видео: раздел 04&nbsp;↓</a></p>
   </section>
   <section class="v3-chapter" data-chapter>
     <p class="v3-label"><span>AI_PIPELINE_/_01</span><span></span></p>
@@ -215,8 +215,21 @@ window.METRIKA_ID = 111837200; /* счётчик создан 21.08.2026 */
       <li><b>Правила</b><span>Каждое повторное замечание я записываю правилом, и следующий кадр сверяю с ними до показа.</span></li>
     </ul>
   </section>
-  <section class="v3-chapter" data-chapter>
+  <section class="v3-chapter" data-chapter id="video">
     <p class="v3-label"><span>AI_PIPELINE_/_04</span><span></span></p>
+    <style>.ap-shots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px;max-width:calc((100vh - var(--bar) - 120px)*1.6875 + 48px)}.ap-shots figure{margin:0;min-width:0}.ap-sl{margin:0 0 10px;font:400 13px/1.4 var(--mono);text-transform:uppercase}.ap-shots img{display:block;width:100%;height:auto}@media(max-width:600px){.ap-shots{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px;max-width:none}.ap-shots figure:last-child{grid-column:1/-1}}</style>
+    <div class="m1">
+      <h2>Видео: сначала сцена в 3D</h2>
+      <div class="copy"><p>Камеру и взгляд героя выставляем в простой 3D-сцене, по ней нейросеть рисует кадр. Приём записан в скилл раскадровки. Ролик для Ryze — концепт, не заказ.</p></div>
+    </div>
+    <div class="ap-shots">
+      <figure><p class="ap-sl">Взгляд в штору</p><img src="../assets/ai-pipeline/vid-early.webp" width="756" height="1344" alt="Ранняя версия: герой смотрит в штору" loading="lazy" decoding="async"><figcaption><b>AI_PIPELINE_/_04.1</b>Ранняя версия: взгляд уходит в штору.</figcaption></figure>
+      <figure><p class="ap-sl">Сцена в 3D</p><img src="../assets/ai-pipeline/vid-scene3d.webp" width="756" height="1344" alt="3D-сцена: манекен героя у окна, фургон на улице" loading="lazy" decoding="async"><figcaption><b>AI_PIPELINE_/_04.2</b>3D-сцена: ставим камеру, героя и фургон.</figcaption></figure>
+      <figure><p class="ap-sl">Готовый кадр</p><img src="../assets/ai-pipeline/vid-final.webp" width="756" height="1344" alt="Принятый кадр: герой у окна смотрит на фургон" loading="lazy" decoding="async"><figcaption><b>AI_PIPELINE_/_04.3</b>Принятый кадр: герой смотрит на фургон.</figcaption></figure>
+    </div>
+  </section>
+  <section class="v3-chapter" data-chapter>
+    <p class="v3-label"><span>AI_PIPELINE_/_05</span><span></span></p>
     <div class="m1">
       <h2>Пайплайн собран под команду</h2>
       <div class="copy"><p>Приёмы, знание продукта и стиль компании собраны в скиллы и типовые задачи. Сотрудники дописывают их сами — с Claude или со мной.</p></div>
@@ -224,7 +237,7 @@ window.METRIKA_ID = 111837200; /* счётчик создан 21.08.2026 */
     <figure class="kmap" aria-label="Типовые задачи"><div class="box l" style="grid-row:1"><b>Приёмы</b>свет, кадр, ретушь</div><div class="box l" style="grid-row:2"><b>Продукт и аудитория</b>как устроен, кто покупает</div><div class="box l" style="grid-row:3"><b>Стиль компании</b>тон, бренд-кит, персонажи</div><svg class="ln ln1" viewBox="0 0 100 300" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="50" x2="50" y2="50"/><line x1="0" y1="150" x2="50" y2="150"/><line x1="0" y1="250" x2="50" y2="250"/><line x1="50" y1="50" x2="50" y2="250"/><line x1="50" y1="150" x2="93" y2="150"/></svg><span class="dn" aria-hidden="true">↓</span><div class="box s"><b>Скиллы</b>правила и журнал опыта</div><svg class="ln ln2" viewBox="0 0 100 300" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="150" x2="93" y2="150"/></svg><span class="dn" aria-hidden="true">↓</span><div class="box h"><b>Типовые задачи</b>баннер · мокап · ресайз</div><svg class="ln ln3" viewBox="0 0 100 300" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="150" x2="50" y2="150"/><line x1="50" y1="50" x2="50" y2="250"/><line x1="50" y1="50" x2="93" y2="50"/><line x1="50" y1="150" x2="93" y2="150"/><line x1="50" y1="250" x2="93" y2="250"/></svg><span class="dn" aria-hidden="true">↓</span><div class="box r" style="grid-row:1"><b>Сотрудник 1</b>берёт задачу с готовым знанием</div><div class="box r" style="grid-row:2"><b>Сотрудник 2</b>другой сюжет, тот же продукт</div><div class="box r" style="grid-row:3"><b>Другая команда</b>другой формат, те же правила</div><span class="back" aria-hidden="true"></span><p class="back-t">Сотрудники пополняют знание сами — с Claude или со мной</p></figure>
   </section>
   <section class="v3-chapter" data-chapter>
-    <p class="v3-label"><span>AI_PIPELINE_/_05</span><span></span></p>
+    <p class="v3-label"><span>AI_PIPELINE_/_06</span><span></span></p>
     <div class="m1">
       <h2>Сначала данные</h2>
       <div class="copy"><p>Нейросеть собирает данные из любых источников. На них стоят гипотезы, цели, концепт и формат.</p></div>
@@ -232,7 +245,7 @@ window.METRIKA_ID = 111837200; /* счётчик создан 21.08.2026 */
     <ul class="ap-src3" aria-label="Источники"><li>Отзывы на Reddit</li><li>Библиотека рекламы Meta</li><li>Письма акционерам</li></ul>
   </section>
   <section class="v3-chapter" data-chapter>
-    <p class="v3-label"><span>AI_PIPELINE_/_06</span><span></span></p>
+    <p class="v3-label"><span>AI_PIPELINE_/_07</span><span></span></p>
     <div class="m1">
       <h2>Типовые задачи и их метрики</h2>
       <div class="copy"><p>1&nbsp;171 задача дизайн-отдела RAWMID сведена к 33 типовым. У каждой норма часов — медиана по закрытым задачам.</p></div>
@@ -243,7 +256,7 @@ window.METRIKA_ID = 111837200; /* счётчик создан 21.08.2026 */
     </figure>
   </section>
   <section class="v3-chapter" data-chapter>
-    <p class="v3-label"><span>AI_PIPELINE_/_07</span><span></span></p>
+    <p class="v3-label"><span>AI_PIPELINE_/_08</span><span></span></p>
     <div class="m1">
       <h2>Как знание переходит дальше</h2>
       <div class="copy"><p>Правка проходит путь до правила скилла, и следующая задача начинается с него.</p></div>
