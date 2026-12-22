@@ -405,3 +405,15 @@ h1, h2, p, figure, blockquote { margin: 0; }
   .home .owner-line { grid-row: 4; }
   .home .statement p:not(.brand-signature) { grid-row: 5; }
 }
+
+/* Обо мне: навыки группами и языки */
+.info-skills { margin: 0; }
+.info-skills div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 8px 32px; padding: 16px 0; border-top: 1px solid var(--line); }
+.info-skills div:last-child { border-bottom: 1px solid var(--line); }
+.info-skills dd { margin: 0; color: var(--mute); }
+.info-languages { margin: 0; }
+.info-metrics dt { max-width: 36ch; }
+@media (max-width: 640px) { .info-skills div { grid-template-columns: minmax(0, 1fr); } }
+.experience-entry summary span:nth-child(2) { white-space: nowrap; }
+.info-section[aria-labelledby="bio-title"] { align-items: start; }
+.info-biography a + a { margin-left: 24px; }
