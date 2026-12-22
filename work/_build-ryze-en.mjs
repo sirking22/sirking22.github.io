@@ -157,7 +157,7 @@ const T = [
   ['Честно об опыте', 'My experience, honestly'],
   ['С ИИ работаю четыре года, последние два с лишним — каждый день. Нейросетевых роликов сделал немного. В этом задании пройдены шаги до монтажного стола, генерацию видео и липсинк не делал.', 'I’ve worked with AI for four years, every day for the last two-plus. I haven’t made many AI videos yet. This task goes as far as the edit timeline; I didn’t do video generation or lip-sync.'],
   ['Продакшен с командой', 'Production with a team'],
-  ['RAWMID: команда 10+ человек, гайд по съёмке,', 'RAWMID: a team of 10+, a shooting guide,'],
+  ['RAWMID: команда 7+ человек, гайд по съёмке,', 'RAWMID: a team of 7+, a shooting guide,'],
   ['видео', 'video'],
   ['Постоянно разбираю чужие подачи. Базу блоков выше собрал так же.', 'I break down other people’s ads all the time. The block database above was built the same way.'],
   ['Знания остаются в компании', 'Knowledge stays in the company'],

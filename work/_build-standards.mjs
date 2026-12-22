@@ -22,7 +22,7 @@ const style = `<style>
 const L = {
   ru: {
     file: 'work/notion-system.html', label: 'СТАНДАРТЫ', prev: 'Предыдущий кадр', next: 'Следующий кадр',
-    lead: 'Система в Notion, по которой команда RAWMID из 10+ человек ведёт контент от сигнала в метриках до выпуска. Решение, которое сработало, становится нормой для следующей задачи.',
+    lead: 'Система в Notion, по которой команда RAWMID из 7+ человек ведёт контент от сигнала в метриках до выпуска. Решение, которое сработало, становится нормой для следующей задачи.',
     // 13.11, слово владельца: «33 задачи это только для дизайнера… или можно сказать, что это только для дизайн отдела»
     scope: 'Цифры дизайн-отдела. Фотограф, продакшн и веб-дизайнеры в них не входят.',
     nums: [['0,7 правки', 'на типовую задачу вместо 2,4 после норм и чек-листов'], ['1 171 → 33', 'задачи сведены к типовым, у каждой своя норма часов'], ['1 098 / 1 001 ч', 'план и факт по 82 задачам']],
@@ -38,7 +38,7 @@ const L = {
   },
   en: {
     file: 'en/work/notion-system.html', label: 'STANDARDS', prev: 'Previous frame', next: 'Next frame',
-    lead: 'A Notion system the RAWMID team of 10+ uses to run content from a signal in the metrics to release. A decision that worked becomes the norm for the next task.',
+    lead: 'A Notion system the RAWMID team of 7+ uses to run content from a signal in the metrics to release. A decision that worked becomes the norm for the next task.',
     scope: 'Design department figures. Photo, production and web designers are not included.',
     nums: [['0.7 revisions', 'per typical task after norms and checklists, down from 2.4'], ['1,171 → 33', 'tasks reduced to typical ones, each with its own hour norm'], ['1,098 / 1,001 h', 'planned vs actual across 82 tasks']],
     steps: [

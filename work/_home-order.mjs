@@ -6,8 +6,8 @@ import fs from 'fs';
 const root = new URL('../', import.meta.url);
 const rows = [['rawmid-style', 'dyson-v15', 'ai-pipeline', 'notion-system'], ['airbnb', 'arcteryx', 'rawmid-video', 'scandic']];
 const what = {
-  ru: '15+ лет в дизайне, 3,5 года во главе команды 10+. Идеи из данных об аудитории и рынке, производство на своей системе с нейросетями, эффект в метриках.',
-  en: '15+ years in design, 3.5 years leading a team of 10+. Ideas from audience and market data, production on my own AI-powered system, impact measured in metrics.',
+  ru: '15+ лет в дизайне, 3,5 года во главе команды 7+. Идеи из данных об аудитории и рынке, производство на своей системе с нейросетями, эффект в метриках.',
+  en: '15+ years in design, 3.5 years leading a team of 7+. Ideas from audience and market data, production on my own AI-powered system, impact measured in metrics.',
 };
 for (const [file, l] of [['index.html', 'ru'], ['en/index.html', 'en']]) {
   const f = new URL(file, root);
