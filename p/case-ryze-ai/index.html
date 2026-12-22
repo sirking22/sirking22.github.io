@@ -3,7 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Кейс Ryze AI · Не реклама, а контент</title>
+  <title>Разбор кейса коммуникации · Ryze AI</title>
+  <meta name="description" content="Ошибки вовлечения в роликах Ryze, мой ремейк «Слежки» и база знаний, где коммуникация строится от спроса.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://okhotin.site/p/case-ryze-ai/">
+  <meta property="og:title" content="Разбор кейса коммуникации · Ryze AI">
+  <meta property="og:description" content="Ошибки вовлечения в роликах Ryze, мой ремейк «Слежки» и база знаний, где коммуникация строится от спроса.">
+  <meta property="og:image" content="https://okhotin.site/p/case-ryze-ai/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="../ryze-case-k8v3/assets/v10.css">
   <script src="../ryze-case-k8v3/assets/deck-v10.js" defer></script>
@@ -424,6 +433,25 @@ addEventListener('DOMContentLoaded',()=>{
   addEventListener('keydown',e=>{if(box.hidden)return;e.stopPropagation();if(e.key==='Escape')box.hidden=true;else if(e.key==='ArrowLeft')go(-1);else if(e.key==='ArrowRight')go(1)},true);
 });
 </script>
+<style>/* 04: три вида на одном слайде */
+#rule95 .mx-wrap{position:relative}
+#rule95 .mx-stack{display:grid}
+#rule95 .mx-panel{grid-area:1/1;min-width:0;opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .35s ease,transform .45s cubic-bezier(.2,.7,.2,1),visibility 0s linear .35s;position:relative}
+#rule95 .mx-panel.is-on{opacity:1;visibility:visible;transform:none;transition:opacity .35s ease .05s,transform .45s cubic-bezier(.2,.7,.2,1) .05s,visibility 0s}
+#rule95 .mx-switch{position:absolute;top:0;right:0;z-index:4;display:flex;gap:8px;align-items:center}
+#rule95 .mx-switch button{background:transparent;border:1.5px solid #cfd4dc;border-radius:999px;padding:7px 16px;font:600 13px/1 var(--sans);color:#5b6170;cursor:pointer;transition:color .2s,border-color .2s,background .2s}
+#rule95 .mx-switch button:hover{border-color:var(--accent);color:var(--accent)}
+#rule95 .mx-switch button[aria-pressed=true]{border-color:var(--accent);color:var(--accent);background:rgba(255,106,66,.06)}
+#rule95 .mx-switch .mx-minor{border-color:#e1e4ea;color:#8c92a0;font-weight:500;padding:6px 13px}
+#objections .obj-header{align-items:flex-end}#objections .hc-thumbs img{height:clamp(56px,8vh,84px)!important}#objections .holo-corner{align-self:flex-end;max-width:clamp(300px,30vw,420px)}#objections .holo-corner>span{white-space:nowrap}
+#compare .bd-col{background:none!important;box-shadow:none!important;border-radius:0!important;border-top:1.5px solid currentColor;padding:12px 0 0!important}
+#compare .bd-col:first-child{border-top:3px solid var(--accent)}
+#compare .bd-grid{gap:clamp(18px,2.4vw,36px)!important}
+</style>
+<script>addEventListener('DOMContentLoaded',function(){var s=document.getElementById('rule95');var bs=s.querySelectorAll('.mx-switch button'),ps=s.querySelectorAll('.mx-panel');
+function show(v){bs.forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.view===v))});ps.forEach(function(p){p.classList.toggle('is-on',p.dataset.view===v)})}
+bs.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.view)})});
+var q=(location.search.match(/[?&]v04=(\w+)/)||[])[1];if(q)show(q);});</script>
 <style>#example .rm-bottom{display:grid;grid-template-columns:minmax(0,1fr) 36%;gap:clamp(20px,3vw,48px);align-items:start}</style>
 <style>#example .rm-orig{margin-top:clamp(18px,2.6vh,28px);font-size:clamp(13px,1.7vh,15px);color:#6b7280}</style>
 <style>#example .rm-orig b{display:block;color:#d9480f;font-size:clamp(14px,1.9vh,17px);margin-bottom:8px}</style>
@@ -521,13 +549,10 @@ s.querySelectorAll('[data-kb]:not(button)').forEach(el=>el.hidden=el.dataset.kb!
     <a class="brand" href="#thesis"><span class="brand-dot" aria-hidden="true"></span>Арсений <span>· Creative Director</span></a>
     <nav class="nav" aria-label="Слайды">
       <a href="#thesis" class="active">01</a>
-      <a href="#example">02</a>
-      <a href="#method">03</a>
-      <a href="#rule95">04</a>
-      <a href="#compare">05</a>
-      <a href="#objections">06</a>
-      <a href="#scale">07</a>
-      <a href="#week">08</a>
+      <a href="#rule95">02</a>
+      <a href="#example">03</a>
+      <a href="#scale">04</a>
+      <a href="#week">05</a>
     </nav>
   </header>
 
@@ -536,10 +561,9 @@ s.querySelectorAll('[data-kb]:not(button)').forEach(el=>el.hidden=el.dataset.kb!
     <section class="slide" id="thesis" aria-labelledby="t1">
       <div class="wrap hero-grid">
         <div>
-          <p class="kicker"><span class="pill-num">01</span>Creative Director · вертикальная видеореклама · кейс Ryze AI</p>
-          <h1 id="t1">Не реклама, а <span class="hand">контент</span>.</h1>
-          <p class="subline">Нарочитая реклама и слабое исполнение сильно урезают эффективность роликов Ryze. Я собираю ролик как насыщенную историю: хук в начале, дальше пики внимания за счёт кадра, остроумия, голоса и интриги. Сообщение и возражение покупателя живут внутри сюжета, а качество я довожу своим исполнением.</p>
-          <p class="subline sub2">95%<button class="fn-mark" type="button" popovertarget="pop-95" aria-label="Источник: правило 95–5, Джон Доус">1</button> покупателей сейчас не в рынке: увидев рекламу в первом кадре, они листают дальше.</p>
+          <p class="kicker"><span class="pill-num">01</span>Creative Director · вертикальная видеореклама</p>
+          <h1 id="t1"><span class="hand">Разбор</span> кейса<br>коммуникации<button class="fn-mark" type="button" popovertarget="pop-case" aria-label="На каком примере">1</button></h1>
+          <p class="lead-main">Нейросети не заменяют вкус и понимание аудитории в рекламе</p>
 
           <div class="facts-bar">
             <span class="fact-pill">
@@ -555,6 +579,7 @@ s.querySelectorAll('[data-kb]:not(button)').forEach(el=>el.hidden=el.dataset.kb!
               <b>1 пример</b> на реальном отказе
             </span>
           </div>
+          <button class="how-btn" type="button" popovertarget="pop-method">Как я решаю задачи</button>
         </div>
 
         <div class="hero-art">
@@ -563,77 +588,37 @@ s.querySelectorAll('[data-kb]:not(button)').forEach(el=>el.hidden=el.dataset.kb!
       </div>
     </section>
 
-    <section class="slide" id="example" aria-labelledby="t5">
-      <div class="wrap">
-        <p class="kicker"><span class="pill-num">02</span><span data-case="spy">Мой пример · ремейк «Слежки» Ryze</span><span data-case="vendor" hidden>Мой пример · свой концепт «Продавец»</span></p>
-        <div class="rm-tools"><a class="rm-test" href="https://okhotin.site/p/ryze-7q4m.html" target="_blank" rel="noopener">↗ Тестовое 19.11</a><div class="rm-switch" role="group" aria-label="Пример"><button type="button" data-case="spy" aria-pressed="true">Слежка</button><button type="button" data-case="vendor" aria-pressed="false">Продавец</button></div></div>
-        <div class="rm-head"><h2 id="t5"><span data-case="spy">Та же история, кадр <span class="hand">другой</span></span><span data-case="vendor" hidden>Чужая история, кадр <span class="hand">свой</span></span></h2></div>
-        <div class="rm-grid" data-case="vendor" hidden>
-          <div class="rm-vcol"><div class="rm-poster"><img src="../ryze-case-k8v3/assets/media/sv11-01.jpg" alt="Уличный продавец: хук"><span>Аниматик в работе</span></div><p class="rm-note">6 ключевых кадров из 9 планов, 32 с по сценарию.</p></div>
-          <div class="rm-side">
-            <div class="rm-strip"><img src="../ryze-case-k8v3/assets/media/sv11-01.jpg" alt="Продавец, 0–3 с, хук: селфи Майи у ларька, Роза в окне"><img src="../ryze-case-k8v3/assets/media/sv11-02.jpg" alt="Продавец, 3–4 с, боль: Роза в окне разводит руками"><img src="../ryze-case-k8v3/assets/media/sv11-03.jpg" alt="Продавец, 7–8 с, «How does it work?»: Майя показывает Розе ленту в телефоне"><img src="../ryze-case-k8v3/assets/media/sv11-04.jpg" alt="Продавец, 14–22 с, механика: Роза заворачивает тюльпаны, в телефоне заказы"><img src="../ryze-case-k8v3/assets/media/sv11-05.jpg" alt="Продавец, 22–26 с, «День 14»: очередь у ларька"><img src="../ryze-case-k8v3/assets/media/sv11-06.jpg" alt="Продавец, 26–32 с, финал: Майя с букетом, Роза машет из окна"></div>
-            <div class="rm-bottom"><div class="bd-list good"><b>Взял у Holo</b><ul><li>Селфи-интервью на улице: ведущая спереди, герой в глубине</li><li>Вопрос в первой секунде: «Who does the marketing here?»</li><li>Результат через «День 14»: очередь у ларька</li></ul></div><div class="rm-orig"><b>Референс Holo</b><div class="rm-orig-strip"><img src="../ryze-case-k8v3/assets/media/hl-01.jpg" alt="Референс Holo, кадр 1"><img src="../ryze-case-k8v3/assets/media/hl-02.jpg" alt="Референс Holo, кадр 2"><img src="../ryze-case-k8v3/assets/media/hl-03.jpg" alt="Референс Holo, кадр 3"><img src="../ryze-case-k8v3/assets/media/hl-04.jpg" alt="Референс Holo, кадр 4"><img src="../ryze-case-k8v3/assets/media/hl-05.jpg" alt="Референс Holo, кадр 5"><img src="../ryze-case-k8v3/assets/media/hl-06.jpg" alt="Референс Holo, кадр 6"></div><span>Фудтрак, тот же формат селфи-интервью</span></div></div>
-          </div>
-        </div>
-        <div class="rm-grid" data-case="spy">
-          <div class="rm-vcol"><a class="thumb-btn rm-video" href="../ryze-case-k8v3/assets/media/hvac-remake-v9.mp4" data-video="Мой ремейк «Слежки» · аниматик" data-start="0" data-meta="Аниматик, 36 с, без звука" data-poster="../ryze-case-k8v3/assets/media/hvac-remake-v9-poster.jpg"><video src="../ryze-case-k8v3/assets/media/hvac-remake-v9.mp4" poster="../ryze-case-k8v3/assets/media/hvac-remake-v9-poster.jpg" muted loop autoplay playsinline preload="metadata"></video><span class="rm-btn">▶</span></a><p class="rm-note">Аниматик, 36 с, без звука.</p></div>
-          <div class="rm-side">
-            <div class="rm-strip"><img src="../ryze-case-k8v3/assets/media/rm8-01-n01.jpg" alt="Уолт следит из кабины с биноклем, на коленях карта"><img src="../ryze-case-k8v3/assets/media/rm9-02-n07.jpg" alt="Бинокль на карту, кофе разливается"><img src="../ryze-case-k8v3/assets/media/rm8-03-n02.jpg" alt="Вид сверху: фургон Эли у дома"><img src="../ryze-case-k8v3/assets/media/rm10-04-n10.jpg" alt="Дома в халате у окна смотрит на фургон соседа"><img src="../ryze-case-k8v3/assets/media/rm8-05-n08.jpg" alt="Шаг в лужу по дороге к фургону"><div class="rm-last"><img src="../ryze-case-k8v3/assets/media/rm7-06-final.jpg" alt="Финал: Уолт у пикапа, логотип Ryze"></div></div>
-            <div class="rm-bottom"><div class="bd-list good"><b>Исправил</b><ul><li>Свой цвет у героев: Уолт тёплый, Илай холодный</li><li>Планы от общих до крупных</li><li>Камера с рук</li><li>Свет как в кино: один источник, глубокие тени</li><li>Общий тон в кадрах одной сцены</li></ul></div><div class="rm-orig"><b>Было у Ryze</b><div class="rm-orig-strip"><img src="../ryze-case-k8v3/assets/media/hv-01.jpg" alt="Исходный ролик Ryze, кадр: Фургон у дома"><img src="../ryze-case-k8v3/assets/media/hv-02.jpg" alt="Исходный ролик Ryze, кадр: Уолт в машине"><img src="../ryze-case-k8v3/assets/media/hv-03.jpg" alt="Исходный ролик Ryze, кадр: Кофе"><img src="../ryze-case-k8v3/assets/media/hv-05.jpg" alt="Исходный ролик Ryze, кадр: Эли у двери"><img src="../ryze-case-k8v3/assets/media/hv-07.jpg" alt="Исходный ролик Ryze, кадр: Разговор"><img src="../ryze-case-k8v3/assets/media/hv-09.jpg" alt="Исходный ролик Ryze, кадр: Финал"></div><span>Тот же сюжет, кадры исходного ролика</span></div></div>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- 02 · RULE 95-5 (DARK CONTRAST) -->
-    <section class="slide" id="method" aria-labelledby="tm">
-      <div class="wrap week-grid">
-        <div>
-          <p class="kicker"><span class="pill-num">03</span>Метод</p>
-          <h2 id="tm">Как я решаю задачу коммуникации</h2>
-          <p class="subline">Сначала спрос, потом ролик. Каждая находка становится гипотезой с критерием, а удачное решение уходит в базу форматов.</p>
-          <div class="week-kpis">
-            <div class="kpi-box"><strong>1</strong><span>Спрос</span><small>Задачи продукта свожу с эпизодами спроса<button class="fn-mark" type="button" popovertarget="pop-bcg" aria-label="Эпизоды спроса, BCG">3</button> и точками входа в категорию<button class="fn-mark" type="button" popovertarget="pop-cep" aria-label="Category Entry Points">2</button></small></div>
-            <div class="kpi-box"><strong>2</strong><span>Разбор</span><small>Ролики бренда и конкурентов по кадрам: где зритель уходит, что держит</small></div>
-            <div class="kpi-box"><strong>3</strong><span>Ставка</span><small>На каждую находку — гипотеза с критерием проверки</small></div>
-            <div class="kpi-box"><strong>4</strong><span>Масштаб</span><small>Формат в базе, раскадровка на ИИ, чек-лист до выпуска. Тиражирует команда с агентами</small></div>
-          </div>
-        </div>
-        <div class="week-art">
-          <img src="../ryze-case-k8v3/assets/week-me2.webp" alt="Рабочая сессия: план на доске, команда рядом">
-        </div>
-      </div>
-    </section>
     <section class="slide" id="rule95" aria-labelledby="t2">
-      <div class="wrap">
-        <p class="kicker"><span class="pill-num">04</span>Ролики Ryze · 7–14 дек</p>
+      <div class="wrap mx-wrap">
+        <div class="mx-switch" role="group" aria-label="Вид слайда">
+          <button type="button" data-view="errors" aria-pressed="true">Ошибки</button>
+          <button type="button" data-view="compare" aria-pressed="false">Сравнение</button>
+          <button type="button" class="mx-minor" data-view="objections" aria-pressed="false">Отказы</button>
+        </div>
+        <div class="mx-stack">
+          <div class="mx-panel is-on" data-view="errors">
+        <p class="kicker"><span class="pill-num">02</span>Ролики Ryze · 7–14 дек</p>
         <h2 id="t2">Ошибки вовлечения</h2>
+        <ul class="err-sum"><li>Реклама выдаёт себя в первые секунды</li><li>История обрывается, когда вступает диктор</li><li>Исполнение слабее сюжета</li></ul>
         <div class="cards-95 err-grid">
-<article class="card-95 hot"><span class="big-num">1</span><div class="c95-txt"><h3>Заход в лоб</h3><p>Деньги и ноль заказов в первой секунде. Так начинается баннер, и его пролистывают.</p></div><div class="err-thumbs"><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1513536500718612.mp4#t=0.3" data-video="Ryze · спа" data-start="0.3" data-meta="https://www.facebook.com/ads/library/?id=1513536500718612" data-poster="../ryze-case-k8v3/assets/media/spa-0030.webp"><img src="../ryze-case-k8v3/assets/media/spa-0030.webp" alt="$486 и 0 записей"><div class="thumb-cap"><span>0:00</span>$486 и 0 записей</div></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1178932767928537.mp4#t=1" data-video="Ryze · пекарня" data-start="1" data-meta="https://www.facebook.com/ads/library/?id=1178932767928537" data-poster="../ryze-case-k8v3/assets/media/e-bakery.jpg"><img src="../ryze-case-k8v3/assets/media/e-bakery.jpg" alt="$280 и 0 заказов"><div class="thumb-cap"><span>0:01</span>$280 и 0 заказов</div></a></div></article>
-<article class="card-95"><span class="big-num">2</span><div class="c95-txt"><h3>Заметная генерация</h3><p>Лица и мимика выдают нейросеть, и история перестаёт быть правдоподобной.</p></div><div class="err-thumbs"><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1594756129072391.mp4#t=16" data-video="Ryze · новости" data-start="16" data-meta="Ryze · «Платные показы, пустые стулья» · ведущая крупно, 18 с" data-poster="../ryze-case-k8v3/assets/media/e-news.jpg"><img src="../ryze-case-k8v3/assets/media/e-news.jpg" alt="Ведущая «новостей»"><div class="thumb-cap"><span>0:18</span>Ведущая «новостей»</div></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1132234926291154.mp4#t=3" data-video="Ryze · ортодонт" data-start="3" data-meta="Ryze · «Пустые записи у ортодонта» · лицо крупно, 5 с" data-poster="../ryze-case-k8v3/assets/media/e-ortho.jpg"><img src="../ryze-case-k8v3/assets/media/e-ortho.jpg" alt="Ортодонт в камеру"><div class="thumb-cap"><span>0:05</span>Ортодонт в камеру</div></a></div></article>
-<article class="card-95"><span class="big-num">3</span><div class="c95-txt"><h3>Отзыв закадровым голосом</h3><p>Герой замолкает, вступает диктор. Повествование обрывается, остаётся реклама.</p></div><div class="err-thumbs"><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1178722801314341.mp4#t=8.4" data-video="Ryze · Mike" data-start="8.4" data-meta="https://www.facebook.com/ads/library/?id=1178722801314341" data-poster="../ryze-case-k8v3/assets/media/mike-0840.webp"><img src="../ryze-case-k8v3/assets/media/mike-0840.webp" alt="Вступает диктор"><div class="thumb-cap"><span>0:08</span>Вступает диктор</div></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1177688578131711.mp4#t=6" data-video="Ryze · клининг" data-start="6" data-meta="https://www.facebook.com/ads/library/?id=1177688578131711" data-poster="../ryze-case-k8v3/assets/media/e-cleaning.jpg"><img src="../ryze-case-k8v3/assets/media/e-cleaning.jpg" alt="«Интервью» на улице"><div class="thumb-cap"><span>0:06</span>Тоже</div></a></div></article>
-<article class="card-95"><span class="big-num">4</span><div class="c95-txt"><h3>Сбой доходит до эфира</h3><p>Зависший финал, цвет хамелеона в конце скачет. Такое ловится нейронками до выпуска.</p></div><div class="err-thumbs"><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1901408584607710.mp4#t=27" data-video="Ryze · тортильи" data-start="27" data-meta="Ryze · «Тортильи на углу» · герой застыл в прыжке, 28–32 с" data-poster="../ryze-case-k8v3/assets/media/e-tortillas.jpg"><img src="../ryze-case-k8v3/assets/media/e-tortillas.jpg" alt="Кадр завис в конце"><div class="thumb-cap"><span>0:30</span>Кадр завис в конце</div></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/2186458535287428.mp4#t=24.5" data-video="Ryze · хамелеон" data-start="24.5" data-meta="https://www.facebook.com/ads/library/?id=2186458535287428" data-poster="../ryze-case-k8v3/assets/media/e-chameleon.jpg"><img src="../ryze-case-k8v3/assets/media/e-chameleon.jpg" alt="Цвет скачет"><div class="thumb-cap"><span>0:24</span>Цвет скачет</div></a></div></article>
+<article class="card-95 hot"><div class="c95-txt"><h3><span class="err-n n1">1</span>Заход в лоб</h3><p>Начинается как баннер.</p></div><div class="err-thumbs"><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1513536500718612.mp4#t=0.3" data-video="Ryze · спа" data-start="0.3" data-meta="https://www.facebook.com/ads/library/?id=1513536500718612" data-poster="../ryze-case-k8v3/assets/media/spa-0030.webp"><img src="../ryze-case-k8v3/assets/media/spa-0030.webp" alt="$486 и 0 записей"><div class="thumb-cap"><span>0:00</span>$486 и 0 записей</div></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1178932767928537.mp4#t=1" data-video="Ryze · пекарня" data-start="1" data-meta="https://www.facebook.com/ads/library/?id=1178932767928537" data-poster="../ryze-case-k8v3/assets/media/e-bakery.jpg"><img src="../ryze-case-k8v3/assets/media/e-bakery.jpg" alt="$250 и 0 заказов"><div class="thumb-cap"><span>0:01</span>$250 и 0 заказов</div></a></div></article>
+<article class="card-95"><div class="c95-txt"><h3><span class="err-n n2">2</span>Заметная генерация</h3><p>Лица и мимика выдают нейросеть.</p></div><div class="err-thumbs"><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1594756129072391.mp4#t=16" data-video="Ryze · новости" data-start="16" data-meta="Ryze · «Платные показы, пустые стулья» · ведущая крупно, 18 с" data-poster="../ryze-case-k8v3/assets/media/e-news.jpg"><img src="../ryze-case-k8v3/assets/media/e-news.jpg" alt="Ведущая «новостей»"><div class="thumb-cap"><span>0:18</span>Ведущая «новостей»</div></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1132234926291154.mp4#t=3" data-video="Ryze · ортодонт" data-start="3" data-meta="Ryze · «Пустые записи у ортодонта» · лицо крупно, 5 с" data-poster="../ryze-case-k8v3/assets/media/e-ortho.jpg"><img src="../ryze-case-k8v3/assets/media/e-ortho.jpg" alt="Ортодонт в камеру"><div class="thumb-cap"><span>0:05</span>Ортодонт в камеру</div></a></div></article>
+<article class="card-95"><div class="c95-txt"><h3><span class="err-n n3">3</span>Голос за кадром</h3><p>Герой замолкает, остаётся реклама.</p></div><div class="err-thumbs"><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1178722801314341.mp4#t=8.4" data-video="Ryze · Mike" data-start="8.4" data-meta="https://www.facebook.com/ads/library/?id=1178722801314341" data-poster="../ryze-case-k8v3/assets/media/mike-0840.webp"><img src="../ryze-case-k8v3/assets/media/mike-0840.webp" alt="Вступает диктор"><div class="thumb-cap"><span>0:08</span>Вступает диктор</div></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1177688578131711.mp4#t=6" data-video="Ryze · клининг" data-start="6" data-meta="https://www.facebook.com/ads/library/?id=1177688578131711" data-poster="../ryze-case-k8v3/assets/media/e-cleaning.jpg"><img src="../ryze-case-k8v3/assets/media/e-cleaning.jpg" alt="«Интервью» на улице"><div class="thumb-cap"><span>0:06</span>Тоже</div></a></div></article>
+<article class="card-95"><div class="c95-txt"><h3><span class="err-n n4">4</span>Сбой в эфире</h3><p>Нейронки ловят такое до выпуска.</p></div><div class="err-thumbs"><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1901408584607710.mp4#t=27" data-video="Ryze · тортильи" data-start="27" data-meta="Ryze · «Тортильи на углу» · герой застыл в прыжке, 28–32 с" data-poster="../ryze-case-k8v3/assets/media/e-tortillas.jpg"><img src="../ryze-case-k8v3/assets/media/e-tortillas.jpg" alt="Кадр завис в конце"><div class="thumb-cap"><span>0:30</span>Кадр завис в конце</div></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/2186458535287428.mp4#t=24.5" data-video="Ryze · хамелеон" data-start="24.5" data-meta="https://www.facebook.com/ads/library/?id=2186458535287428" data-poster="../ryze-case-k8v3/assets/media/e-chameleon.jpg"><img src="../ryze-case-k8v3/assets/media/e-chameleon.jpg" alt="Цвет скачет"><div class="thumb-cap"><span>0:24</span>Цвет скачет</div></a></div></article>
 </div>
       </div>
-    </section>
-
-    <!-- 03 · RYZE VS HOLO (CLEAN INTERACTIVE TABS) -->
-    <section class="slide" id="compare" aria-labelledby="t3">
-      <div class="wrap">
-        <p class="kicker"><span class="pill-num">05</span>Разбор · лучший сюжет Ryze и Holo</p>
+          <div class="mx-panel" data-view="compare" id="compare">
+        <p class="kicker"><span class="pill-num">02</span>Разбор · лучший сюжет Ryze и Holo</p>
         <h2 id="t3">Сюжет у Ryze есть.<br>Не хватает <span class="hand">кадра</span>.</h2>
         <div class="bd-grid"><article class="bd-col "><div class="ad-meta"><a class="meta-a" href="https://www.facebook.com/ads/library/?id=2439635256572408" target="_blank" rel="noopener">ID 2439635256572408 ↗</a></div>
 <h3>«Слежка»: сюжет держит, кадр стоит</h3><div class="bd-strip"><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/2439635256572408.mp4#t=2.2" data-video="Ryze · лучший сюжет недели" data-start="2.2" data-meta="https://www.facebook.com/ads/library/?id=2439635256572408" data-poster="../ryze-case-k8v3/assets/media/hv-01.jpg"><img src="../ryze-case-k8v3/assets/media/hv-01.jpg" alt="30 лет в HVAC"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/2439635256572408.mp4#t=5.7" data-video="Ryze · лучший сюжет недели" data-start="5.7" data-meta="https://www.facebook.com/ads/library/?id=2439635256572408" data-poster="../ryze-case-k8v3/assets/media/hv-02.jpg"><img src="../ryze-case-k8v3/assets/media/hv-02.jpg" alt="Бинокль"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/2439635256572408.mp4#t=8.3" data-video="Ryze · лучший сюжет недели" data-start="8.3" data-meta="https://www.facebook.com/ads/library/?id=2439635256572408" data-poster="../ryze-case-k8v3/assets/media/hv-03.jpg"><img src="../ryze-case-k8v3/assets/media/hv-03.jpg" alt="Его фургоны"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/2439635256572408.mp4#t=14.6" data-video="Ryze · лучший сюжет недели" data-start="14.6" data-meta="https://www.facebook.com/ads/library/?id=2439635256572408" data-poster="../ryze-case-k8v3/assets/media/hv-05.jpg"><img src="../ryze-case-k8v3/assets/media/hv-05.jpg" alt="Конкурент"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/2439635256572408.mp4#t=19.5" data-video="Ryze · лучший сюжет недели" data-start="19.5" data-meta="https://www.facebook.com/ads/library/?id=2439635256572408" data-poster="../ryze-case-k8v3/assets/media/hv-07.jpg"><img src="../ryze-case-k8v3/assets/media/hv-07.jpg" alt="Вторник"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/2439635256572408.mp4#t=23.5" data-video="Ryze · лучший сюжет недели" data-start="23.5" data-meta="https://www.facebook.com/ads/library/?id=2439635256572408" data-poster="../ryze-case-k8v3/assets/media/hv-09.jpg"><img src="../ryze-case-k8v3/assets/media/hv-09.jpg" alt="Тот же план"></a></div><div class="bd-lists"><div class="bd-list good"><b>Работает</b><ul><li>Хук и юмор</li><li>Интрига повествования</li></ul></div><div class="bd-list bad"><b>Мешает</b><ul><li>Один план за рулём — 4 раза из 15</li><li>Камера стоит, монтаж почти статичный</li><li>Цвет и тон скачут между кадрами</li></ul></div></div></article><article class="bd-col holo"><div class="ad-meta"><a class="meta-a" href="https://www.facebook.com/ads/library/?id=1166150286383671" target="_blank" rel="noopener">ID 1166150286383671 ↗</a></div>
 <h3>Кинореклама</h3><div class="bd-strip"><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1166150286383671.mp4#t=1.6" data-video="Holo · исполнение" data-start="1.6" data-meta="https://www.facebook.com/ads/library/?id=1166150286383671" data-poster="../ryze-case-k8v3/assets/media/sk-01.jpg"><img src="../ryze-case-k8v3/assets/media/sk-01.jpg" alt="Каток"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1166150286383671.mp4#t=5.6" data-video="Holo · исполнение" data-start="5.6" data-meta="https://www.facebook.com/ads/library/?id=1166150286383671" data-poster="../ryze-case-k8v3/assets/media/sk-02.jpg"><img src="../ryze-case-k8v3/assets/media/sk-02.jpg" alt="Коньки"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1166150286383671.mp4#t=9.8" data-video="Holo · исполнение" data-start="9.8" data-meta="https://www.facebook.com/ads/library/?id=1166150286383671" data-poster="../ryze-case-k8v3/assets/media/sk-03.jpg"><img src="../ryze-case-k8v3/assets/media/sk-03.jpg" alt="Через плечо"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1166150286383671.mp4#t=15.2" data-video="Holo · исполнение" data-start="15.2" data-meta="https://www.facebook.com/ads/library/?id=1166150286383671" data-poster="../ryze-case-k8v3/assets/media/sk-04.jpg"><img src="../ryze-case-k8v3/assets/media/sk-04.jpg" alt="Лицо"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1166150286383671.mp4#t=20.1" data-video="Holo · исполнение" data-start="20.1" data-meta="https://www.facebook.com/ads/library/?id=1166150286383671" data-poster="../ryze-case-k8v3/assets/media/sk-05.jpg"><img src="../ryze-case-k8v3/assets/media/sk-05.jpg" alt="Общий"></a><a class="thumb-btn" href="../ryze-case-k8v3/assets/media/1166150286383671.mp4#t=37.9" data-video="Holo · исполнение" data-start="37.9" data-meta="https://www.facebook.com/ads/library/?id=1166150286383671" data-poster="../ryze-case-k8v3/assets/media/sk-09.jpg"><img src="../ryze-case-k8v3/assets/media/sk-09.jpg" alt="«Сколько стоит?»"><span class="hv-note">Свежее возражение звучит в живом диалоге</span></a></div><div class="bd-lists"><div class="bd-list good"><b>Работает</b><ul><li>Постоянная динамика в кадре</li><li>Многослойность диалогов и сцен</li><li>Взаимодействие с окружением оживляет сцену</li></ul></div><div class="bd-list bad"><b>Мешает</b><ul><li>Экран ноутбука в кадре заметно вставлен</li></ul></div></div></article></div>
       </div>
-    </section>
-
-    <!-- 04 · 6 US OBJECTIONS (CLEAN GRID + HOVER QUOTES) -->
-    <section class="slide" id="objections" aria-labelledby="t4">
-      <div class="wrap">
+          <div class="mx-panel" data-view="objections" id="objections">
         <div class="obj-header">
           <div>
-            <p class="kicker"><span class="pill-num">06</span>Голос рынка США · 78 цитат Reddit и Shopify <span class="q-tip" tabindex="0" data-tip="Нажмите на карточку — откроется цитата">?</span></p>
+            <p class="kicker"><span class="pill-num">02</span>Голос рынка США · 78 цитат Reddit и Shopify <span class="q-tip" tabindex="0" data-tip="Нажмите на карточку — откроется цитата">?</span></p>
             <h2 id="t4">6 реальных отказов.<br><span class="nw">Каждый — готовый сюжет.</span></h2>
             
           </div>
@@ -670,7 +655,7 @@ s.querySelectorAll('[data-kb]:not(button)').forEach(el=>el.hidden=el.dataset.kb!
           <article class="obj-card featured" tabindex="0" role="button" aria-expanded="false">
             <div class="obj-top">
               <span class="obj-icon"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="#ff6a42" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="14" height="12" rx="2"/><line x1="6" y1="7" x2="14" y2="13"/><line x1="14" y1="7" x2="6" y2="13"/></svg></span>
-              <span class="obj-tag">→ Пример 05</span>
+              <span class="obj-tag">→ Пример 03</span>
             </div>
             <h3>Ненависть к дешёвому AI-слопу</h3>
             <span class="obj-peek"><span>r/FacebookAds · дословная цитата</span><span>→</span></span>
@@ -720,6 +705,30 @@ s.querySelectorAll('[data-kb]:not(button)').forEach(el=>el.hidden=el.dataset.kb!
           </article>
         </div>
       </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" id="example" aria-labelledby="t5">
+      <div class="wrap">
+        <p class="kicker"><span class="pill-num">03</span><span data-case="spy">Ремейк «Слежки» Ryze · та же история, кадр другой</span><span data-case="vendor" hidden>Свой концепт «Продавец» · чужая история, кадр свой</span></p>
+        <div class="rm-tools"><a class="rm-test" href="https://okhotin.site/p/ryze-7q4m.html" target="_blank" rel="noopener">↗ Тестовое 19.11</a><div class="rm-switch" role="group" aria-label="Пример"><button type="button" data-case="spy" aria-pressed="true">Кейс 1</button><button type="button" data-case="vendor" aria-pressed="false">Кейс 2</button></div></div>
+        <div class="rm-head"><h2 id="t5">Что сделал <span class="hand">я</span></h2></div>
+        <div class="rm-grid" data-case="vendor" hidden>
+          <div class="rm-vcol"><div class="rm-poster"><img src="../ryze-case-k8v3/assets/media/sv11-01.jpg" alt="Уличный продавец: хук"><span>Аниматик в работе</span></div><p class="rm-note">6 ключевых кадров из 9 планов, 32 с по сценарию.</p></div>
+          <div class="rm-side">
+            <div class="rm-strip"><img src="../ryze-case-k8v3/assets/media/sv11-01.jpg" alt="Продавец, 0–3 с, хук: селфи Майи у ларька, Роза в окне"><img src="../ryze-case-k8v3/assets/media/sv11-02.jpg" alt="Продавец, 3–4 с, боль: Роза в окне разводит руками"><img src="../ryze-case-k8v3/assets/media/sv11-03.jpg" alt="Продавец, 7–8 с, «How does it work?»: Майя показывает Розе ленту в телефоне"><img src="../ryze-case-k8v3/assets/media/sv11-04.jpg" alt="Продавец, 14–22 с, механика: Роза заворачивает тюльпаны, в телефоне заказы"><img src="../ryze-case-k8v3/assets/media/sv11-05.jpg" alt="Продавец, 22–26 с, «День 14»: очередь у ларька"><img src="../ryze-case-k8v3/assets/media/sv11-06.jpg" alt="Продавец, 26–32 с, финал: Майя с букетом, Роза машет из окна"></div>
+            <div class="rm-bottom"><div class="bd-list good"><b>Взял у Holo</b><ul><li>Селфи-интервью на улице: ведущая спереди, герой в глубине</li><li>Вопрос в первой секунде: «Who does the marketing here?»</li><li>Результат через «День 14»: очередь у ларька</li></ul></div><div class="rm-orig"><b>Референс Holo</b><div class="rm-orig-strip"><img src="../ryze-case-k8v3/assets/media/hl-01.jpg" alt="Референс Holo, кадр 1"><img src="../ryze-case-k8v3/assets/media/hl-02.jpg" alt="Референс Holo, кадр 2"><img src="../ryze-case-k8v3/assets/media/hl-03.jpg" alt="Референс Holo, кадр 3"><img src="../ryze-case-k8v3/assets/media/hl-04.jpg" alt="Референс Holo, кадр 4"><img src="../ryze-case-k8v3/assets/media/hl-05.jpg" alt="Референс Holo, кадр 5"><img src="../ryze-case-k8v3/assets/media/hl-06.jpg" alt="Референс Holo, кадр 6"></div><span>Фудтрак, тот же формат селфи-интервью</span></div></div>
+          </div>
+        </div>
+        <div class="rm-grid" data-case="spy">
+          <div class="rm-vcol"><a class="thumb-btn rm-video" href="../ryze-case-k8v3/assets/media/hvac-remake-v9.mp4" data-video="Мой ремейк «Слежки» · аниматик" data-start="0" data-meta="Аниматик, 36 с, без звука" data-poster="../ryze-case-k8v3/assets/media/hvac-remake-v9-poster.jpg"><video src="../ryze-case-k8v3/assets/media/hvac-remake-v9.mp4" poster="../ryze-case-k8v3/assets/media/hvac-remake-v9-poster.jpg" muted loop autoplay playsinline preload="metadata"></video><span class="rm-btn">▶</span></a><p class="rm-note">Аниматик, 36 с, без звука.</p></div>
+          <div class="rm-side">
+            <div class="rm-strip"><img src="../ryze-case-k8v3/assets/media/rm8-01-n01.jpg" alt="Уолт следит из кабины с биноклем, на коленях карта"><img src="../ryze-case-k8v3/assets/media/rm9-02-n07.jpg" alt="Бинокль на карту, кофе разливается"><img src="../ryze-case-k8v3/assets/media/rm8-03-n02.jpg" alt="Вид сверху: фургон Эли у дома"><img src="../ryze-case-k8v3/assets/media/rm10-04-n10.jpg" alt="Дома в халате у окна смотрит на фургон соседа"><img src="../ryze-case-k8v3/assets/media/rm8-05-n08.jpg" alt="Шаг в лужу по дороге к фургону"><div class="rm-last"><img src="../ryze-case-k8v3/assets/media/rm7-06-final.jpg" alt="Финал: Уолт у пикапа, логотип Ryze"></div></div>
+            <div class="rm-bottom"><div class="bd-list good"><b>Исправил</b><ul><li>Свой цвет у героев: Уолт тёплый, Илай холодный</li><li>Планы от общих до крупных</li><li>Камера с рук</li><li>Свет как в кино: один источник, глубокие тени</li><li>Общий тон в кадрах одной сцены</li></ul></div><div class="rm-orig"><b>Было у Ryze</b><div class="rm-orig-strip"><img src="../ryze-case-k8v3/assets/media/hv-01.jpg" alt="Исходный ролик Ryze, кадр: Фургон у дома"><img src="../ryze-case-k8v3/assets/media/hv-02.jpg" alt="Исходный ролик Ryze, кадр: Уолт в машине"><img src="../ryze-case-k8v3/assets/media/hv-03.jpg" alt="Исходный ролик Ryze, кадр: Кофе"><img src="../ryze-case-k8v3/assets/media/hv-05.jpg" alt="Исходный ролик Ryze, кадр: Эли у двери"><img src="../ryze-case-k8v3/assets/media/hv-07.jpg" alt="Исходный ролик Ryze, кадр: Разговор"><img src="../ryze-case-k8v3/assets/media/hv-09.jpg" alt="Исходный ролик Ryze, кадр: Финал"></div><span>Тот же сюжет, кадры исходного ролика</span></div></div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- 05 · EXAMPLE: BARBER 310 CLICKS (DARK CINEMA) -->
@@ -745,7 +754,7 @@ s.querySelectorAll('[data-kb]:not(button)').forEach(el=>el.hidden=el.dataset.kb!
     </style>
     <section class="slide" id="scale" aria-labelledby="t6">
       <div class="wrap">
-        <p class="kicker"><span class="pill-num">07</span>База знаний · команда + ИИ</p>
+        <p class="kicker"><span class="pill-num">04</span>База знаний · команда + ИИ</p>
         <div class="kb-tools"><a class="kicker db-btn" href="https://okhotin.site/work/notion-system.html" target="_blank" rel="noopener">↗ Стандарты</a><div class="kb-switch" role="group" aria-label="База знаний"><button type="button" data-kb="ep" aria-pressed="true">Джобы</button><button type="button" data-kb="hy" aria-pressed="false">Гипотезы</button><button type="button" data-kb="bl" aria-pressed="false">Блоки</button><button type="button" data-kb="kn" aria-pressed="false">Знания</button></div></div>
         <h2 id="t6"><span class="hand">Коммуникация</span><br>строится от спроса</h2>
         <p class="subline">Развиваю базу знаний команды (скиллы, методы, паттерны) и <a class="ap-link" href="https://okhotin.site/work/ai-pipeline.html" target="_blank" rel="noopener">AI&nbsp;pipeline&nbsp;↗</a>, а опыт остаётся в компании.</p>
@@ -763,10 +772,10 @@ s.querySelectorAll('[data-kb]:not(button)').forEach(el=>el.hidden=el.dataset.kb!
     <section class="slide" id="week" aria-labelledby="t7">
       <div class="wrap week-grid">
         <div>
-          <p class="kicker"><span class="pill-num">08</span>Тестовая неделя у вас</p>
+          <p class="kicker"><span class="pill-num">05</span>Тестовая неделя у вас</p>
           <h2 id="t7">Одна неделя на вашем бренде</h2>
           <p class="subline">Беру на неделю ролик, статику, соцсети или другую коммуникацию и в конце показываю результат по вашим критериям. Все материалы остаются у вас.</p>
-          <p class="subline sub2">Тестовое для Ryze основатель компании оценил высоко. Метрик эффекта пока нет, гипотезы из базы готовы к тесту.</p>
+          <p class="subline sub2">Метрик эффекта пока нет, гипотезы из базы готовы к тесту.</p>
 
           <div class="wk-more" tabindex="0"><p class="kicker wk-trigger">Что успею за неделю ↗</p>
           <div class="week-kpis">
@@ -788,7 +797,7 @@ s.querySelectorAll('[data-kb]:not(button)').forEach(el=>el.hidden=el.dataset.kb!
     <!-- POPOVERS (HIDDEN DETAILS) -->
     <aside class="popover-card db-pop" id="pop-db" popover>
       <strong>Пример базы · гипотезы</strong>
-      <table class="db-table"><thead><tr><th>Источник</th><th>Гипотеза</th><th>Ролик</th><th>Критерий</th><th>Статус</th></tr></thead><tbody><tr><td>Ошибка «Заход в лоб», слайд 02</td><td>Ролик открывается бытовой сценой, цена появляется позже. Досмотр первых 3 секунд вырастет.</td><td>Ремейк «Слежки», слайд 05</td><td>Досмотр 3 с выше, чем у оригинала</td><td>Аниматик готов</td></tr><tr><td>Ошибка «Заметная генерация», слайд 02</td><td>Лица и мимика без примет нейросети. Зритель досмотрит до продукта.</td><td>Те же кадры с проработкой текстур</td><td>Досмотр до 50%</td><td>К тесту</td></tr><tr><td>Отказ «Хватит Google-профиля — зачем платить?», слайд 04</td><td>Ответ на возражение показан сравнением до и после в одном кадре.</td><td>Новый сюжет на этом отказе</td><td>CTR на сайт</td><td>К тесту</td></tr><tr><td>Ошибка «Сбой доходит до эфира», слайд 02</td><td>Каждый ролик перед запуском проходит чек-лист из 10+ ошибок.</td><td>Все ролики недели</td><td>0 роликов с ошибкой из чек-листа</td><td>Чек-лист собран</td></tr></tbody></table>
+      <table class="db-table"><thead><tr><th>Источник</th><th>Гипотеза</th><th>Ролик</th><th>Критерий</th><th>Статус</th></tr></thead><tbody><tr><td>Ошибка «Заход в лоб», слайд 02</td><td>Ролик открывается бытовой сценой, цена появляется позже. Досмотр первых 3 секунд вырастет.</td><td>Ремейк «Слежки», слайд 03</td><td>Досмотр 3 с выше, чем у оригинала</td><td>Аниматик готов</td></tr><tr><td>Ошибка «Заметная генерация», слайд 02</td><td>Лица и мимика без примет нейросети. Зритель досмотрит до продукта.</td><td>Те же кадры с проработкой текстур</td><td>Досмотр до 50%</td><td>К тесту</td></tr><tr><td>Отказ «Хватит Google-профиля — зачем платить?», слайд 02</td><td>Ответ на возражение показан сравнением до и после в одном кадре.</td><td>Новый сюжет на этом отказе</td><td>CTR на сайт</td><td>К тесту</td></tr><tr><td>Ошибка «Сбой доходит до эфира», слайд 02</td><td>Каждый ролик перед запуском проходит чек-лист из 10+ ошибок.</td><td>Все ролики недели</td><td>0 роликов с ошибкой из чек-листа</td><td>Чек-лист собран</td></tr></tbody></table>
     </aside>
 
     <aside class="popover-card" id="pop-cep" popover>
@@ -815,32 +824,122 @@ s.querySelectorAll('[data-kb]:not(button)').forEach(el=>el.hidden=el.dataset.kb!
       <a class="player-direct" target="_blank" rel="noopener">Открыть MP4 ↗</a>
     </div>
   </dialog>
-<!-- v16: заглушка для телефона -->
-<style>
-#mobile-gate{display:none}
-@media (max-width:767px),(max-height:480px) and (pointer:coarse){
-  #mobile-gate{display:grid;place-items:center;position:fixed;inset:0;z-index:9999;padding:32px;
-    background:rgba(24,20,17,.88);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);text-align:center}
-  html.gate-on,html.gate-on body{overflow:hidden}
-}
-#mobile-gate .mg-box{max-width:320px;color:#fbf9f5}
-#mobile-gate .mg-ico{width:56px;height:40px;margin:0 auto 22px;border:2px solid var(--accent,#ff6a42);border-radius:5px;position:relative}
-#mobile-gate .mg-ico::after{content:"";position:absolute;left:50%;bottom:-9px;width:26px;height:2px;margin-left:-13px;background:var(--accent,#ff6a42)}
-#mobile-gate h2{max-width:none;width:auto;text-align:center;margin:0 0 12px;font:600 30px/1.05 var(--display,system-ui);color:#fbf9f5}
-#mobile-gate p{margin:0;font:15px/1.45 var(--sans,system-ui);color:rgba(251,249,245,.72)}
-#mobile-gate button{margin-top:26px;padding:0 0 2px;background:none;border:0;border-bottom:1px solid currentColor;
-  font:13px/1 var(--sans,system-ui);color:rgba(251,249,245,.5);cursor:pointer}
-html.gate-off #mobile-gate{display:none}
+<style id="edits-2212">/* правки владельца 22.12: порядок слайдов, короткий первый экран */
+#thesis h1{line-height:.865!important}
+#thesis h1 .hand{line-height:0!important}
+#thesis h1 .fn-mark{font-size:12px;vertical-align:super;margin-left:8px;letter-spacing:0}
+#thesis .lead-main{margin:clamp(20px,3vh,32px) 0 0;max-width:36ch;font-size:clamp(22px,3.2vh,30px);line-height:1.2;font-weight:650;color:var(--ink,#1b2030)}
+#thesis{position:relative}
+#thesis .kicker{margin-bottom:clamp(14px,2vh,20px)}
+#thesis .how-btn{display:inline-block;margin-top:clamp(22px,3.2vh,30px);padding:10px 18px;border:1.5px solid #d6ccbf;border-radius:999px;background:none;color:var(--ink,#1b2030);font:600 14px/1.2 var(--sans);cursor:pointer}
+#thesis .how-btn:hover{border-color:var(--accent);color:var(--accent)}
+#pop-method{border:0;border-radius:18px;background:#fbfaf5;color:var(--ink,#1b2030);width:min(1120px,94vw);max-width:none;max-height:86vh;overflow:auto;padding:clamp(20px,3vw,36px);box-sizing:border-box}
+#pop-method::backdrop{background:rgba(27,32,48,.45)}
+@media (max-width:767px){}
+#rule95 .err-sum{margin:0 0 clamp(18px,3vh,30px);font-size:clamp(16px,2.2vh,20px);line-height:1.35}
+#rule95 #t2{margin-bottom:clamp(12px,1.8vh,18px)!important}
+#pop-method h2{margin:0 0 22px;font-size:clamp(32px,3.6vw,48px);line-height:1}
+#pop-method .mc-x{position:absolute;top:14px;right:16px;width:40px;height:40px;border:0;background:none;font:400 28px/1 var(--sans);color:#6b7280;cursor:pointer}
+#pop-method .mc-x:hover{color:var(--accent)}
+#pop-method .mc-head,#pop-method .mc-list li{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1.1fr) minmax(0,1.1fr) minmax(0,1.1fr);column-gap:28px}
+#pop-method .mc-head{padding-bottom:10px;border-bottom:1.5px solid #2b303c;font:600 13px/1 var(--sans);color:#6b7280}
+#pop-method .mc-list{list-style:none;margin:0;padding:0}
+#pop-method .mc-list li{padding:18px 0;border-bottom:1px solid #e3d9cc;align-items:start}
+#pop-method .mc-list li:last-child{border-bottom:0;padding-bottom:0}
+#pop-method .mc-step{display:flex;gap:14px}
+#pop-method .mc-step i{flex:0 0 24px;font:500 44px/.7 'Caveat',cursive;color:var(--accent);padding-top:3px}
+#pop-method .mc-step b{display:block;font-size:18px;line-height:1.2}
+#pop-method p{margin:0;font-size:15px;line-height:1.38;color:#3a3d45;max-width:none}
+#pop-method .mc-step p{margin-top:5px;font-size:14px;color:#5b6170}
+#pop-method .mc-m{display:flex;flex-wrap:wrap;gap:6px}
+#pop-method .mc-m span{padding:5px 10px;border-radius:999px;background:#efe9e1;font:600 13px/1.2 var(--sans);color:#4b4640}
+#pop-method .mc-use{font-weight:600;color:var(--ink,#1b2030)}
+@media (max-width:900px){#pop-method .mc-head{display:none}#pop-method .mc-list li{grid-template-columns:minmax(0,1fr);row-gap:10px}#pop-method .mc-list li>:not(.mc-step){margin-left:38px}#pop-method .mc-case::before,#pop-method .mc-use::before{content:attr(data-l);display:block;font:600 12px/1.4 var(--sans);color:#6b7280}}
+#rule95 .err-sum{list-style:none;padding:0}
+#rule95 .err-sum li{position:relative;padding-left:20px;margin:0 0 5px}
+#rule95 .err-sum li::before{content:"";position:absolute;left:2px;top:.55em;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+#rule95 .err-grid .card-95,#rule95 .err-grid .card-95.hot{border-top:0!important;padding-top:0!important;grid-row:span 2!important}
+#rule95 .err-grid .err-n{font:500 1.7em/0 'Caveat',cursive;color:var(--accent);margin-right:.28em}
+#scale .kb-view{padding-top:5px}
+#scale .kb-info{top:2px!important}
+#scale .kb-sec td{padding:30px 0 5px!important;color:#6b7280!important}
+#scale .kb-hy tbody tr.kb-sec:first-child td{padding-top:18px!important}
+#thesis h1#t1{line-height:.76!important}
+#rule95 .err-sum{margin-bottom:clamp(28px,4.6vh,44px)!important}
+#scale .kb-view[data-kb=hy] .kb-hy td{padding-top:5px!important;padding-bottom:5px!important}
+#scale .kb-view[data-kb=hy] .kb-hy .kb-sec td{padding:26px 0 4px!important}
+#scale .kb-view[data-kb=hy] .kb-hy .kb-sec:first-child td{padding-top:14px!important}
+/* сверка интерфейса 22.12 */
+#thesis .fact-pill{opacity:.75!important}
+#rule95 .err-thumbs .thumb-cap{opacity:.8!important}
+#rule95 .err-thumbs .thumb-cap span{color:#c2410c!important;font-size:11px!important}
+#compare .meta-a{font-size:11px!important;opacity:1!important;display:inline-block;padding:7px 0!important}
+#scale .kb-mx.kb-mx td.kb-c:not(.kb-open) b,#scale .kb-mx small,#scale .kb-mx thead th:first-child,#scale .kb-mx tfoot th,#scale .kb-mx.kb-mx td.kb-c:not(.kb-open) .kb-id{color:#766b5f!important}
+@media (max-width:767px){#example .wrap,#scale .wrap{display:flex!important;flex-direction:column;align-items:stretch}#example .wrap>*,#scale .wrap>*{min-width:0;max-width:100%}:is(#example,#scale) .wrap>.kicker{order:-3}#example .rm-head,#scale .wrap>h2{order:-2}#example .rm-tools,#scale .kb-tools{order:-1}
+.mx-switch button,.kb-switch button,.rm-switch button,.rm-test,#thesis .how-btn{min-height:40px!important}#thesis .fn-mark{position:relative}#thesis .fn-mark::after{content:"";position:absolute;inset:-12px}}
+@media (min-width:768px){#example .rm-orig{position:relative;top:8px}}
+/* 22.12, четвёртый заход: оптический край, крупный заголовок, подписи под роликами */
+#thesis h1#t1{font-size:min(14vw,62px)!important;margin-left:-.02em}
+@media (min-width:768px){#thesis h1#t1{font-size:clamp(62px,8vw,110px)!important}}
+#thesis h1#t1 .hand{position:relative;z-index:1}
+#pop-method .mc-step{align-items:baseline;gap:10px}
+#pop-method .mc-step i{flex:0 0 22px;font-size:31px;line-height:.7;padding-top:0}
+#rule95 .err-n.n1,#rule95 .err-n.n4,#pop-method i.n1,#pop-method i.n4{margin-left:-.13em}
+#rule95 .err-n.n2,#rule95 .err-n.n3,#pop-method i.n2,#pop-method i.n3{margin-left:-.11em}
+#pop-method .mc-step>div{flex:1;min-width:0}
+#rule95 .err-grid .err-thumbs{order:-1}
+#rule95 .err-grid .c95-txt{padding:14px 0 0!important}
+@media (max-width:767px){#rule95 .err-grid{row-gap:36px!important}}
+#thesis .kicker{margin-bottom:20px!important}
+@media (min-width:768px){#thesis .kicker{margin-bottom:36px!important}}
+#pop-method .mc-step{margin-top:-5px}
+@media (max-width:900px){#pop-method .mc-list li>:not(.mc-step){margin-left:28px}}
+/* вторая сверка интерфейса 22.12 */
+main .kicker .pill-num{margin-left:-7px}
+@media (min-width:768px){#compare .bd-col:not(:first-child)>:first-child{margin-top:1.5px}}
+@media (max-width:767px){#rule95 .err-thumbs .thumb-cap{min-height:0!important}#rule95 .err-grid{row-gap:64px!important}#compare .meta-a{font-size:12px!important}}
+/* «Отказы»: блок Holo ниже кнопок, заголовок по общему краю */
+@media (min-width:768px){#objections .obj-header{align-items:flex-start!important}#objections .holo-corner{margin-top:84px;align-self:flex-start!important}}
+@media (min-width:768px) and (max-width:1160px){#objections .holo-corner>span{white-space:normal!important}#objections .hc-thumbs{gap:10px!important}#objections .hc-thumbs .thumb-btn{flex:1 1 0;min-width:0;grid-template-columns:40px minmax(0,1fr)!important;gap:8px}}
+@media (max-width:767px){#objections .obj-header{align-items:flex-start!important;gap:20px!important}#objections .obj-header>div:first-child{width:100%;min-width:0}#objections .obj-header h2{margin-bottom:0!important}}
+/* сверка всех вкладок 22.12 */
+@media (min-width:768px) and (max-width:1100px){#example .rm-side .bd-list.good ul{display:block!important}#scale .kb-kn td:nth-child(2){white-space:normal!important}}
+#scale .kb-count,#objections .q-tip,#objections .hc-thumbs .thumb-cap span{font-size:11px!important}
 </style>
-<div id="mobile-gate" role="dialog" aria-label="Откройте с компьютера">
-  <div class="mg-box">
-    <div class="mg-ico" aria-hidden="true"></div>
-    <h2>Презентация собрана<br>под большой экран</h2>
-    <p>Откройте ссылку с компьютера или планшета — так слайды видны целиком.</p>
-    <button type="button" onclick="document.documentElement.classList.replace('gate-on','gate-off')">Всё равно смотреть с телефона</button>
-  </div>
-</div>
-<script>document.documentElement.classList.add('gate-on')</script>
+<style id="phone">/* телефон: заглушка снята 22.12.2026, слайды читаются прокруткой */
+@media (max-width:767px){
+#rule95 .mx-switch{position:static;flex-wrap:wrap;margin:0 0 18px}
+#rule95 .mx-stack{display:block}
+#rule95 .mx-panel{display:none}
+#rule95 .mx-panel.is-on{display:block}
+#rule95 .cards-95{grid-template-columns:minmax(0,1fr)!important}
+#rule95 .cards-95>*{min-width:0!important;width:auto!important}
+#compare .bd-grid{grid-template-columns:minmax(0,1fr)!important}
+#compare .bd-col{min-width:0}
+#objections .holo-corner{align-self:stretch;max-width:100%}
+#objections .holo-corner>span{white-space:normal}
+#objections .hc-thumbs{flex-wrap:wrap}
+#example .rm-tools,#scale .kb-tools{position:static!important;flex-wrap:wrap;justify-content:flex-start;margin:0 0 16px!important}
+#scale .kb-switch{flex-wrap:wrap}
+#example .rm-grid:not([hidden]){grid-template-columns:minmax(0,1fr)!important}
+#example .rm-side{min-width:0}
+#scale .kb-view{overflow-x:auto!important;-webkit-overflow-scrolling:touch}
+#scale .kb-view table{min-width:760px}
+.brand span:not(.brand-dot){display:none}
+section.slide{padding-top:76px!important}
+#example .rm-strip{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+#example .rm-bottom{grid-template-columns:minmax(0,1fr)!important}
+#example .rm-side ul{display:block!important}
+}
+@media (max-width:980px){#example .rm-side ul{display:block!important}}
+</style>
+<aside class="popover-card" id="pop-case" popover><p>На примере потока видеорекламы Ryze AI</p></aside>
+<aside class="method-card" id="pop-method" popover aria-labelledby="tm"><button class="mc-x" type="button" popovertarget="pop-method" popovertargetaction="hide" aria-label="Закрыть">×</button><h2 id="tm">Как я решаю <span class="hand">задачи</span></h2><div class="mc-head" aria-hidden="true"><span>Шаг</span><span>Методология</span><span>Что даёт</span><span>В этом кейсе</span></div><ol class="mc-list"><li><div class="mc-step"><i class="n1">1</i><div><b>Спрос</b><p>Собираю задачи покупателя и ситуации, в которых он вспоминает о продукте</p></div></div><div class="mc-m"><span>Jobs to Be Done</span><span>Category Entry Points</span><span>BCG Demand-Centric Growth</span></div><p class="mc-use" data-l="Что даёт">Ролик начинается с ситуации, знакомой зрителю</p><p class="mc-case" data-l="В этом кейсе">3 джоба × 4 ситуации, 10 эпизодов спроса</p></li><li><div class="mc-step"><i class="n2">2</i><div><b>Разбор</b><p>Смотрю ролики бренда и конкурентов по кадрам</p></div></div><div class="mc-m"><span>Покадровый разбор</span><span>Цитаты аудитории</span></div><p class="mc-use" data-l="Что даёт">Видно, на какой секунде реклама себя выдаёт</p><p class="mc-case" data-l="В этом кейсе">193 ролика Ryze и Holo, 78 цитат</p></li><li><div class="mc-step"><i class="n3">3</i><div><b>Гипотеза</b><p>Каждой находке ставлю метрику и порог до запуска</p></div></div><div class="mc-m"><span>Гипотеза с критерием</span></div><p class="mc-use" data-l="Что даёт">После теста понятно, что повторять, а что снять</p><p class="mc-case" data-l="В этом кейсе">Живой креатор с роботом: удержание 3 с до 35%, CTR до 1,8%</p></li><li><div class="mc-step"><i class="n4">4</i><div><b>Масштаб</b><p>Удачное решение превращаю в правило для команды и ИИ-агентов</p></div></div><div class="mc-m"><span>Атом → паттерн → правило</span></div><p class="mc-use" data-l="Что даёт">Следующий ролик стартует с готовых решений</p><p class="mc-case" data-l="В этом кейсе">15 блоков ролика Holo сведены в 7 типов</p></li></ol></aside>
 <aside class="popover-card" id="pop-bcg" popover><p><b>Пространства спроса · BCG Demand-Centric Growth</b></p><p>BCG сегментирует спрос по ситуациям выбора вместо демографии: где, когда и с кем человек выбирает и какие функциональные и эмоциональные потребности у него в этот момент. Я собираю такие ситуации как эпизоды спроса, группирую их и ищу те, где продукт закрывает задачу лучше альтернативы.</p><p><a href="https://www.bcg.com/publications/2015/marketing-sales-demand-centric-growth-finding-out-drives-consumer-choice" target="_blank" rel="noopener">BCG, 2015 ↗</a></p></aside>
+<script id="tools-align">(function(){var T=[['#rule95 .mx-switch','#t2'],['#example .rm-tools','#t5'],['#scale .kb-tools','#t6']];
+function go(){T.forEach(function(t){var a=document.querySelector(t[0]),h=document.querySelector(t[1]);if(!a||!h)return;a.style.removeProperty('top');if(getComputedStyle(a).position!=='absolute'||!h.offsetHeight)return;
+var r=document.createRange();r.selectNodeContents(h);var lh=parseFloat(getComputedStyle(h).lineHeight),b=h.getBoundingClientRect(),p=a.offsetParent.getBoundingClientRect();
+a.style.setProperty('top',Math.round(b.bottom-lh/2-p.top-a.offsetHeight/2)+'px','important')});var c=document.querySelector('#objections .holo-corner'),m=document.querySelector('#rule95 .mx-switch');if(c&&m){c.style.marginTop='';if(getComputedStyle(m).position==='absolute')c.style.marginTop=Math.max(0,Math.round(m.getBoundingClientRect().bottom+16-c.parentElement.getBoundingClientRect().top))+'px'}}
+addEventListener('DOMContentLoaded',go);addEventListener('load',go);addEventListener('resize',go);if(document.fonts)document.fonts.ready.then(go)})()</script>
 </body>
 </html>
