@@ -559,12 +559,12 @@ s.querySelectorAll('[data-kb]:not(button)').forEach(el=>el.hidden=el.dataset.kb!
   <main>
     <!-- 01 · THESIS (AIRY) -->
     <section class="slide" id="thesis" aria-labelledby="t1">
+      <button class="how-btn" type="button" popovertarget="pop-method">Как я решаю задачи</button>
       <div class="wrap hero-grid">
         <div>
           <p class="kicker"><span class="pill-num">01</span>Creative Director · вертикальная видеореклама</p>
-          <h1 id="t1">Разбор кейса<br><span class="hand">коммуникации</span></h1>
-          <p class="case-on">На примере потока видеорекламы Ryze AI</p>
-          <p class="subline">Сюжеты у Ryze есть, но реклама видна с первого кадра. Внимание удержит история, где продукт живёт внутри сюжета.</p>
+          <h1 id="t1"><span class="hand">Разбор</span> кейса<br>коммуникации<button class="fn-mark" type="button" popovertarget="pop-case" aria-label="На каком примере">1</button></h1>
+          <p class="lead-main">Нейросети не заменяют вкус и понимание аудитории в рекламе</p>
 
           <div class="facts-bar">
             <span class="fact-pill">
@@ -827,7 +827,18 @@ s.querySelectorAll('[data-kb]:not(button)').forEach(el=>el.hidden=el.dataset.kb!
 <style id="edits-2212">/* правки владельца 22.12: порядок слайдов, короткий первый экран */
 #thesis h1{line-height:.865!important}
 #thesis h1 .hand{line-height:0!important}
-#thesis .case-on{margin:clamp(14px,2.2vh,22px) 0 0;font-size:clamp(18px,2.6vh,24px);line-height:1.25;font-weight:600}
+#thesis h1 .fn-mark{font-size:12px;vertical-align:super;margin-left:8px;letter-spacing:0}
+#thesis .lead-main{margin:clamp(20px,3vh,32px) 0 0;max-width:36ch;font-size:clamp(22px,3.2vh,30px);line-height:1.2;font-weight:650;color:var(--ink,#1b2030)}
+#thesis{position:relative}
+#thesis .kicker{margin-bottom:clamp(14px,2vh,20px)}
+#thesis .how-btn{position:absolute;top:clamp(76px,10vh,96px);right:clamp(20px,7.5vw,108px);padding:8px 16px;border:1.5px solid #d6ccbf;border-radius:999px;background:none;color:var(--ink,#1b2030);font:600 14px/1.2 var(--sans);cursor:pointer}
+#thesis .how-btn:hover{border-color:var(--accent);color:var(--accent)}
+#pop-method{border:0;border-radius:18px;background:#fbfaf5;color:var(--ink,#1b2030);width:min(920px,92vw);max-width:none;max-height:86vh;overflow:auto;padding:clamp(20px,3vw,36px);box-sizing:border-box}
+#pop-method::backdrop{background:rgba(27,32,48,.45)}
+#pop-method .mc-src{margin:16px 0 0;font-size:13px;color:#6b7280}
+#pop-method .week-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:18px}
+#pop-method h2{margin:0 0 16px;font-size:clamp(28px,3.4vw,44px)}
+@media (max-width:767px){#thesis{flex-direction:column;align-items:stretch}#thesis .how-btn{position:static;margin:0 0 20px;align-self:flex-end}#pop-method .week-kpis{grid-template-columns:minmax(0,1fr)!important}}
 #rule95 .err-sum{margin:0 0 clamp(18px,3vh,30px);font-size:clamp(16px,2.2vh,20px);line-height:1.35}
 #rule95 #t2{margin-bottom:clamp(12px,1.8vh,18px)!important}
 </style>
@@ -858,6 +869,13 @@ section.slide{padding-top:76px!important}
 }
 @media (max-width:980px){#example .rm-side ul{display:block!important}}
 </style>
+<aside class="popover-card" id="pop-case" popover><p>На примере потока видеорекламы Ryze AI</p></aside>
+<aside class="method-card" id="pop-method" popover aria-labelledby="tm"><h2 id="tm">Как я решаю задачу коммуникации</h2><p class="subline">Сначала спрос, потом ролик. Каждая находка становится гипотезой с критерием, а удачное решение уходит в базу форматов.</p><div class="week-kpis">
+            <div class="kpi-box"><strong>1</strong><span>Спрос</span><small>Задачи продукта свожу с эпизодами спроса и точками входа в категорию</small></div>
+            <div class="kpi-box"><strong>2</strong><span>Разбор</span><small>Ролики бренда и конкурентов по кадрам: где зритель уходит, что держит</small></div>
+            <div class="kpi-box"><strong>3</strong><span>Ставка</span><small>На каждую находку — гипотеза с критерием проверки</small></div>
+            <div class="kpi-box"><strong>4</strong><span>Масштаб</span><small>Формат в базе, раскадровка на ИИ, чек-лист до выпуска. Тиражирует команда с агентами</small></div>
+          </div><p class="mc-src">Опора: BCG Demand-Centric Growth, Category Entry Points</p></aside>
 <aside class="popover-card" id="pop-bcg" popover><p><b>Пространства спроса · BCG Demand-Centric Growth</b></p><p>BCG сегментирует спрос по ситуациям выбора вместо демографии: где, когда и с кем человек выбирает и какие функциональные и эмоциональные потребности у него в этот момент. Я собираю такие ситуации как эпизоды спроса, группирую их и ищу те, где продукт закрывает задачу лучше альтернативы.</p><p><a href="https://www.bcg.com/publications/2015/marketing-sales-demand-centric-growth-finding-out-drives-consumer-choice" target="_blank" rel="noopener">BCG, 2015 ↗</a></p></aside>
 </body>
 </html>
