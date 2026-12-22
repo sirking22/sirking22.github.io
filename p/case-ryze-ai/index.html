@@ -941,5 +941,38 @@ function go(){T.forEach(function(t){var a=document.querySelector(t[0]),h=documen
 var r=document.createRange();r.selectNodeContents(h);var lh=parseFloat(getComputedStyle(h).lineHeight),b=h.getBoundingClientRect(),p=a.offsetParent.getBoundingClientRect();
 a.style.setProperty('top',Math.round(b.bottom-lh/2-p.top-a.offsetHeight/2)+'px','important')});var c=document.querySelector('#objections .holo-corner'),m=document.querySelector('#rule95 .mx-switch');if(c&&m){c.style.marginTop='';if(getComputedStyle(m).position==='absolute')c.style.marginTop=Math.max(0,Math.round(m.getBoundingClientRect().bottom+16-c.parentElement.getBoundingClientRect().top))+'px'}}
 addEventListener('DOMContentLoaded',go);addEventListener('load',go);addEventListener('resize',go);if(document.fonts)document.fonts.ready.then(go)})()</script>
+<style id="polish-2212">
+/* карточки отказов: ниже по высоте, контрастные плашки иконок */
+#objections .obj-card{min-height:136px!important;padding:12px 16px!important;gap:8px}
+#objections .obj-icon{width:30px;height:30px;border-radius:9px;background:#c3d9f3}
+#objections .obj-card.featured .obj-icon{background:#ffc9b6}
+#objections .obj-quote-layer{padding:12px 16px}
+@media (max-width:767px){
+#objections .obj-card{min-height:118px!important}
+/* тумблеры и кнопки ниже и уже, зона нажатия прежняя */
+.mx-switch button,.kb-switch button,.rm-switch button,.rm-test,#thesis .how-btn{min-height:32px!important;position:relative}
+.mx-switch button,.kb-switch button{padding:5px 12px!important;font-size:12.5px!important}
+#example .rm-switch button{padding:5px 11px!important;font-size:12.5px!important}
+#thesis .how-btn{padding:6px 15px!important;font-size:13px!important}
+.mx-switch button::after,.kb-switch button::after,.rm-switch button::after,.rm-test::after,#thesis .how-btn::after{content:"";position:absolute;inset:-5px 0}
+/* заголовки слайдов крупнее, картинка первого экрана меньше */
+main section.slide:not(#thesis) h2{font-size:clamp(42px,12.4vw,52px)!important}
+main #objections h2#t4{font-size:clamp(31px,9.8vw,42px)!important}
+#thesis .hero-art img{width:min(70%,270px)!important}
+/* слайд 03: ролик слева, список справа, кадры ниже на всю ширину */
+#example .rm-grid:not([hidden]){grid-template-columns:minmax(0,47fr) minmax(0,53fr)!important;gap:20px 16px!important}
+#example .rm-side,#example .rm-bottom{display:contents!important}
+#example .rm-vcol{grid-column:1;grid-row:1;min-width:0}
+#example .rm-video video,#example .rm-poster img{width:100%!important;height:auto!important;aspect-ratio:9/16}
+#example .rm-bottom .bd-list.good{grid-column:2;grid-row:1;margin:0!important;font-size:14px!important}
+#example .rm-bottom .bd-list.good li{margin:0 0 7px!important}
+#example .rm-strip,#example .rm-orig{grid-column:1/-1;margin-top:0!important}
+}
+@media (min-width:560px) and (max-width:767px){
+main #objections h2#t4{font-size:34px!important}
+#example .rm-grid:not([hidden]){grid-template-columns:240px minmax(0,1fr)!important}
+#example .rm-strip{grid-template-columns:repeat(6,minmax(0,1fr))!important}
+}
+</style>
 </body>
 </html>
