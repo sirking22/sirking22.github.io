@@ -437,3 +437,22 @@ h1, h2, p, figure, blockquote { margin: 0; }
 .result-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
 @media (max-width: 1000px) { .result { grid-template-columns: minmax(0, 1fr); gap: 20px; } .result-bars { padding-top: 0; } }
 @media (max-width: 640px) { .result-grid { gap: 24px 16px; } .result-grid .result-value { font-size: 22px; white-space: normal; } }
+/* Посты: с мышью — по наведению на ER, на сенсорном экране видны всегда */
+.result-grid { position: relative; }
+.result-hint { margin-top: 12px; font-size: 14px; text-decoration: underline; text-underline-offset: 4px; }
+.post-strip { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.post-strip img { display: block; width: 100%; height: auto; }
+.post-strip span { display: block; margin-top: 8px; font-size: 12px; line-height: 1.4; color: var(--mute); }
+@media (hover: hover) and (min-width: 641px) {
+  .post-strip { position: absolute; left: 0; right: 0; top: -24px; grid-row: 2; z-index: 2; padding: 16px; background: #fff; border: 1px solid var(--line); opacity: 0; visibility: hidden; transition: opacity .2s, visibility .2s; }
+  .result-er { cursor: default; padding-bottom: 32px; margin-bottom: -32px; }
+  .result-er:hover + .post-strip, .result-er:focus + .post-strip, .post-strip:hover, .post-strip:focus-within { opacity: 1; visibility: visible; }
+}
+@media (hover: none), (max-width: 640px) {
+  .result-hint { display: none; }
+  .result-grid > :nth-child(1), .result-grid > :nth-child(3) { order: 1; }
+  .post-strip { order: 2; }
+  .result-grid > :nth-child(n+4) { order: 3; }
+}
+@media (max-width: 640px) { .post-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.result-er:focus-visible { outline-offset: 6px; }
