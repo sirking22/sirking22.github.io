@@ -405,3 +405,47 @@ h1, h2, p, figure, blockquote { margin: 0; }
   .home .owner-line { grid-row: 4; }
   .home .statement p:not(.brand-signature) { grid-row: 5; }
 }
+
+/* Обо мне: навыки группами и языки */
+.info-skills { margin: 0; }
+.info-skills div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 8px 32px; padding: 16px 0; border-top: 1px solid var(--line); }
+.info-skills div:last-child { border-bottom: 1px solid var(--line); }
+.info-skills dd { margin: 0; color: var(--mute); }
+.info-languages { margin: 0; }
+.info-metrics dt { max-width: 36ch; }
+@media (max-width: 640px) { .info-skills div { grid-template-columns: minmax(0, 1fr); } }
+.experience-entry summary span:nth-child(2) { white-space: nowrap; }
+.info-section[aria-labelledby="bio-title"] { align-items: start; }
+.info-biography a + a { margin-left: 24px; }
+/* «Обо мне»: достижения с доказательством рядом */
+.info-intro { font-size: clamp(18px, 1.6vw, 22px); line-height: 1.4; max-width: 46ch; text-wrap: pretty; }
+.results { min-width: 0; }
+.result-key { font-size: 14px; }
+.result-value { margin-top: 8px; font-size: clamp(26px, 2.3vw, 36px); line-height: 1.15; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.result-note { margin-top: 8px; color: var(--mute); max-width: 36ch; }
+.result-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.result-pair figure { margin: 0; }
+.result-pair img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+.result-pair figcaption { margin-top: 8px; font-size: 14px; color: var(--mute); }
+.result-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
+@media (max-width: 640px) { .result-grid { gap: 24px 16px; } .result-grid .result-value { font-size: 22px; white-space: normal; } }
+/* Примеры: с мышью — по наведению на цифру или на подпись, на сенсорном экране видны всегда */
+.result-grid { position: relative; }
+.result-text { display: flex; flex-direction: column; align-items: flex-start; }
+.result-links { display: flex; flex-wrap: wrap; gap: 4px 24px; margin-top: auto; padding-top: 16px; font-size: 14px; }
+.result-links a, .result-hint { color: inherit; text-decoration: underline; text-underline-offset: 4px; }
+.result-hint { padding: 0; border: 0; background: none; font: inherit; cursor: default; }
+.pop { grid-column: 1 / -1; }
+.post-strip { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.post-strip img { display: block; width: 100%; height: auto; }
+.post-strip span { display: block; margin-top: 8px; font-size: 12px; line-height: 1.4; color: var(--mute); }
+@media (hover: hover) and (min-width: 641px) {
+  .pop { position: absolute; left: 0; right: 0; top: -24px; grid-row: 2; z-index: 2; padding: 16px; background: #fff; border: 1px solid var(--line); opacity: 0; visibility: hidden; transition: opacity .2s .25s, visibility 0s .45s; }
+  .result-value.pop-trigger { cursor: default; }
+  .result-text:has(.pop-trigger:hover, .pop-trigger:focus-visible) + .pop, .pop:hover, .pop:focus-within { z-index: 3; opacity: 1; visibility: visible; transition-delay: 0s; }
+}
+@media (hover: none), (max-width: 640px) {
+  .result-hint { display: none; }
+  .result-text:has(+ .pop) { grid-column: 1 / -1; }
+}
+@media (max-width: 640px) { .post-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
