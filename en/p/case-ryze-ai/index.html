@@ -775,15 +775,13 @@ s.querySelectorAll('[data-kb]:not(button)').forEach(el=>el.hidden=el.dataset.kb!
         <div>
           <p class="kicker"><span class="pill-num">05</span>On your team</p>
           <h2 id="t7">I’ll set up this ad production on your team</h2>
-          <p class="subline">I’m looking for a full-time role as a creative, design or art director. I take a video from market research and script to the pre-launch check, and build the team around it.</p>
-          <p class="subline sub2">The remake of “The Stakeout” has no performance metrics yet; the hypotheses are ready to test.</p>
-          <p class="week-cap">Experience at RAWMID</p>
+          <p class="subline">Looking for a full-time role: creative, design or&nbsp;art director.</p>
           <div class="week-kpis">
             <div class="kpi-box"><strong>3.5</strong><span>years</span><small>leading a team of 7+</small></div>
-            <div class="kpi-box"><strong>15</strong><span>videos</span><small>a month on average</small></div>
-            <div class="kpi-box"><strong>0.7</strong><span>revision rounds</span><small>per task, down from 2.4</small></div>
-            <div class="kpi-box"><strong>85%+</strong><span>of tasks</span><small>approved on the first pass</small></div>
+            <div class="kpi-box"><strong>15</strong><span>videos</span><small>a month</small></div>
+            <div class="kpi-box"><strong>2.4 → 0.7</strong><span>revision rounds</span><small>per task</small></div>
           </div>
+          <p class="ct-lead">Write to me&nbsp;— I’ll send a breakdown of your task.</p>
           <div class="ct"><a href="mailto:ezmail2222@gmail.com">ezmail2222@gmail.com</a><a href="https://t.me/ezd22" rel="noopener">Telegram</a><a href="../../info.html">About me and CV</a></div>
         </div>
 
@@ -978,13 +976,17 @@ main #objections h2#t4{font-size:34px!important}
 .topbar .to-site{font-weight:700;font-size:14px;color:inherit;text-decoration:none;white-space:nowrap;padding:10px 0;margin-right:22px}
 .topbar .to-site:hover{color:var(--accent)}
 .topbar .brand{margin-right:auto}
-#week .week-cap{margin-top:clamp(18px,2.6vh,26px)}
-#week .ct{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(20px,3vh,30px)}
-#week .ct a{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid currentColor;border-radius:99px;font-weight:700;font-size:15px;color:#1a1f2e;text-decoration:none}
-#week .ct a:first-child{background:#1a1f2e;border-color:#1a1f2e;color:#fff}
+#week .week-kpis{grid-template-columns:repeat(3,max-content)!important;gap:clamp(24px,3vw,44px)!important;margin-top:clamp(22px,3.4vh,34px)!important}
+#week .kpi-box{padding:0!important;border:0!important;background:none!important;box-shadow:none!important}
+#week .kpi-box strong{white-space:nowrap}
+#week .kpi-box small{font-size:13px!important}
+#week .ct-lead{margin:clamp(28px,4.6vh,46px) 0 0;font-weight:700;font-size:clamp(19px,1.6vw,23px);line-height:1.3;color:#1a1f2e}
+#week .ct{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+#week .ct a{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 17px;border:1px solid #1a1f2e;border-radius:99px;font-weight:700;font-size:16px;line-height:1;color:#1a1f2e;text-decoration:none;white-space:nowrap}
+#week .ct a:first-child{background:#1a1f2e;color:#fff}
 #week .ct a:hover{border-color:var(--accent);color:var(--accent)}
 #week .ct a:first-child:hover{background:var(--accent);color:#fff}
-@media (max-width:767px){.topbar .brand{display:none!important}.topbar .to-site{margin-right:auto}#week .week-kpis{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}}
+@media (max-width:767px){.topbar .brand{display:none!important}.topbar .to-site{margin-right:auto}#week .week-kpis{gap:18px!important;grid-template-columns:repeat(3,auto)!important;justify-content:start}#week .kpi-box strong{font-size:30px!important}#week .kpi-box span{font-size:13px!important}#week .kpi-box small{font-size:12px!important}#week .ct a{flex:1 1 auto}#week .ct a:first-child{flex-basis:100%}}
 </style>
 </body>
 </html>
