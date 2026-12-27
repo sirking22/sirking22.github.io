@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reach Digital project, Arseniy Okhotin</title><meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/icon-32.png">
+<script>
+window.METRIKA_ID = 111837200; /* счётчик создан 21.08.2026 */
+
+(function () {
+  var id = window.METRIKA_ID;
+  if (!id) return;
+
+  /* Свои и машинные заходы в счёт не идут — 07.09.2026. За две недели из 13
+     визитов живыми были два: остальное дали headless-браузеры (превью-ссылки,
+     краулеры, автоматика) и собственные проверки деплоя.
+     ?dev=1 — свой заход; флаг запоминается в браузере, дальше метка не нужна,
+     снимается через ?dev=0. navigator.webdriver стоит у любого headless. */
+  try {
+    if (location.search.indexOf('dev=0') > -1) localStorage.removeItem('ez_dev');
+    else if (location.search.indexOf('dev=1') > -1) localStorage.setItem('ez_dev', '1');
+    if (localStorage.getItem('ez_dev') === '1') return;
+  } catch (e) {}
+  if (navigator.webdriver) return;
+
+  (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+  m[i].l=1*new Date();
+  for (var j=0;j<e.scripts.length;j++){if(e.scripts[j].src===r){return;}}
+  k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,
+  a.parentNode.insertBefore(k,a)})
+  (window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js?id=' + id, 'ym');
+
+  ym(id, 'init', { ssr: true, webvisor: true, clickmap: true, trackLinks: true, accurateTrackBounce: true, referrer: document.referrer, url: location.href });
+
+  /* Цели. Сам заход почти ничего не говорит: важно, ушёл ли человек в кейс
+     или написал. */
+  document.addEventListener('click', function (ev) {
+    var a = ev.target && ev.target.closest ? ev.target.closest('a') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    if (href.indexOf('behance.net') > -1) ym(id, 'reachGoal', 'behance');
+    else if (href.indexOf('t.me/') > -1) ym(id, 'reachGoal', 'telegram');
+    else if (href.indexOf('mailto:') === 0) ym(id, 'reachGoal', 'mail');
+  });
+})();
+</script>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fbf8f5;color:#241c1e;font:18px/1.5 system-ui,sans-serif}main{max-width:820px;margin:auto;padding:40px 20px 80px}
+h1{font-size:34px;line-height:1.15;margin:0 0 8px}h2{font-size:25px;line-height:1.2;margin:56px 0 8px}p{margin:0 0 16px}
+video{display:block;width:min(100%,340px);border-radius:12px;background:#000}.loom{aspect-ratio:16/9;width:100%;border:0;border-radius:12px}
+.soon{padding:20px;border:1px solid #dccfc9;border-radius:12px}.btn{display:inline-block;padding:12px 18px;border-radius:10px;background:#a3213f;color:#fff;text-decoration:none}
+</style></head><body><main>
+<h1>Reach Digital project</h1><p>Arseniy Okhotin, Creative Strategist, Paid Social</p>
+<h2 id="ad">1. My best ad and how I made it</h2>
+<p>Most of my work has been static ads and branding, with video ads from time to time. This is my most recent video ad. It is a concept for Ryze AI. It hasn't run, so I have no results for it.</p>
+<!-- LOOM1 --><p class="soon">I'm finishing the Loom walkthrough. It will be added here shortly.</p><!-- /LOOM1 -->
+<video controls playsinline preload="metadata" src="rosa.mp4#t=0.5"></video>
+<h2 id="smooche">2. Smooche, my process and the script</h2>
+<!-- LOOM2 --><p class="soon">I'm finishing the Loom walkthrough. It will be added here shortly.</p><!-- /LOOM2 -->
+<p><a class="btn" href="Smooche-brief-Arseniy-Okhotin.pdf">Open the brief and script (PDF)</a></p>
+</main><script data-goatcounter="https://ezswatch.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script></body></html>
